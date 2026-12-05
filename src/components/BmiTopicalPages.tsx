@@ -86,6 +86,35 @@ const BMI_FAQ_ITEMS = [
   }
 ];
 
+
+const COUNTRY_BMI_NOTES = [
+  {
+    country: 'United States (CDC)',
+    units: 'Pounds and inches (703 × lb ÷ in²)',
+    note: 'The Centers for Disease Control and Prevention applies the standard WHO adult BMI cutoffs for adults aged 20 and older: Underweight below 18.5, Healthy Weight 18.5 to 24.9, Overweight 25.0 to 29.9, and Obesity 30.0 and above. The CDC describes BMI as an inexpensive screening tool rather than a direct measure of body fatness or individual health.'
+  },
+  {
+    country: 'United Kingdom (NHS and NICE)',
+    units: 'Kilograms and metres (or stones, pounds, and feet)',
+    note: 'The NHS applies the standard 18.5 to 24.9 healthy weight range for most adults. NICE clinical guidance uses lower risk thresholds for adults from South Asian, Chinese, other Asian, Middle Eastern, Black African, or African-Caribbean family backgrounds, starting overweight risk at 23.0 and obesity risk at 27.5, and encourages pairing BMI with waist-to-height ratio.'
+  },
+  {
+    country: 'Canada (Health Canada)',
+    units: 'Kilograms and metres (kg ÷ m²)',
+    note: 'Health Canada applies the WHO adult BMI categories to adults aged 18 to 65 and pairs BMI with waist circumference to assess weight-related health risk. Health Canada notes that standard adult BMI tables do not apply to pregnant or breastfeeding women, people under 18, or adults with very high muscle mass.'
+  },
+  {
+    country: 'Australia (Department of Health)',
+    units: 'Kilograms and centimetres',
+    note: 'Australian health guidelines use the standard WHO range of 18.5 to 24.9 as an adult population screening measure. Guidelines note that BMI interpretation differs for older adults, athletes with high lean mass, and Aboriginal and Torres Strait Islander, Pacific Islander, and Asian populations.'
+  },
+  {
+    country: 'New Zealand (Ministry of Health)',
+    units: 'Kilograms and metres',
+    note: 'New Zealand health guidance applies standard WHO adult BMI thresholds in metric units for national health monitoring while noting that BMI is a screening indicator. Clinicians account for body composition differences among Maori, Pacific, European, and Asian adults because lean muscle mass differs at the same BMI.'
+  }
+];
+
 const CHART_HEIGHTS_INCHES = [58, 60, 62, 64, 66, 68, 70, 72, 74, 76];
 const MATRIX_WEIGHTS_LBS = [100, 115, 130, 145, 160, 175, 190, 205, 220, 240];
 const IDEAL_TABLE_HEIGHTS_INCHES = [
@@ -690,6 +719,110 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                   Combining a moderate calorie deficit with sufficient dietary protein and regular resistance training ensures that weight lost comes primarily from fat tissue rather than skeletal muscle as your BMI moves toward 18.5 to 24.9.
                 </p>
               </div>
+            </div>
+          <div className="p-4 sm:p-5 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 space-y-3">
+            <h3 className="text-base font-semibold text-slate-900 dark:text-white">
+              Worked BMI examples in kilograms and pounds
+            </h3>
+            <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              <strong className="text-slate-900 dark:text-white">Metric example (70 kg and 175 cm):</strong> Convert 175 cm to 1.75 m and square the height (1.75 × 1.75 = 3.0625 m²). Divide weight by height squared: 70 ÷ 3.0625 = 22.86, which rounds to BMI 22.9 (Normal weight).
+            </p>
+            <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              <strong className="text-slate-900 dark:text-white">Imperial example (165 lb and 5 ft 6 in / 66 inches):</strong> Square 66 inches (66 × 66 = 4,356), multiply weight by 703 (703 × 165 = 115,995), and divide: 115,995 ÷ 4,356 = 26.63, which rounds to BMI 26.6 (Overweight).
+            </p>
+          </div>
+          </section>
+
+
+          {/* Gender-Specific Sections: BMI for Women & BMI for Men */}
+          <section className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6">
+            <div className="border-b border-slate-100 dark:border-slate-800 pb-4">
+              <h2 className="text-xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
+                BMI for women and BMI for men
+              </h2>
+              <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-1">
+                Adult women and adult men share the same BMI equation and WHO cutoffs, but body fat distribution and muscle mass differ between sexes.
+              </p>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              <div className="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 space-y-2.5">
+                <h3 className="text-base font-semibold text-slate-900 dark:text-white">
+                  BMI for women
+                </h3>
+                <p>
+                  Adult women use the same BMI formula and World Health Organization thresholds as adult men: below 18.5 is Underweight, 18.5 to 24.9 is Normal weight, 25.0 to 29.9 is Overweight, and 30.0 and above is Obese.
+                </p>
+                <p>
+                  At the same BMI value, women naturally carry a higher proportion of body fat than men because female physiology requires higher essential fat stores. Standard adult BMI cutoffs do not apply during pregnancy, when clinicians use pre-pregnancy BMI to guide healthy weight gain instead. Pairing BMI with waist circumference helps women track abdominal fat changes across life stages, including post-menopause.
+                </p>
+                <p>
+                  Check exact weight boundaries by height for women on the{' '}
+                  <a
+                    href="/calculators/bmi-chart/"
+                    onClick={(e) => handleLinkClick(e, '/calculators/bmi-chart/')}
+                    className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline"
+                  >
+                    women&apos;s and men&apos;s BMI chart
+                  </a>.
+                </p>
+              </div>
+              <div className="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 space-y-2.5">
+                <h3 className="text-base font-semibold text-slate-900 dark:text-white">
+                  BMI for men
+                </h3>
+                <p>
+                  Adult men follow the same World Health Organization BMI cutoffs as adult women, with 18.5 to 24.9 defining the Normal range and 25.0 marking the Overweight threshold.
+                </p>
+                <p>
+                  At an equal BMI, men typically hold greater skeletal muscle mass and lower total body fat percentage than women, while excess fat in men more often accumulates around the abdomen as visceral fat. Strength-trained men with high muscle mass can score 25.0 or higher even with low body fat, so clinicians combine BMI with waist circumference or body fat measurement for an accurate picture.
+                </p>
+                <p>
+                  Compare your height against healthy adult weight limits on the{' '}
+                  <a
+                    href="/calculators/ideal-weight/"
+                    onClick={(e) => handleLinkClick(e, '/calculators/ideal-weight/')}
+                    className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline"
+                  >
+                    ideal weight by height page
+                  </a>.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          {/* Country-Specific BMI Notes: US, UK, Canada, Australia, New Zealand */}
+          <section className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5">
+            <div className="border-b border-slate-100 dark:border-slate-800 pb-4">
+              <h2 className="text-xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
+                Country-specific BMI guidance (US, UK, Canada, Australia, and New Zealand)
+              </h2>
+              <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-1">
+                Public health agencies in the United States, United Kingdom, Canada, Australia, and New Zealand all use the World Health Organization adult BMI formula, with regional notes on units and ethnic risk thresholds.
+              </p>
+            </div>
+            <div className="overflow-x-auto">
+              <table className="w-full text-left text-xs sm:text-sm border border-slate-200 dark:border-slate-700 rounded-2xl overflow-hidden">
+                <thead className="bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white font-semibold">
+                  <tr>
+                    <th className="p-3.5">Country and agency</th>
+                    <th className="p-3.5">Common units</th>
+                    <th className="p-3.5">Official screening guidance</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-100 dark:divide-slate-800 text-slate-600 dark:text-slate-300">
+                  {COUNTRY_BMI_NOTES.map((item) => (
+                    <tr key={item.country}>
+                      <td className="p-3.5 font-semibold text-slate-900 dark:text-white whitespace-nowrap align-top">
+                        {item.country}
+                      </td>
+                      <td className="p-3.5 whitespace-nowrap align-top text-slate-500 dark:text-slate-400">
+                        {item.units}
+                      </td>
+                      <td className="p-3.5 leading-relaxed">{item.note}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
             </div>
           </section>
 

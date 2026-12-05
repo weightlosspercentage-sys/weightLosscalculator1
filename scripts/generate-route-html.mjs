@@ -688,6 +688,9 @@ for (const loc of locMatches) {
             </tbody>
           </table>
           <p>The equation's subject is basal metabolic rate. Its inputs are weight, height, age and sex. Its output is calories per day at rest. Its key property is that muscle tissue costs more energy than fat tissue at rest, so two people at the same weight can hold different BMR values.</p>
+          <h3>Worked Mifflin-St Jeor BMR examples</h3>
+          <p><strong>Example 1: 35-year-old woman (68 kg, 165 cm).</strong> Multiply weight by 10 (680), multiply height by 6.25 (1,031.25), multiply age by 5 (175), and subtract 161: <code>680 + 1,031.25 − 175 − 161 = 1,375.25</code>. Her BMR equals <strong>1,375 kcal/day</strong>, and with light activity (1.375) her TDEE equals <strong>1,891 kcal/day</strong>.</p>
+          <p><strong>Example 2: 35-year-old man (80 kg / 176.4 lb, 178 cm / 5 ft 10 in).</strong> Multiply weight by 10 (800), multiply height by 6.25 (1,112.5), multiply age by 5 (175), and add 5: <code>800 + 1,112.5 − 175 + 5 = 1,742.5</code>. His BMR equals <strong>1,743 kcal/day</strong>, and with moderate activity (1.55) his TDEE equals <strong>2,701 kcal/day</strong>.</p>
           <h3>How to use the calculator</h3>
           <p>Firstly, enter your weight, height, age and sex. Secondly, add your body fat percentage if you know it, because that unlocks the Katch-McArdle option. Finally, read your BMR and compare it against your current intake to see your true baseline.</p>
           <p>Once you know your baseline, <a href="/">the main weight loss percentage tool</a> turns any two weigh-ins into a single comparable number. For the arithmetic behind converting start and current weight into a percentage, see <a href="/blog/how-to-calculate-weight-loss-percentage/">the page that walks through the weight loss percentage formula step by step</a>.</p>
@@ -705,6 +708,23 @@ for (const loc of locMatches) {
           <p>If your goal is structured weekly loss, <a href="/calculators/biggest-loser/">the Biggest Loser framework</a> sets the deficit against this same resting baseline.</p>
           <h3>The most common mistake: BMR is not TDEE</h3>
           <p>People read their BMR and treat it as their daily calorie target. It is not. BMR is the floor. Total daily energy expenditure is BMR multiplied by an activity multiplier, so <a href="/calculators/tdee/">the TDEE calculator page</a> extends this resting baseline with your movement level, and that product is the number a weight loss plan works from. Eating below BMR for extended periods invites adaptive thermogenesis, the slowdown where the body conserves energy and burns muscle for fuel. The safe deficit sits between BMR and TDEE, never below the floor for long without medical supervision.</p>
+          <h3>BMR vs TDEE: why BMR is not your daily calorie target</h3>
+          <p>BMR measures resting calorie burn alone, whereas TDEE (Total Daily Energy Expenditure) multiplies BMR by your physical activity level to measure total 24-hour calorie burn. Treating BMR as a weight-loss calorie limit creates an overly aggressive deficit that increases fatigue and lean muscle loss. A sustainable plan subtracts 300 to 500 kcal from TDEE rather than eating below BMR.</p>
+          <table>
+            <thead>
+              <tr><th>Feature</th><th>BMR (Basal Metabolic Rate)</th><th>TDEE (Total Daily Energy Expenditure)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>What it measures</td><td>Minimum calories burned at complete rest</td><td>All calories burned across 24 hours, including movement and exercise</td></tr>
+              <tr><td>Formula</td><td>Mifflin-St Jeor or Katch-McArdle</td><td>BMR × activity multiplier (1.2 to 1.9)</td></tr>
+              <tr><td>Role in weight loss</td><td>Sets the resting physiological floor</td><td>Sets maintenance calories and anchors your calorie deficit</td></tr>
+            </tbody>
+          </table>
+          <h3>BMR and TDEE frequently asked questions</h3>
+          <p><strong>What is BMR?</strong> Basal Metabolic Rate (BMR) is the number of calories your body burns in 24 hours at complete rest to sustain breathing, heartbeat, organ function, and body temperature.</p>
+          <p><strong>What is the difference between BMR and TDEE?</strong> BMR counts only resting organ energy, while TDEE multiplies BMR by an activity factor (1.2 for sedentary up to 1.9 for very high physical labor) to reflect total daily calorie burn.</p>
+          <p><strong>Should I eat below my BMR to lose weight?</strong> Most adults should avoid eating below BMR for extended periods without medical supervision. Subtracting 500 kcal from your TDEE typically creates about 1 lb (0.45 kg) of weekly weight loss while keeping intake near or above your resting baseline.</p>
+          <p><strong>How do I turn BMR and TDEE into a weight loss goal?</strong> Compute your BMR first, multiply by your activity factor on the <a href="/calculators/tdee/">TDEE calculator</a> to get maintenance calories, then subtract 250 to 500 kcal per day on the <a href="/calculators/calorie-deficit/">calorie deficit calculator</a> and track milestones on the <a href="/calculators/weight-loss/">weight loss calculator</a> and <a href="/">weight loss percentage calculator</a>.</p>
           <h3>About this calculator</h3>
           <p>This calculator uses standard physiological formulas and evidence-based guidelines. The National Institutes of Health and the Centers for Disease Control and Prevention guidelines were consulted in its creation. Medical review by Dr. Rekha Kumar, M.D., M.S., Lead Medical Reviewer. Last updated August 2026.</p>
           <p><strong>Disclaimer.</strong> This tool is for informational purposes only and does not constitute medical advice. Always consult a healthcare provider before changing your diet or activity.</p>
@@ -848,6 +868,141 @@ for (const loc of locMatches) {
           <h3>Source</h3>
           <p>This calculator uses the WHO Child Growth Standards (2006), weight-for-age, for birth to 24 months, and the CDC 2000 Growth Charts, weight-for-age, for 24 to 60 months. The <a href="https://www.cdc.gov/growthcharts/">CDC growth charts</a> publish the reference tables and the LMS data files the calculator reads.</p>
           <p><strong>Disclaimer.</strong> This tool is for informational purposes only and does not constitute medical advice. Always consult a healthcare provider about your baby&apos;s growth.</p>
+        </section>`;
+  } else if (routePath.endsWith('/calculators/bmi/')) {
+    preRenderedSectionHtml = `
+        <section id="bmi-calculator-page" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
+          <h2>BMI calculator: metric (kg/cm), imperial (lb/in), and reverse BMI</h2>
+          <p>Body Mass Index (BMI) divides body weight in kilograms by height in metres squared (<code>BMI = kg ÷ m²</code>, or <code>703 × lb ÷ in²</code>) to classify adult weight into four World Health Organization screening categories.</p>
+          <table>
+            <thead>
+              <tr><th>WHO category</th><th>Adult BMI range (kg/m²)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Underweight</td><td>Below 18.5</td></tr>
+              <tr><td>Normal weight</td><td>18.5 to 24.9</td></tr>
+              <tr><td>Overweight</td><td>25.0 to 29.9</td></tr>
+              <tr><td>Obese</td><td>30.0 and above</td></tr>
+            </tbody>
+          </table>
+          <h3>Worked BMI examples in kilograms (kg) and pounds (lb)</h3>
+          <p><strong>Metric example (70 kg and 175 cm):</strong> Convert 175 cm to 1.75 m, square height (<code>1.75 × 1.75 = 3.0625 m²</code>), and divide weight by height squared: <code>70 ÷ 3.0625 = 22.86</code>, which rounds to <strong>BMI 22.9</strong> (Normal weight).</p>
+          <p><strong>Imperial example (165 lb and 5 ft 6 in / 66 inches):</strong> Square 66 inches (<code>66 × 66 = 4,356</code>), multiply weight by 703 (<code>703 × 165 = 115,995</code>), and divide: <code>115,995 ÷ 4,356 = 26.63</code>, which rounds to <strong>BMI 26.6</strong> (Overweight).</p>
+          <h3>BMI for women</h3>
+          <p>Adult women use the exact same BMI formula and World Health Organization thresholds as adult men: below 18.5 is Underweight, 18.5 to 24.9 is Normal weight, 25.0 to 29.9 is Overweight, and 30.0 and above is Obese. At an identical BMI, women typically carry more essential body fat than men. Standard adult BMI cutoffs do not apply during pregnancy, and clinicians pair BMI with waist circumference to track abdominal fat risk.</p>
+          <h3>BMI for men</h3>
+          <p>Adult men follow the same World Health Organization cutoffs as adult women, with 18.5 to 24.9 defining Normal weight and 25.0 marking the Overweight threshold. At the same BMI, men typically hold more skeletal muscle mass than women, while excess fat often concentrates around the abdomen. Strength-trained men with high muscle mass can score 25.0 or higher with low body fat, so clinicians pair BMI with waist circumference or body fat measurement.</p>
+          <h3>Country-specific BMI guidance (US, UK, Canada, Australia, and New Zealand)</h3>
+          <table>
+            <thead>
+              <tr><th>Country and agency</th><th>Common units</th><th>Official screening guidance</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>United States (CDC)</td><td>Pounds and inches</td><td>Applies standard WHO adult BMI cutoffs for ages 20 and older as a screening tool rather than a direct body fat diagnosis.</td></tr>
+              <tr><td>United Kingdom (NHS and NICE)</td><td>Kilograms and metres (or stones/lb/ft)</td><td>Uses standard 18.5 to 24.9 healthy weight cutoffs for most adults, with NICE noting lower risk cutoffs (23.0 overweight, 27.5 obesity) for South Asian, Chinese, other Asian, Middle Eastern, Black African, or African-Caribbean family backgrounds, plus waist-to-height ratio.</td></tr>
+              <tr><td>Canada (Health Canada)</td><td>Kilograms and metres</td><td>Applies WHO categories for adults aged 18 to 65 paired with waist circumference, excluding pregnant or breastfeeding women and very muscular adults.</td></tr>
+              <tr><td>Australia (Department of Health)</td><td>Kilograms and centimetres</td><td>Uses standard WHO 18.5 to 24.9 adult screening categories while noting differences for older adults, athletes, and Aboriginal and Torres Strait Islander, Pacific Islander, and Asian populations.</td></tr>
+              <tr><td>New Zealand (Ministry of Health)</td><td>Kilograms and metres</td><td>Uses standard WHO metric cutoffs for population monitoring while noting body composition differences among Māori, Pacific, European, and Asian adults.</td></tr>
+            </tbody>
+          </table>
+          <h3>BMI frequently asked questions</h3>
+          <p><strong>What is a healthy BMI?</strong> A healthy BMI for adults aged 20 and older sits between 18.5 and 24.9 kg/m² under World Health Organization guidelines. Clinicians interpret BMI alongside waist circumference, muscle mass, and ethnic background.</p>
+          <p><strong>How to lower BMI safely?</strong> Lower BMI by reducing body weight relative to fixed adult height through a sustained daily calorie deficit. Eating 500 kcal per day below your Total Daily Energy Expenditure (TDEE) lowers weight by roughly 1 lb (0.45 kg) per week while protein intake and strength training protect lean muscle.</p>
+          <p>Review full height-and-weight cutoffs on the <a href="/calculators/bmi-chart/">BMI chart for women and men</a>, check your healthy target weight band on the <a href="/calculators/ideal-weight/">ideal weight by height calculator</a>, estimate resting calories on the <a href="/calculators/bmr/">BMR calculator</a>, set a daily deficit on the <a href="/calculators/calorie-deficit/">calorie deficit calculator</a>, or track progress on the <a href="/">weight loss percentage calculator</a>.</p>
+        </section>`;
+  } else if (routePath.endsWith('/calculators/bmi-chart/')) {
+    preRenderedSectionHtml = `
+        <section id="bmi-chart-page" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
+          <h2>BMI chart for women and men by height and weight</h2>
+          <p>A BMI chart maps adult height against body weight so you can look up your World Health Organization BMI category without manual math. Both adult women and adult men aged 20 and older use the same cutoffs: Underweight below 18.5, Normal 18.5 to 24.9, Overweight 25.0 to 29.9, and Obese 30.0 and above.</p>
+          <table>
+            <thead>
+              <tr><th>Height</th><th>Normal (BMI 18.5 to 24.9)</th><th>Overweight (BMI 25.0 to 29.9)</th><th>Obese (BMI 30.0+)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>5 ft 2 in (157 cm)</td><td>101 to 136 lb</td><td>137 to 163 lb</td><td>164+ lb</td></tr>
+              <tr><td>5 ft 6 in (168 cm)</td><td>115 to 154 lb</td><td>155 to 185 lb</td><td>186+ lb</td></tr>
+              <tr><td>5 ft 10 in (178 cm)</td><td>129 to 174 lb</td><td>175 to 208 lb</td><td>209+ lb</td></tr>
+              <tr><td>6 ft 0 in (183 cm)</td><td>136 to 184 lb</td><td>185 to 220 lb</td><td>221+ lb</td></tr>
+            </tbody>
+          </table>
+          <h3>BMI chart by age: adults vs children and teens</h3>
+          <p>Standard WHO adult BMI boundaries stay unchanged across adult decades from age 20 onward. For children and teenagers aged 2 to 19, pediatricians plot BMI on age-and-sex percentile growth charts rather than fixed adult cutoffs.</p>
+          <p>Calculate your exact score on the <a href="/calculators/bmi/">BMI calculator</a> or check your healthy weight window on the <a href="/calculators/ideal-weight/">ideal weight by height calculator</a>.</p>
+        </section>`;
+  } else if (routePath.endsWith('/calculators/ideal-weight/')) {
+    preRenderedSectionHtml = `
+        <section id="ideal-weight-page" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
+          <h2>Ideal weight by height: healthy range and reference table</h2>
+          <p>An ideal weight by height calculator computes the healthy adult weight range matching a normal BMI of 18.5 to 24.9 for your exact stature in inches or centimetres, using minimum weight = 18.5 × height(m)² and maximum weight = 24.9 × height(m)².</p>
+          <table>
+            <thead>
+              <tr><th>Height</th><th>Healthy weight range (lb)</th><th>Healthy weight range (kg)</th><th>Midpoint (BMI 21.7)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>5 ft 0 in (152 cm)</td><td>95 to 128 lb</td><td>43.0 to 57.9 kg</td><td>111 lb (50.4 kg)</td></tr>
+              <tr><td>5 ft 4 in (163 cm)</td><td>108 to 145 lb</td><td>48.9 to 65.8 kg</td><td>127 lb (57.4 kg)</td></tr>
+              <tr><td>5 ft 8 in (173 cm)</td><td>122 to 164 lb</td><td>55.2 to 74.3 kg</td><td>143 lb (64.8 kg)</td></tr>
+              <tr><td>6 ft 0 in (183 cm)</td><td>136 to 184 lb</td><td>61.9 to 83.3 kg</td><td>160 lb (72.6 kg)</td></tr>
+            </tbody>
+          </table>
+          <p>Check your current BMI on the <a href="/calculators/bmi/">BMI calculator</a>, review full category cutoffs on the <a href="/calculators/bmi-chart/">BMI chart for women and men</a>, estimate resting energy on the <a href="/calculators/bmr/">BMR calculator</a>, and plan steady weight loss with the <a href="/calculators/calorie-deficit/">calorie deficit calculator</a>.</p>
+        </section>`;
+  } else if (routePath.endsWith('/calculators/tdee/')) {
+    preRenderedSectionHtml = `
+        <section id="tdee" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
+          <h2>TDEE calculator: total daily energy expenditure</h2>
+          <p>Total Daily Energy Expenditure (TDEE) measures the total calories your body burns in 24 hours. TDEE equals your resting Basal Metabolic Rate (BMR) from the Mifflin-St Jeor equation multiplied by your physical activity factor (1.2 to 1.9).</p>
+          <table>
+            <thead>
+              <tr><th>Activity level</th><th>Multiplier</th><th>Typical weekly movement</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Sedentary</td><td>BMR × 1.2</td><td>Desk job with little or no formal exercise</td></tr>
+              <tr><td>Lightly active</td><td>BMR × 1.375</td><td>Light exercise or sports 1 to 3 days per week</td></tr>
+              <tr><td>Moderately active</td><td>BMR × 1.55</td><td>Moderate training 3 to 5 days per week</td></tr>
+              <tr><td>Very active</td><td>BMR × 1.725</td><td>Hard exercise 6 to 7 days per week</td></tr>
+              <tr><td>Extra active</td><td>BMR × 1.9</td><td>Physical labor or twice-daily intense training</td></tr>
+            </tbody>
+          </table>
+          <p>Calculate your resting floor on the <a href="/calculators/bmr/">BMR calculator</a>, subtract 300 to 500 kcal per day using the <a href="/calculators/calorie-deficit/">calorie deficit calculator</a>, and project your goal date on the <a href="/calculators/weight-loss/">weight loss calculator</a> and <a href="/">weight loss percentage calculator</a>.</p>
+        </section>`;
+  } else if (routePath.endsWith('/calculators/calorie-deficit/')) {
+    preRenderedSectionHtml = `
+        <section id="calorie-deficit" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
+          <h2>Calorie deficit calculator and 12-week weight loss projection</h2>
+          <p>A calorie deficit occurs when daily calorie intake stays below your Total Daily Energy Expenditure (TDEE). Because one pound of adipose fat stores roughly 3,500 kcal, a daily deficit of 500 kcal yields approximately 1 lb (0.45 kg) of weight loss per week.</p>
+          <table>
+            <thead>
+              <tr><th>Daily deficit</th><th>Weekly deficit</th><th>Expected weekly loss</th><th>12-week projection</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>250 kcal / day</td><td>1,750 kcal / week</td><td>About 0.5 lb / week</td><td>About 6 lb</td></tr>
+              <tr><td>500 kcal / day</td><td>3,500 kcal / week</td><td>About 1.0 lb / week</td><td>About 12 lb</td></tr>
+              <tr><td>750 kcal / day</td><td>5,250 kcal / week</td><td>About 1.5 lb / week</td><td>About 18 lb</td></tr>
+              <tr><td>1,000 kcal / day</td><td>7,000 kcal / week</td><td>About 2.0 lb / week</td><td>About 24 lb</td></tr>
+            </tbody>
+          </table>
+          <p>Find your resting calorie floor on the <a href="/calculators/bmr/">BMR calculator</a>, confirm daily maintenance calories on the <a href="/calculators/tdee/">TDEE calculator</a>, and track milestones on the <a href="/calculators/weight-loss/">weight loss calculator</a> and <a href="/">weight loss percentage calculator</a>.</p>
+        </section>`;
+  } else if (routePath.endsWith('/calculators/bariatric-surgery-weight-loss/')) {
+    preRenderedSectionHtml = `
+        <section id="bariatric-calculator" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
+          <h2>Bariatric surgery weight loss calculator: gastric sleeve and gastric bypass projections</h2>
+          <p>This bariatric surgery weight loss calculator projects month-by-month post-op weight loss after gastric sleeve and gastric bypass surgery across months 1, 3, 6, 12, and 18. Bariatric surgical programs report two standardized metrics: Percentage of Excess Weight Loss (<code>%EWL = Weight Lost ÷ (Starting Weight − Ideal Weight) × 100</code>) and Percentage of Total Body Weight Loss (<code>%TBWL</code>).</p>
+          <h3>Gastric sleeve vs gastric bypass post-op weight loss benchmarks</h3>
+          <p>Patients who undergo gastric sleeve (Vertical Sleeve Gastrectomy) or gastric bypass (Roux-en-Y gastric bypass) experience rapid weight reduction during the first 6 months and typically approach peak loss between 12 and 18 months post-op.</p>
+          <table>
+            <thead>
+              <tr><th>Bariatric procedure</th><th>Typical 12-month %EWL</th><th>Typical peak %TBWL</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Gastric sleeve (Vertical Sleeve Gastrectomy, VSG)</td><td>55% to 65%</td><td>About 25%</td></tr>
+              <tr><td>Gastric bypass (Roux-en-Y gastric bypass, RNY)</td><td>65% to 75%</td><td>About 30%</td></tr>
+              <tr><td>Biliopancreatic diversion / Duodenal switch</td><td>75% to 85%</td><td>35% to 38%</td></tr>
+            </tbody>
+          </table>
+          <p>Check your baseline BMI on the <a href="/calculators/bmi/">BMI calculator</a>, verify your ideal reference weight with the <a href="/calculators/ideal-weight/">ideal weight by height calculator</a>, and compare your %TBWL milestone on the <a href="/">weight loss percentage calculator</a>.</p>
         </section>`;
   }
 

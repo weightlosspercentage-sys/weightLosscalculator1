@@ -1523,25 +1523,29 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
       </section>
 
       {/* ================= SILO 12: GASTRIC BYPASS ================= */}
-      <section id="gastric-bypass" className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
+            <section id="gastric-bypass" className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
         <div className="border-b border-slate-100 dark:border-slate-800 pb-4">
           <h2 className="text-2xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
-            Gastric Bypass Surgery Weight Loss Calculator
+            Gastric bypass and gastric sleeve weight loss timeline
           </h2>
           <p className="text-slate-600 dark:text-slate-300 text-sm mt-1">
-            Typical recovery timelines after Roux-en-Y gastric bypass and gastric sleeve procedures.
+            Month-by-month post-op weight loss projections after Roux-en-Y gastric bypass and gastric sleeve surgery.
           </p>
         </div>
         <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-          Following gastric bypass or sleeve surgery, patients usually experience their fastest weight loss during the first 3 to 6 months, eventually reaching about 60% to 70% excess weight loss (or roughly 25% to 35% of total starting weight) by 12 to 18 months alongside regular follow-ups with their surgical care team.
+          Gastric sleeve (Vertical Sleeve Gastrectomy) and gastric bypass (Roux-en-Y) produce the fastest post-operative weight reduction during months 1 through 6, followed by steady progress through months 12 and 18. Bariatric teams measure surgical outcomes using Percentage of Excess Weight Loss (%EWL) and Percentage of Total Body Weight Loss (%TBWL) alongside regular clinical follow-ups. Open the{' '}
+          <a href="/calculators/bariatric-surgery-weight-loss/" className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline">
+            bariatric gastric sleeve and gastric bypass calculator
+          </a>{' '}
+          to model monthly post-op milestones.
         </p>
         <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
           <span>Related Calculators:</span>
-          <a href="#" className="text-[#7334fd] dark:text-indigo-400 hover:underline">Weight Loss Calculator</a>
+          <a href="/calculators/bariatric-surgery-weight-loss/" className="text-[#ca3500] dark:text-orange-400 hover:underline">Bariatric gastric sleeve and gastric bypass calculator</a>
           <span>•</span>
-          <a href="#percentage" className="text-[#ca3500] dark:text-orange-400 hover:underline">Weight Loss Percentage Calculator</a>
+          <a href="/calculators/ideal-weight/" className="text-[#ca3500] dark:text-orange-400 hover:underline">Ideal weight by height</a>
           <span>•</span>
-          <a href="#newborn" className="text-[#4950fc] dark:text-sky-400 hover:underline">Newborn Weight Loss Calculator</a>
+          <a href="/" className="text-[#ca3500] dark:text-orange-400 hover:underline">Weight loss percentage calculator</a>
         </div>
       </section>
 
@@ -1716,6 +1720,45 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
           </p>
         </div>
 
+        <div className="space-y-3 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+          <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
+            Worked Mifflin-St Jeor BMR examples
+          </h3>
+          <p>
+            These two worked examples demonstrate the exact step-by-step Mifflin-St Jeor arithmetic and show how BMR converts into TDEE.
+          </p>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 space-y-2">
+              <h4 className="font-bold text-slate-900 dark:text-white">
+                Example 1: 35-year-old woman (68 kg, 165 cm)
+              </h4>
+              <ol className="list-decimal pl-5 space-y-1">
+                <li>Multiply weight by 10: 10 × 68 = 680.</li>
+                <li>Multiply height by 6.25: 6.25 × 165 = 1,031.25.</li>
+                <li>Multiply age by 5: 5 × 35 = 175.</li>
+                <li>Combine with the female constant (−161): 680 + 1,031.25 − 175 − 161 = 1,375.25.</li>
+              </ol>
+              <p className="font-semibold text-slate-900 dark:text-white">
+                Result: BMR equals 1,375 kcal/day. With light activity (1.375), TDEE equals 1,891 kcal/day.
+              </p>
+            </div>
+            <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 space-y-2">
+              <h4 className="font-bold text-slate-900 dark:text-white">
+                Example 2: 35-year-old man (80 kg / 176.4 lb, 178 cm / 5 ft 10 in)
+              </h4>
+              <ol className="list-decimal pl-5 space-y-1">
+                <li>Multiply weight by 10: 10 × 80 = 800.</li>
+                <li>Multiply height by 6.25: 6.25 × 178 = 1,112.5.</li>
+                <li>Multiply age by 5: 5 × 35 = 175.</li>
+                <li>Combine with the male constant (+5): 800 + 1,112.5 − 175 + 5 = 1,742.5.</li>
+              </ol>
+              <p className="font-semibold text-slate-900 dark:text-white">
+                Result: BMR equals 1,743 kcal/day. With moderate activity (1.55), TDEE equals 2,701 kcal/day.
+              </p>
+            </div>
+          </div>
+        </div>
+
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
           <div className="space-y-3">
             <h3 className="text-base font-bold text-slate-900 dark:text-white">
@@ -1788,6 +1831,85 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
             </a>{' '}
             extends this resting baseline with your movement level, and that product is the number a weight loss plan works from. Eating below BMR for extended periods invites adaptive thermogenesis, the slowdown where the body conserves energy and burns muscle for fuel. The safe deficit sits between BMR and TDEE, never below the floor for long without medical supervision.
           </p>
+        </div>
+
+        <div className="space-y-4 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed pt-2 border-t border-slate-100 dark:border-slate-800">
+          <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
+            BMR vs TDEE: why BMR is not your daily calorie target
+          </h3>
+          <p>
+            BMR measures resting calorie burn alone, whereas TDEE (Total Daily Energy Expenditure) multiplies BMR by your physical activity level to measure total 24-hour calorie burn. Treating BMR as a weight-loss calorie limit creates an overly aggressive deficit that increases fatigue and lean muscle loss. A sustainable plan subtracts 300 to 500 kcal from TDEE rather than eating below BMR.
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full text-left text-xs border border-slate-200 dark:border-slate-700 rounded-xl overflow-hidden">
+              <thead className="bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 font-bold">
+                <tr>
+                  <th className="p-3">Feature</th>
+                  <th className="p-3">BMR (Basal Metabolic Rate)</th>
+                  <th className="p-3">TDEE (Total Daily Energy Expenditure)</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100 dark:divide-slate-800 text-slate-800 dark:text-slate-200">
+                <tr>
+                  <td className="p-3 font-semibold">What it measures</td>
+                  <td className="p-3">Minimum calories burned at complete rest</td>
+                  <td className="p-3">All calories burned across 24 hours, including movement and exercise</td>
+                </tr>
+                <tr>
+                  <td className="p-3 font-semibold">Formula</td>
+                  <td className="p-3">Mifflin-St Jeor or Katch-McArdle</td>
+                  <td className="p-3">BMR × activity multiplier (1.2 to 1.9)</td>
+                </tr>
+                <tr>
+                  <td className="p-3 font-semibold">Role in weight loss</td>
+                  <td className="p-3">Sets the resting physiological floor</td>
+                  <td className="p-3">Sets maintenance calories and anchors your calorie deficit</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Calculate your exact maintenance number on the{' '}
+            <a href="/calculators/tdee/" className="text-[#4950fc] dark:text-sky-400 font-bold hover:underline">
+              TDEE calculator
+            </a>{' '}
+            and model your weekly fat-loss pace on the{' '}
+            <a href="/calculators/calorie-deficit/" className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline">
+              calorie deficit calculator
+            </a>.
+          </p>
+        </div>
+
+        <div className="space-y-3 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed pt-2 border-t border-slate-100 dark:border-slate-800">
+          <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
+            BMR and TDEE frequently asked questions
+          </h3>
+          <div className="space-y-3">
+            <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 space-y-1">
+              <h4 className="font-bold text-slate-900 dark:text-white">What is BMR?</h4>
+              <p>
+                Basal Metabolic Rate (BMR) is the number of calories your body burns in 24 hours at complete rest to sustain breathing, heartbeat, organ function, and body temperature.
+              </p>
+            </div>
+            <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 space-y-1">
+              <h4 className="font-bold text-slate-900 dark:text-white">What is the difference between BMR and TDEE?</h4>
+              <p>
+                BMR counts only resting organ energy, while TDEE multiplies BMR by an activity factor (1.2 for sedentary up to 1.9 for very high physical labor) to reflect total daily calorie burn.
+              </p>
+            </div>
+            <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 space-y-1">
+              <h4 className="font-bold text-slate-900 dark:text-white">Should I eat below my BMR to lose weight?</h4>
+              <p>
+                Most adults should avoid eating below BMR for extended periods without medical supervision. Subtracting 500 kcal from your TDEE typically creates about 1 lb (0.45 kg) of weekly weight loss while keeping intake near or above your resting baseline.
+              </p>
+            </div>
+            <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 space-y-1">
+              <h4 className="font-bold text-slate-900 dark:text-white">How do I turn BMR and TDEE into a weight loss goal?</h4>
+              <p>
+                Compute your BMR first, multiply by your activity factor on the TDEE calculator to get maintenance calories, then subtract 250 to 500 kcal per day on the calorie deficit calculator and track progress on the weight loss calculator.
+              </p>
+            </div>
+          </div>
         </div>
 
         <div className="pt-4 border-t border-slate-100 dark:border-slate-800 space-y-2 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
@@ -2041,25 +2163,82 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
       </section>
 
       {/* ================= SILO 19: BARIATRIC SURGERY ================= */}
-      <section id="bariatric-surgery" className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
+            <section id="bariatric-surgery" className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
         <div className="border-b border-slate-100 dark:border-slate-800 pb-4">
           <h2 className="text-2xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
-            Bariatric Calculator
+            Bariatric surgery weight loss calculator: gastric sleeve and gastric bypass projections
           </h2>
           <p className="text-slate-600 dark:text-slate-300 text-sm mt-1">
-            Understanding Excess Weight Loss (EWL) vs. Total Body Weight Loss (TBWL) after surgery.
+            Month-by-month post-op weight loss predictor for gastric sleeve (VSG), gastric bypass (Roux-en-Y), and duodenal switch using Excess Weight Loss (%EWL) and Total Body Weight Loss (%TBWL).
           </p>
         </div>
-        <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-          Bariatric clinics often talk about "excess weight," which is the difference between your starting weight and the weight that corresponds to a BMI of 25. Tracking both your total body weight percentage and your excess weight percentage helps you and your surgeon follow your recovery curve over the first 18 months.
-        </p>
+        <div className="space-y-4 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+          <p>
+            Bariatric clinics often talk about &quot;excess weight,&quot; which is the difference between your starting weight and the weight that corresponds to a BMI of 25. Tracking both your total body weight percentage and your excess weight percentage helps you and your surgeon follow your recovery curve over the first 18 months.
+          </p>
+          <p>
+            This bariatric surgery weight loss calculator models month-by-month post-op weight projections for gastric sleeve and gastric bypass patients across months 1, 3, 6, 12, and 18. Surgical programs report two standardized metrics: Percentage of Excess Weight Loss (%EWL), which divides weight lost by the difference between starting weight and ideal weight at BMI 25, and Percentage of Total Body Weight Loss (%TBWL), which divides weight lost by starting weight.
+          </p>
+          <div className="space-y-2">
+            <h3 className="text-base font-bold text-slate-900 dark:text-white">
+              Gastric sleeve vs gastric bypass post-op weight loss benchmarks
+            </h3>
+            <p>
+              Patients who undergo gastric sleeve (Vertical Sleeve Gastrectomy) or gastric bypass (Roux-en-Y gastric bypass) experience rapid weight reduction during the first 6 months and typically approach peak loss between 12 and 18 months after surgery. Select either gastric sleeve or gastric bypass in the calculator above to view projected monthly weights.
+            </p>
+          </div>
+          <div className="overflow-x-auto">
+            <table className="w-full text-left text-xs border border-slate-200 dark:border-slate-700 rounded-xl overflow-hidden">
+              <thead className="bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 font-bold">
+                <tr>
+                  <th className="p-3">Bariatric procedure</th>
+                  <th className="p-3">Typical 12-month %EWL</th>
+                  <th className="p-3">Typical peak %TBWL</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100 dark:divide-slate-800 text-slate-800 dark:text-slate-200">
+                <tr>
+                  <td className="p-3 font-semibold">Gastric sleeve (Vertical Sleeve Gastrectomy, VSG)</td>
+                  <td className="p-3">55% to 65%</td>
+                  <td className="p-3">About 25%</td>
+                </tr>
+                <tr>
+                  <td className="p-3 font-semibold">Gastric bypass (Roux-en-Y gastric bypass, RNY)</td>
+                  <td className="p-3">65% to 75%</td>
+                  <td className="p-3">About 30%</td>
+                </tr>
+                <tr>
+                  <td className="p-3 font-semibold">Biliopancreatic diversion / Duodenal switch</td>
+                  <td className="p-3">75% to 85%</td>
+                  <td className="p-3">35% to 38%</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Review your baseline BMI on the{' '}
+            <a href="/calculators/bmi/" className="text-[#7334fd] dark:text-indigo-400 font-bold hover:underline">
+              BMI calculator
+            </a>
+            , verify your ideal reference weight on the{' '}
+            <a href="/calculators/ideal-weight/" className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline">
+              ideal weight by height calculator
+            </a>
+            , and track ongoing percentage milestones on the{' '}
+            <a href="/" className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline">
+              weight loss percentage calculator
+            </a>. Always follow the nutrition and follow-up protocol from your bariatric surgery team.
+          </p>
+        </div>
         <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
           <span>Related Calculators:</span>
-          <a href="#" className="text-[#7334fd] dark:text-indigo-400 hover:underline">Weight Loss Calculator</a>
+          <a href="/calculators/bariatric-surgery-weight-loss/" className="text-[#ca3500] dark:text-orange-400 hover:underline">Gastric sleeve and gastric bypass calculator</a>
           <span>•</span>
-          <a href="#percentage" className="text-[#ca3500] dark:text-orange-400 hover:underline">Weight Loss Percentage Calculator</a>
+          <a href="/calculators/bmi/" className="text-[#7334fd] dark:text-indigo-400 hover:underline">BMI calculator</a>
           <span>•</span>
-          <a href="#newborn" className="text-[#4950fc] dark:text-sky-400 hover:underline">Newborn Weight Loss Calculator</a>
+          <a href="/calculators/ideal-weight/" className="text-[#ca3500] dark:text-orange-400 hover:underline">Ideal weight by height</a>
+          <span>•</span>
+          <a href="/" className="text-[#ca3500] dark:text-orange-400 hover:underline">Weight loss percentage calculator</a>
         </div>
       </section>
 
@@ -2305,25 +2484,164 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
       </section>
 
       {/* ================= SILO 24: TDEE ================= */}
-      <section id="tdee" className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
+            <section id="tdee" className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
         <div className="border-b border-slate-100 dark:border-slate-800 pb-4">
           <h2 className="text-2xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
-            TDEE Calculator
+            TDEE calculator: total daily energy expenditure
           </h2>
           <p className="text-slate-600 dark:text-slate-300 text-sm mt-1">
-            Using your Total Daily Energy Expenditure to set a comfortable daily calorie target.
+            Total Daily Energy Expenditure (TDEE) equals your resting BMR multiplied by your daily physical activity level.
           </p>
         </div>
-        <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-          Your <strong className="text-slate-900 dark:text-white">TDEE</strong> is the number of calories you burn in a full 24-hour day including work, errands, and exercise. Eating right at your TDEE maintains your current weight, while eating 300 to 500 calories below your TDEE creates a steady, sustainable pace for fat loss.
-        </p>
+        <div className="space-y-4 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+          <p>
+            Your <strong className="text-slate-900 dark:text-white">TDEE</strong> is the number of calories you burn in a full 24-hour day including work, errands, and exercise. Total Daily Energy Expenditure combines Basal Metabolic Rate (BMR), daily non-exercise movement, formal workouts, and the thermic effect of food. Eating right at your TDEE maintains your current weight, while eating 300 to 500 calories below your TDEE creates a steady, sustainable pace for fat loss.
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full text-left text-xs border border-slate-200 dark:border-slate-700 rounded-xl overflow-hidden">
+              <thead className="bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 font-bold">
+                <tr>
+                  <th className="p-3">Activity level</th>
+                  <th className="p-3">Multiplier</th>
+                  <th className="p-3">Typical weekly movement</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100 dark:divide-slate-800 text-slate-800 dark:text-slate-200">
+                <tr>
+                  <td className="p-3 font-semibold">Sedentary</td>
+                  <td className="p-3 font-mono">BMR × 1.2</td>
+                  <td className="p-3">Desk work with little or no structured exercise</td>
+                </tr>
+                <tr>
+                  <td className="p-3 font-semibold">Lightly active</td>
+                  <td className="p-3 font-mono">BMR × 1.375</td>
+                  <td className="p-3">Light exercise or sports 1 to 3 days per week</td>
+                </tr>
+                <tr>
+                  <td className="p-3 font-semibold">Moderately active</td>
+                  <td className="p-3 font-mono">BMR × 1.55</td>
+                  <td className="p-3">Moderate exercise 3 to 5 days per week</td>
+                </tr>
+                <tr>
+                  <td className="p-3 font-semibold">Very active</td>
+                  <td className="p-3 font-mono">BMR × 1.725</td>
+                  <td className="p-3">Hard training 6 to 7 days per week</td>
+                </tr>
+                <tr>
+                  <td className="p-3 font-semibold">Extra active</td>
+                  <td className="p-3 font-mono">BMR × 1.9</td>
+                  <td className="p-3">Physical labor or twice-daily intense training</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Start by calculating your resting baseline on the{' '}
+            <a href="/calculators/bmr/" className="text-[#7334fd] dark:text-indigo-400 font-bold hover:underline">
+              BMR calculator
+            </a>
+            , set your daily deficit on the{' '}
+            <a href="/calculators/calorie-deficit/" className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline">
+              calorie deficit calculator
+            </a>
+            , and project your goal date on the{' '}
+            <a href="/calculators/weight-loss/" className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline">
+              weight loss calculator
+            </a>.
+          </p>
+        </div>
         <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
           <span>Related Calculators:</span>
-          <a href="#" className="text-[#7334fd] dark:text-indigo-400 hover:underline">Weight Loss Calculator</a>
+          <a href="/calculators/bmr/" className="text-[#7334fd] dark:text-indigo-400 hover:underline">BMR calculator</a>
           <span>•</span>
-          <a href="#percentage" className="text-[#ca3500] dark:text-orange-400 hover:underline">Weight Loss Percentage Calculator</a>
+          <a href="/calculators/tdee/" className="text-[#4950fc] dark:text-sky-400 hover:underline">TDEE calculator</a>
           <span>•</span>
-          <a href="#newborn" className="text-[#4950fc] dark:text-sky-400 hover:underline">Newborn Weight Loss Calculator</a>
+          <a href="/calculators/calorie-deficit/" className="text-[#ca3500] dark:text-orange-400 hover:underline">Calorie deficit calculator</a>
+          <span>•</span>
+          <a href="/calculators/weight-loss/" className="text-[#ca3500] dark:text-orange-400 hover:underline">Weight loss calculator</a>
+        </div>
+      </section>
+
+      {/* ================= SILO 25: CALORIE DEFICIT ================= */}
+      <section id="calorie-deficit" className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
+        <div className="border-b border-slate-100 dark:border-slate-800 pb-4">
+          <h2 className="text-2xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
+            Calorie deficit calculator and 12-week weight loss projection
+          </h2>
+          <p className="text-slate-600 dark:text-slate-300 text-sm mt-1">
+            A calorie deficit occurs when daily food energy intake stays below your Total Daily Energy Expenditure (TDEE).
+          </p>
+        </div>
+        <div className="space-y-4 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+          <p>
+            One pound of stored body fat holds roughly 3,500 kcal of energy. Maintaining a daily calorie deficit of 500 kcal below your TDEE creates a 3,500 kcal weekly shortfall and produces approximately 1 lb (0.45 kg) of weight loss per week. Keep daily calorie intake near or above your resting BMR to protect lean muscle mass and energy levels.
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full text-left text-xs border border-slate-200 dark:border-slate-700 rounded-xl overflow-hidden">
+              <thead className="bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 font-bold">
+                <tr>
+                  <th className="p-3">Daily deficit</th>
+                  <th className="p-3">Weekly deficit</th>
+                  <th className="p-3">Expected weekly loss</th>
+                  <th className="p-3">12-week projection</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100 dark:divide-slate-800 text-slate-800 dark:text-slate-200">
+                <tr>
+                  <td className="p-3 font-semibold">250 kcal / day</td>
+                  <td className="p-3">1,750 kcal / week</td>
+                  <td className="p-3">About 0.5 lb / week</td>
+                  <td className="p-3">About 6 lb</td>
+                </tr>
+                <tr>
+                  <td className="p-3 font-semibold">500 kcal / day</td>
+                  <td className="p-3">3,500 kcal / week</td>
+                  <td className="p-3">About 1.0 lb / week</td>
+                  <td className="p-3">About 12 lb</td>
+                </tr>
+                <tr>
+                  <td className="p-3 font-semibold">750 kcal / day</td>
+                  <td className="p-3">5,250 kcal / week</td>
+                  <td className="p-3">About 1.5 lb / week</td>
+                  <td className="p-3">About 18 lb</td>
+                </tr>
+                <tr>
+                  <td className="p-3 font-semibold">1,000 kcal / day</td>
+                  <td className="p-3">7,000 kcal / week</td>
+                  <td className="p-3">About 2.0 lb / week</td>
+                  <td className="p-3">About 24 lb</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Check your resting floor on the{' '}
+            <a href="/calculators/bmr/" className="text-[#7334fd] dark:text-indigo-400 font-bold hover:underline">
+              BMR calculator
+            </a>
+            , confirm your maintenance calories on the{' '}
+            <a href="/calculators/tdee/" className="text-[#4950fc] dark:text-sky-400 font-bold hover:underline">
+              TDEE calculator
+            </a>
+            , and track weekly outcomes on the{' '}
+            <a href="/calculators/weight-loss/" className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline">
+              weight loss calculator
+            </a>{' '}
+            and{' '}
+            <a href="/" className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline">
+              weight loss percentage calculator
+            </a>.
+          </p>
+        </div>
+        <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
+          <span>Related Calculators:</span>
+          <a href="/calculators/bmr/" className="text-[#7334fd] dark:text-indigo-400 hover:underline">BMR calculator</a>
+          <span>•</span>
+          <a href="/calculators/tdee/" className="text-[#4950fc] dark:text-sky-400 hover:underline">TDEE calculator</a>
+          <span>•</span>
+          <a href="/calculators/calorie-deficit/" className="text-[#ca3500] dark:text-orange-400 hover:underline">Calorie deficit calculator</a>
+          <span>•</span>
+          <a href="/calculators/weight-loss/" className="text-[#ca3500] dark:text-orange-400 hover:underline">Weight loss calculator</a>
         </div>
       </section>
     </div>
