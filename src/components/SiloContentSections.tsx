@@ -214,6 +214,20 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
           <p>
             A worked example makes the arithmetic concrete. Starting weight is 200 lbs and current weight is 185 lbs. Weight lost equals 200 − 185 = 15 lbs. Then (15 ÷ 200) × 100 = 7.5% total weight loss, which crosses the 5% clinical health milestone.
           </p>
+          <p>
+            A worked example in kilograms uses the same arithmetic. Starting weight is 90 kg and current weight is 82 kg. Weight lost equals 90 − 82 = 8 kg. Then (8 ÷ 90) × 100 = 8.89% total weight loss.
+          </p>
+          <p>
+            Safe pace sets the timeline. Clinical guidelines recommend 1 to 2 pounds per week, or 4 to 8 pounds per month. The{' '}
+            <a href="/calculators/how-much-weight-can-i-lose-in-a-month/" className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline">
+              monthly pace calculator
+            </a>{' '}
+            turns a daily calorie deficit into a monthly loss, and the{' '}
+            <a href="/blog/how-to-calculate-weight-loss-percentage/" className="text-[#4950fc] dark:text-sky-400 font-bold hover:underline">
+              guide to calculating weight loss percentage
+            </a>{' '}
+            walks through the formula step by step.
+          </p>
         </div>
 
         <div className="space-y-3 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
