@@ -455,7 +455,7 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
             A newborn weight loss calculator is a functional tool that measures an infant&apos;s weight change as a percentage of birth weight in the first days of life. It accepts two inputs: birth weight and current weight. It returns one value: the percentage lost.
           </p>
           <p className="text-xs font-semibold text-slate-500 dark:text-slate-400">
-            Reviewed by Dr. Rekha Kumar, M.D., M.S. Verified against AAP and WHO guidelines. Last updated August 2026.
+            Reviewed by Dr. Rekha Kumar, M.D., M.S. Verified against AAP and WHO guidelines. Last updated December 2026.
           </p>
         </div>
 
@@ -489,6 +489,9 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
           </h3>
           <p>
             Firstly, enter the birth weight and pick its unit: grams, kilograms, or pounds and ounces. Secondly, enter the current weight in the same unit and the baby&apos;s age in hours. Finally, read the percentage lost, the grams lost, and the band the result falls in: below 7%, 7% to 10%, or above 10%.
+          </p>
+          <p>
+            The calculator runs in your browser. Nothing you enter is saved or sent.
           </p>
           <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
             Newborn Weight Loss Chart: Worked Examples
@@ -560,6 +563,51 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
               </tbody>
             </table>
           </div>
+
+          <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
+            Quick reference: grams lost at 7%, 10% and 12%
+          </h3>
+          <p>
+            The table states the grams equal to 7%, 10% and 12% of each birth weight. Grams alone do not set the threshold. The guideline bands are 7% and 10%.
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full text-left text-xs border border-slate-200 dark:border-slate-700 rounded-xl overflow-hidden">
+              <thead className="bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 font-bold">
+                <tr>
+                  <th className="p-3">Birth weight</th>
+                  <th className="p-3">7% loss</th>
+                  <th className="p-3">10% loss</th>
+                  <th className="p-3">12% loss</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100 dark:divide-slate-800 text-slate-800 dark:text-slate-200">
+                <tr>
+                  <td className="p-3 font-semibold">2,500 g</td>
+                  <td className="p-3">175 g</td>
+                  <td className="p-3">250 g</td>
+                  <td className="p-3">300 g</td>
+                </tr>
+                <tr>
+                  <td className="p-3 font-semibold">3,000 g</td>
+                  <td className="p-3">210 g</td>
+                  <td className="p-3">300 g</td>
+                  <td className="p-3">360 g</td>
+                </tr>
+                <tr>
+                  <td className="p-3 font-semibold">3,500 g</td>
+                  <td className="p-3">245 g</td>
+                  <td className="p-3">350 g</td>
+                  <td className="p-3">420 g</td>
+                </tr>
+                <tr>
+                  <td className="p-3 font-semibold">4,000 g</td>
+                  <td className="p-3">280 g</td>
+                  <td className="p-3">400 g</td>
+                  <td className="p-3">480 g</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
         </div>
 
         <div className="space-y-3 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
@@ -616,6 +664,9 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
           <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
             Hour-by-Hour Clinical Thresholds (Nomogram)
           </h3>
+          <p>
+            Loss follows a pattern. Day 1 starts the loss as the baby passes extra fluid. Day 2 continues it. Day 3 is the peak loss day. Days 4 to 5 bring stabilisation as milk arrives and gain begins. Most healthy newborns regain birth weight by day 10 to 14. A baby who has not regained birth weight by day 14 needs assessment. The table below states the same pattern in percentages.
+          </p>
           <div className="overflow-x-auto">
             <table className="w-full text-left text-xs border border-slate-200 dark:border-slate-700 rounded-xl overflow-hidden">
               <thead className="bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 font-bold">
@@ -672,7 +723,11 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
             <a href="/calculators/baby-weight-percentile/" className="text-[#4950fc] dark:text-sky-400 font-bold hover:underline">
               baby weight percentile calculator
             </a>{' '}
-            places the same weight on the WHO and CDC growth chart for the baby&apos;s age and sex, so parents can track growth month by month instead of against birth weight. Mothers can track their own recovery with the{' '}
+            places the same weight on the WHO and CDC growth chart for the baby&apos;s age and sex, so parents can track growth month by month instead of against birth weight. After day 14, track weekly change with the{' '}
+            <a href="/calculators/infant-weight-loss/" className="text-[#4950fc] dark:text-sky-400 font-bold hover:underline">
+              infant weight loss tracker
+            </a>
+            , which covers birth to 14 days and the weeks after. Mothers can track their own recovery with the{' '}
             <a href="/calculators/postpartum-weight-loss/" className="text-[#7334fd] dark:text-indigo-400 font-bold hover:underline">
               postpartum recovery calculator
             </a>
@@ -712,6 +767,61 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
               <li>Home readings answer &quot;is today within range.&quot; Clinic readings answer &quot;is the trajectory within the guideline.&quot; Both serve the same decision: whether feeding is adequate.</li>
             </ul>
           </div>
+        </div>
+
+        <div className="space-y-3 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+          <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
+            Tracking more than one weigh-in
+          </h3>
+          <p>
+            One weigh-in states one percentage. Two or three weigh-ins state a direction. The table below follows one baby from birth weight through the lowest point and back toward birth weight. Each row uses the same formula: birth weight minus current weight, divided by birth weight, times 100.
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full text-left text-xs border border-slate-200 dark:border-slate-700 rounded-xl overflow-hidden">
+              <thead className="bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 font-bold">
+                <tr>
+                  <th className="p-3">Day</th>
+                  <th className="p-3">Weight</th>
+                  <th className="p-3">Weight lost</th>
+                  <th className="p-3">Percent lost</th>
+                  <th className="p-3">Grams to regain</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100 dark:divide-slate-800 text-slate-800 dark:text-slate-200">
+                <tr>
+                  <td className="p-3 font-semibold">Birth</td>
+                  <td className="p-3">3,400 g</td>
+                  <td className="p-3">0 g</td>
+                  <td className="p-3">0%</td>
+                  <td className="p-3">0 g</td>
+                </tr>
+                <tr>
+                  <td className="p-3 font-semibold">Day 3</td>
+                  <td className="p-3">3,150 g</td>
+                  <td className="p-3">250 g</td>
+                  <td className="p-3">7.35%</td>
+                  <td className="p-3">250 g</td>
+                </tr>
+                <tr>
+                  <td className="p-3 font-semibold">Day 5</td>
+                  <td className="p-3">3,230 g</td>
+                  <td className="p-3">170 g</td>
+                  <td className="p-3">5.0%</td>
+                  <td className="p-3">170 g</td>
+                </tr>
+                <tr>
+                  <td className="p-3 font-semibold">Day 10</td>
+                  <td className="p-3">3,400 g</td>
+                  <td className="p-3">0 g</td>
+                  <td className="p-3">0%</td>
+                  <td className="p-3">0 g</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Day 3 is the lowest point. Day 5 shows recovery. Day 10 shows birth weight regained. Continued loss after day 5, or no regain by day 14, needs assessment.
+          </p>
         </div>
 
         <div className="space-y-3 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">

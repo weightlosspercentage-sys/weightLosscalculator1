@@ -479,7 +479,7 @@ for (const loc of locMatches) {
         <section id="newborn" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
           <h2>Newborn Weight Loss Calculator</h2>
           <p>A newborn weight loss calculator is a functional tool that measures an infant's weight change as a percentage of birth weight in the first days of life. It accepts two inputs: birth weight and current weight. It returns one value: the percentage lost.</p>
-          <p>Reviewed by Dr. Rekha Kumar, M.D., M.S. Verified against AAP and WHO guidelines. Last updated August 2026.</p>
+          <p>Reviewed by Dr. Rekha Kumar, M.D., M.S. Verified against AAP and WHO guidelines. Last updated December 2026.</p>
           <h3>Newborn Weight Loss Percentage Formula</h3>
           <p><code>The formula is weight loss percentage = (birth weight − current weight) ÷ birth weight × 100.</code></p>
           <p>The formula has three variables. The input variables are birth weight and current weight. The output variable is weight loss percentage.</p>
@@ -490,6 +490,7 @@ for (const loc of locMatches) {
           <p>Worked example in pounds and ounces. A baby born at 7 lb 8 oz now weighs 7 lb 0 oz. Convert both weights to total ounces first: 7 lb 8 oz equals 120 oz, and 7 lb 0 oz equals 112 oz. Subtract: 120 oz − 112 oz = 8 oz lost. Divide by birth weight and multiply by 100: 8 ÷ 120 × 100 = 6.7%. A 6.7% reading sits inside the normal range.</p>
           <h3>How to use the calculator</h3>
           <p>Firstly, enter the birth weight and pick its unit: grams, kilograms, or pounds and ounces. Secondly, enter the current weight in the same unit and the baby's age in hours. Finally, read the percentage lost, the grams lost, and the band the result falls in: below 7%, 7% to 10%, or above 10%.</p>
+          <p>The calculator runs in your browser. Nothing you enter is saved or sent.</p>
           <h3>Newborn Weight Loss Chart: Worked Examples</h3>
           <p>The table shows the result for common birth weights in kilograms and in pounds and ounces. The 10% loss line is 90% of birth weight: a baby who reaches that weight has lost exactly 10%.</p>
           <table>
@@ -503,6 +504,19 @@ for (const loc of locMatches) {
               <tr><td>7 lb 8 oz</td><td>7 lb 0 oz</td><td>8 oz</td><td>6.7%</td><td>6 lb 12 oz</td><td>Typical range</td></tr>
               <tr><td>8 lb 4 oz</td><td>7 lb 7 oz</td><td>13 oz</td><td>9.8%</td><td>7 lb 6.8 oz</td><td>Review feeding</td></tr>
               <tr><td>2.8 kg</td><td>2.85 kg</td><td>Gained 50 g</td><td>+1.8%</td><td>2,520 g</td><td>Back to birth weight</td></tr>
+            </tbody>
+          </table>
+          <h3>Quick reference: grams lost at 7%, 10% and 12%</h3>
+          <p>The table states the grams equal to 7%, 10% and 12% of each birth weight. Grams alone do not set the threshold. The guideline bands are 7% and 10%.</p>
+          <table>
+            <thead>
+              <tr><th>Birth weight</th><th>7% loss</th><th>10% loss</th><th>12% loss</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>2,500 g</td><td>175 g</td><td>250 g</td><td>300 g</td></tr>
+              <tr><td>3,000 g</td><td>210 g</td><td>300 g</td><td>360 g</td></tr>
+              <tr><td>3,500 g</td><td>245 g</td><td>350 g</td><td>420 g</td></tr>
+              <tr><td>4,000 g</td><td>280 g</td><td>400 g</td><td>480 g</td></tr>
             </tbody>
           </table>
           <h3>Safe Ranges vs. Warning Signs</h3>
@@ -520,6 +534,7 @@ for (const loc of locMatches) {
           <p>Newborn weight loss in the first days of life is a normal biological process. Most healthy newborns lose between 5% and 7% of their birth weight within 3 to 5 days after delivery. Babies shed excess extracellular fluid accumulated in the womb. They pass meconium, the first dark stool. They adjust to oral feeding outside the uterus while maternal milk supply is still arriving.</p>
           <p>Clinical guidelines state the following facts. Weight loss up to 7% is typical for exclusively breastfed babies. Formula-fed babies typically lose 3% to 5% or less. A loss between 7% and 10% calls for close feeding and latch monitoring, and a loss above 10% triggers clinical evaluation to rule out inadequate milk transfer, dehydration, hypernatremia, or latching difficulties.</p>
           <h3>Hour-by-Hour Clinical Thresholds (Nomogram)</h3>
+          <p>Loss follows a pattern. Day 1 starts the loss as the baby passes extra fluid. Day 2 continues it. Day 3 is the peak loss day. Days 4 to 5 bring stabilisation as milk arrives and gain begins. Most healthy newborns regain birth weight by day 10 to 14. A baby who has not regained birth weight by day 14 needs assessment. The table below states the same pattern in percentages.</p>
           <table>
             <thead>
               <tr><th>Age (Hours / Days)</th><th>Normal Loss (Breastfed)</th><th>Normal Loss (Formula)</th><th>Clinical Action Level</th></tr>
@@ -532,7 +547,7 @@ for (const loc of locMatches) {
               <tr><td>Days 10 to 14 (milestone)</td><td>Regained birth weight</td><td>Regained birth weight</td><td>Failure to regain birth weight by day 14</td></tr>
             </tbody>
           </table>
-          <p>Birth weight returns by day 10 to 14 for most infants. After that milestone, parents can follow weekly change through the first month with the <a href="/calculators/baby-weight-loss/">baby weight loss calculator</a>, which applies the same percentage method to the regain curve. After the first month, the percentage from birth weight stops being the right measure. The <a href="/calculators/baby-weight-percentile/">baby weight percentile calculator</a> places the same weight on the WHO and CDC growth chart for the baby's age and sex, so parents can track growth month by month instead of against birth weight.</p>
+          <p>Birth weight returns by day 10 to 14 for most infants. After that milestone, parents can follow weekly change through the first month with the <a href="/calculators/baby-weight-loss/">baby weight loss calculator</a>, which applies the same percentage method to the regain curve. After the first month, the percentage from birth weight stops being the right measure. The <a href="/calculators/baby-weight-percentile/">baby weight percentile calculator</a> places the same weight on the WHO and CDC growth chart for the baby's age and sex, so parents can track growth month by month instead of against birth weight. After day 14, track weekly change with the <a href="/calculators/infant-weight-loss/">infant weight loss tracker</a>, which covers birth to 14 days and the weeks after.</p>
           <h3>Impact of Delivery Method (Vaginal vs. C-Section IV Fluids)</h3>
           <p>Mothers who undergo Cesarean delivery or receive high volumes of intrapartum IV fluids during labor often pass extra fluid to the newborn prior to birth. This temporary fluid expansion can raise initial weight loss readings by 2 to 4 percentage points during the first 48 hours as the infant excretes the excess fluid through diuresis. Pediatricians factor intrapartum IV fluid volume into their assessment of C-section newborn weight trajectories.</p>
           <h3>When to Call Your Pediatrician</h3>
@@ -550,6 +565,20 @@ for (const loc of locMatches) {
             <li>One consistent unit (grams) removes conversion error. Mixing ounces and grams introduces it.</li>
             <li>Home readings answer "is today within range." Clinic readings answer "is the trajectory within the guideline." Both serve the same decision: whether feeding is adequate.</li>
           </ul>
+          <h3>Tracking more than one weigh-in</h3>
+          <p>One weigh-in states one percentage. Two or three weigh-ins state a direction. The table below follows one baby from birth weight through the lowest point and back toward birth weight. Each row uses the same formula: birth weight minus current weight, divided by birth weight, times 100.</p>
+          <table>
+            <thead>
+              <tr><th>Day</th><th>Weight</th><th>Weight lost</th><th>Percent lost</th><th>Grams to regain</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Birth</td><td>3,400 g</td><td>0 g</td><td>0%</td><td>0 g</td></tr>
+              <tr><td>Day 3</td><td>3,150 g</td><td>250 g</td><td>7.35%</td><td>250 g</td></tr>
+              <tr><td>Day 5</td><td>3,230 g</td><td>170 g</td><td>5.0%</td><td>170 g</td></tr>
+              <tr><td>Day 10</td><td>3,400 g</td><td>0 g</td><td>0%</td><td>0 g</td></tr>
+            </tbody>
+          </table>
+          <p>Day 3 is the lowest point. Day 5 shows recovery. Day 10 shows birth weight regained. Continued loss after day 5, or no regain by day 14, needs assessment.</p>
           <h3>Unit Conversion Guide</h3>
           <table>
             <thead>
