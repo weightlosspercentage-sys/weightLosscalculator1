@@ -461,6 +461,91 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
           <p>
             A 5.71% reading sits inside the normal physiological range for a breastfed newborn on day 3.
           </p>
+          <p>
+            Second worked example. A baby weighed 3,400g at birth. At the first check-up a few days later, the scale shows 3,150g. Firstly, subtract current weight from birth weight: 3,400g − 3,150g = 250g. Secondly, divide the difference by birth weight: 250 ÷ 3,400 = 0.0735. Finally, multiply by 100 to state the result as a percentage: 7.35%.
+          </p>
+          <p>
+            A 7.35% reading sits just above the typical 7% line, so feeding should be reviewed and the baby weighed again soon. The baby still needs to regain 250g to return to birth weight.
+          </p>
+          <p>
+            Worked example in pounds and ounces. A baby born at 7 lb 8 oz now weighs 7 lb 0 oz. Convert both weights to total ounces first: 7 lb 8 oz equals 120 oz, and 7 lb 0 oz equals 112 oz. Subtract: 120 oz − 112 oz = 8 oz lost. Divide by birth weight and multiply by 100: 8 ÷ 120 × 100 = 6.7%. A 6.7% reading sits inside the normal range.
+          </p>
+          <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
+            How to use the calculator
+          </h3>
+          <p>
+            Firstly, enter the birth weight and pick its unit: grams, kilograms, or pounds and ounces. Secondly, enter the current weight in the same unit and the baby&apos;s age in hours. Finally, read the percentage lost, the grams lost, and the band the result falls in: below 7%, 7% to 10%, or above 10%.
+          </p>
+          <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
+            Newborn Weight Loss Chart: Worked Examples
+          </h3>
+          <p>
+            The table shows the result for common birth weights in kilograms and in pounds and ounces. The 10% loss line is 90% of birth weight: a baby who reaches that weight has lost exactly 10%.
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full text-left text-xs border border-slate-200 dark:border-slate-700 rounded-xl overflow-hidden">
+              <thead className="bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 font-bold">
+                <tr>
+                  <th className="p-3">Birth weight</th>
+                  <th className="p-3">Current weight</th>
+                  <th className="p-3">Weight lost</th>
+                  <th className="p-3">Percent lost</th>
+                  <th className="p-3">10% loss line</th>
+                  <th className="p-3">Band</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100 dark:divide-slate-800 text-slate-800 dark:text-slate-200">
+                <tr>
+                  <td className="p-3 font-semibold">3.5 kg</td>
+                  <td className="p-3">3.29 kg</td>
+                  <td className="p-3">210 g</td>
+                  <td className="p-3">6.0%</td>
+                  <td className="p-3">3,150 g</td>
+                  <td className="p-3">Typical range</td>
+                </tr>
+                <tr>
+                  <td className="p-3 font-semibold">3.2 kg</td>
+                  <td className="p-3">2.944 kg</td>
+                  <td className="p-3">256 g</td>
+                  <td className="p-3">8.0%</td>
+                  <td className="p-3">2,880 g</td>
+                  <td className="p-3">Review feeding</td>
+                </tr>
+                <tr>
+                  <td className="p-3 font-semibold">4.0 kg</td>
+                  <td className="p-3">3.56 kg</td>
+                  <td className="p-3">440 g</td>
+                  <td className="p-3">11.0%</td>
+                  <td className="p-3">3,600 g</td>
+                  <td className="p-3">Prompt medical advice</td>
+                </tr>
+                <tr>
+                  <td className="p-3 font-semibold">7 lb 8 oz</td>
+                  <td className="p-3">7 lb 0 oz</td>
+                  <td className="p-3">8 oz</td>
+                  <td className="p-3">6.7%</td>
+                  <td className="p-3">6 lb 12 oz</td>
+                  <td className="p-3">Typical range</td>
+                </tr>
+                <tr>
+                  <td className="p-3 font-semibold">8 lb 4 oz</td>
+                  <td className="p-3">7 lb 7 oz</td>
+                  <td className="p-3">13 oz</td>
+                  <td className="p-3">9.8%</td>
+                  <td className="p-3">7 lb 6.8 oz</td>
+                  <td className="p-3">Review feeding</td>
+                </tr>
+                <tr>
+                  <td className="p-3 font-semibold">2.8 kg</td>
+                  <td className="p-3">2.85 kg</td>
+                  <td className="p-3">Gained 50 g</td>
+                  <td className="p-3">+1.8%</td>
+                  <td className="p-3">2,520 g</td>
+                  <td className="p-3">Back to birth weight</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
         </div>
 
         <div className="space-y-3 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
@@ -569,7 +654,11 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
             <a href="/calculators/baby-weight-loss/" className="text-[#4950fc] dark:text-sky-400 font-bold hover:underline">
               baby weight tracker
             </a>
-            , which applies the same percentage method to the regain curve. Mothers can track their own recovery with the{' '}
+            , which applies the same percentage method to the regain curve. After the first month, the percentage from birth weight stops being the right measure. The{' '}
+            <a href="/calculators/baby-weight-percentile/" className="text-[#4950fc] dark:text-sky-400 font-bold hover:underline">
+              baby weight percentile calculator
+            </a>{' '}
+            places the same weight on the WHO and CDC growth chart for the baby&apos;s age and sex, so parents can track growth month by month instead of against birth weight. Mothers can track their own recovery with the{' '}
             <a href="/calculators/postpartum-weight-loss/" className="text-[#7334fd] dark:text-indigo-400 font-bold hover:underline">
               postpartum recovery calculator
             </a>
@@ -661,6 +750,48 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
           </p>
         </div>
 
+        <div className="space-y-3 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+          <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
+            Newborn weight loss questions
+          </h3>
+          <h4 className="text-sm sm:text-base font-bold text-slate-900 dark:text-white">
+            How do I calculate newborn weight loss percentage?
+          </h4>
+          <p>
+            Subtract current weight from birth weight, divide by birth weight, and multiply by 100. Example: 3,500g birth weight and 3,300g current weight gives (3,500 − 3,300) ÷ 3,500 × 100 = 5.71%. Use the same unit for both weights.
+          </p>
+          <h4 className="text-sm sm:text-base font-bold text-slate-900 dark:text-white">
+            How much weight should a newborn lose in the first week?
+          </h4>
+          <p>
+            Losing 5% to 7% of birth weight in the first 3 to 5 days is common. Breastfed babies typically lose up to 7%. Formula-fed babies typically lose 3% to 5%. A loss of 7% or more is a cue to review feeding. A loss of 10% or more calls for prompt medical assessment.
+          </p>
+          <h4 className="text-sm sm:text-base font-bold text-slate-900 dark:text-white">
+            When should a newborn regain birth weight?
+          </h4>
+          <p>
+            Most healthy newborns regain birth weight within 10 to 14 days after delivery, once maternal milk supply increases.
+          </p>
+          <h4 className="text-sm sm:text-base font-bold text-slate-900 dark:text-white">
+            What if my newborn lost more than 10 percent of birth weight?
+          </h4>
+          <p>
+            A loss above 10% exceeds the AAP guideline threshold. Contact a pediatrician immediately to assess hydration and the feeding plan. Do not wait for the next routine weigh-in.
+          </p>
+          <h4 className="text-sm sm:text-base font-bold text-slate-900 dark:text-white">
+            Do breastfed babies lose more weight than formula-fed babies?
+          </h4>
+          <p>
+            Breastfed babies tend to lose slightly more weight and regain it a bit more slowly, because milk supply takes two to five days to arrive fully while formula intake is consistent from the start. The 7% and 10% thresholds apply to healthy term babies regardless of feeding method.
+          </p>
+          <h4 className="text-sm sm:text-base font-bold text-slate-900 dark:text-white">
+            How do I calculate a baby&apos;s weight loss with pounds and ounces?
+          </h4>
+          <p>
+            Convert both weights into total ounces first: (pounds × 16) + ounces. Then subtract current ounces from birth ounces, divide by birth ounces, and multiply by 100. Example: 7 lb 8 oz is 120 oz and 7 lb 0 oz is 112 oz, so (120 − 112) ÷ 120 × 100 = 6.7%. The calculator above accepts pounds and ounces directly and does this math for you.
+          </p>
+        </div>
+
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-4 border-t border-slate-100 dark:border-slate-800 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
           <div className="space-y-2">
             <h3 className="font-bold text-slate-900 dark:text-white text-base">
@@ -677,7 +808,13 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
                 <a href="/calculators/baby-weight-loss/" className="text-[#4950fc] dark:text-sky-400 font-bold hover:underline">
                   Infant Weight Loss Tracker
                 </a>
-                . Monitor weekly weight percentiles beyond the 14-day newborn window.
+                . Monitor weekly weight change beyond the 14-day newborn window.
+              </li>
+              <li>
+                <a href="/calculators/baby-weight-percentile/" className="text-[#4950fc] dark:text-sky-400 font-bold hover:underline">
+                  Baby Weight Percentile Calculator
+                </a>
+                . Place the same weight on the WHO and CDC growth chart for the baby&apos;s age and sex after the first month.
               </li>
               <li>
                 <a href="/category/pregnancy/" className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline">

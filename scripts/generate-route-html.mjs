@@ -483,6 +483,26 @@ for (const loc of locMatches) {
           <p>The formula has three variables. The input variables are birth weight and current weight. The output variable is weight loss percentage.</p>
           <p>Worked example. Firstly, subtract current weight from birth weight: 3,500g − 3,300g = 200g. Secondly, divide the difference by birth weight: 200 ÷ 3,500 = 0.0571. Finally, multiply by 100 to state the result as a percentage: 5.71%.</p>
           <p>A 5.71% reading sits inside the normal physiological range for a breastfed newborn on day 3.</p>
+          <p>Second worked example. A baby weighed 3,400g at birth. At the first check-up a few days later, the scale shows 3,150g. Firstly, subtract current weight from birth weight: 3,400g − 3,150g = 250g. Secondly, divide the difference by birth weight: 250 ÷ 3,400 = 0.0735. Finally, multiply by 100 to state the result as a percentage: 7.35%.</p>
+          <p>A 7.35% reading sits just above the typical 7% line, so feeding should be reviewed and the baby weighed again soon. The baby still needs to regain 250g to return to birth weight.</p>
+          <p>Worked example in pounds and ounces. A baby born at 7 lb 8 oz now weighs 7 lb 0 oz. Convert both weights to total ounces first: 7 lb 8 oz equals 120 oz, and 7 lb 0 oz equals 112 oz. Subtract: 120 oz − 112 oz = 8 oz lost. Divide by birth weight and multiply by 100: 8 ÷ 120 × 100 = 6.7%. A 6.7% reading sits inside the normal range.</p>
+          <h3>How to use the calculator</h3>
+          <p>Firstly, enter the birth weight and pick its unit: grams, kilograms, or pounds and ounces. Secondly, enter the current weight in the same unit and the baby's age in hours. Finally, read the percentage lost, the grams lost, and the band the result falls in: below 7%, 7% to 10%, or above 10%.</p>
+          <h3>Newborn Weight Loss Chart: Worked Examples</h3>
+          <p>The table shows the result for common birth weights in kilograms and in pounds and ounces. The 10% loss line is 90% of birth weight: a baby who reaches that weight has lost exactly 10%.</p>
+          <table>
+            <thead>
+              <tr><th>Birth weight</th><th>Current weight</th><th>Weight lost</th><th>Percent lost</th><th>10% loss line</th><th>Band</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>3.5 kg</td><td>3.29 kg</td><td>210 g</td><td>6.0%</td><td>3,150 g</td><td>Typical range</td></tr>
+              <tr><td>3.2 kg</td><td>2.944 kg</td><td>256 g</td><td>8.0%</td><td>2,880 g</td><td>Review feeding</td></tr>
+              <tr><td>4.0 kg</td><td>3.56 kg</td><td>440 g</td><td>11.0%</td><td>3,600 g</td><td>Prompt medical advice</td></tr>
+              <tr><td>7 lb 8 oz</td><td>7 lb 0 oz</td><td>8 oz</td><td>6.7%</td><td>6 lb 12 oz</td><td>Typical range</td></tr>
+              <tr><td>8 lb 4 oz</td><td>7 lb 7 oz</td><td>13 oz</td><td>9.8%</td><td>7 lb 6.8 oz</td><td>Review feeding</td></tr>
+              <tr><td>2.8 kg</td><td>2.85 kg</td><td>Gained 50 g</td><td>+1.8%</td><td>2,520 g</td><td>Back to birth weight</td></tr>
+            </tbody>
+          </table>
           <h3>Safe Ranges vs. Warning Signs</h3>
           <table>
             <thead>
@@ -510,6 +530,7 @@ for (const loc of locMatches) {
               <tr><td>Days 10 to 14 (milestone)</td><td>Regained birth weight</td><td>Regained birth weight</td><td>Failure to regain birth weight by day 14</td></tr>
             </tbody>
           </table>
+          <p>Birth weight returns by day 10 to 14 for most infants. After that milestone, parents can follow weekly change through the first month with the <a href="/calculators/baby-weight-loss/">baby weight loss calculator</a>, which applies the same percentage method to the regain curve. After the first month, the percentage from birth weight stops being the right measure. The <a href="/calculators/baby-weight-percentile/">baby weight percentile calculator</a> places the same weight on the WHO and CDC growth chart for the baby's age and sex, so parents can track growth month by month instead of against birth weight.</p>
           <h3>Impact of Delivery Method (Vaginal vs. C-Section IV Fluids)</h3>
           <p>Mothers who undergo Cesarean delivery or receive high volumes of intrapartum IV fluids during labor often pass extra fluid to the newborn prior to birth. This temporary fluid expansion can raise initial weight loss readings by 2 to 4 percentage points during the first 48 hours as the infant excretes the excess fluid through diuresis. Pediatricians factor intrapartum IV fluid volume into their assessment of C-section newborn weight trajectories.</p>
           <h3>When to Call Your Pediatrician</h3>
@@ -546,7 +567,8 @@ for (const loc of locMatches) {
           <h3>Related Pediatric and Postpartum Calculators</h3>
           <ul>
             <li><a href="/calculators/postpartum-weight-loss/">Postpartum Weight Loss Calculator</a>. Track maternal weight recovery while breastfeeding safely.</li>
-            <li><a href="/calculators/baby-weight-loss/">Infant Weight Loss Tracker</a>. Monitor weekly weight percentiles beyond the 14-day newborn window.</li>
+            <li><a href="/calculators/baby-weight-loss/">Infant Weight Loss Tracker</a>. Monitor weekly weight change beyond the 14-day newborn window.</li>
+            <li><a href="/calculators/baby-weight-percentile/">Baby Weight Percentile Calculator</a>. Place the same weight on the WHO and CDC growth chart for the baby's age and sex after the first month.</li>
             <li><a href="/category/pregnancy/">Pregnancy Weight Gain Calculator</a>. Trimester-by-trimester gestational weight gain targets.</li>
             <li><a href="/">Master Weight Loss Percentage Calculator</a>. Standard body weight loss percentage tool for adults.</li>
           </ul>
@@ -558,6 +580,19 @@ for (const loc of locMatches) {
             <li>Centers for Disease Control and Prevention (CDC). Healthy Weight Guidelines.</li>
             <li>National Heart, Lung, and Blood Institute (NHLBI). Obesity Guidelines.</li>
           </ol>
+          <h3>Newborn weight loss questions</h3>
+          <h4>How do I calculate newborn weight loss percentage?</h4>
+          <p>Subtract current weight from birth weight, divide by birth weight, and multiply by 100. Example: 3,500g birth weight and 3,300g current weight gives (3,500 − 3,300) ÷ 3,500 × 100 = 5.71%. Use the same unit for both weights.</p>
+          <h4>How much weight should a newborn lose in the first week?</h4>
+          <p>Losing 5% to 7% of birth weight in the first 3 to 5 days is common. Breastfed babies typically lose up to 7%. Formula-fed babies typically lose 3% to 5%. A loss of 7% or more is a cue to review feeding. A loss of 10% or more calls for prompt medical assessment.</p>
+          <h4>When should a newborn regain birth weight?</h4>
+          <p>Most healthy newborns regain birth weight within 10 to 14 days after delivery, once maternal milk supply increases.</p>
+          <h4>What if my newborn lost more than 10 percent of birth weight?</h4>
+          <p>A loss above 10% exceeds the AAP guideline threshold. Contact a pediatrician immediately to assess hydration and the feeding plan. Do not wait for the next routine weigh-in.</p>
+          <h4>Do breastfed babies lose more weight than formula-fed babies?</h4>
+          <p>Breastfed babies tend to lose slightly more weight and regain it a bit more slowly, because milk supply takes two to five days to arrive fully while formula intake is consistent from the start. The 7% and 10% thresholds apply to healthy term babies regardless of feeding method.</p>
+          <h4>How do I calculate a baby's weight loss with pounds and ounces?</h4>
+          <p>Convert both weights into total ounces first: (pounds × 16) + ounces. Then subtract current ounces from birth ounces, divide by birth ounces, and multiply by 100. Example: 7 lb 8 oz is 120 oz and 7 lb 0 oz is 112 oz, so (120 − 112) ÷ 120 × 100 = 6.7%. The calculator above accepts pounds and ounces directly and does this math for you.</p>
           <h3>Medical Disclaimer</h3>
           <p>This calculator and guide are for educational purposes only and do not replace professional medical advice. Always consult a board-certified pediatrician or healthcare provider regarding infant weight loss, feeding concerns, or health evaluation.</p>
         </section>`;
