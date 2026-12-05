@@ -33,9 +33,9 @@ export const ScaleMilestoneRule: React.FC<ScaleMilestoneRuleProps> = ({
     <div className={compact ? 'space-y-2' : 'space-y-3'}>
       {(label || statusText) && (
         <div className="flex items-baseline justify-between gap-2 text-xs">
-          <span className="font-medium text-[#57534e] dark:text-[#b5afa6]">{label}</span>
+          <span className="font-medium text-[#666666] dark:text-[#d4d4d4]">{label}</span>
           {statusText && (
-            <span className="tabular-nums font-medium text-[#1c1917] dark:text-[#f5f3ef]">
+            <span className="tabular-nums font-medium text-[#231f20] dark:text-[#ffffff]">
               {statusText}
             </span>
           )}
@@ -45,10 +45,10 @@ export const ScaleMilestoneRule: React.FC<ScaleMilestoneRuleProps> = ({
       {/* Ruled scale track */}
       <div className="relative pt-2 pb-5 select-none" aria-label={`Weight loss progress: ${safePercent.toFixed(1)}%`}>
         {/* Base 1px neutral rule */}
-        <div className="relative h-px w-full bg-[#d6d0c4] dark:bg-[#3f3a34]">
+        <div className="relative h-px w-full bg-[#d4d4d4] dark:bg-[#333333]">
           {/* Subtle terracotta filled rule up to current loss */}
           <div
-            className="absolute left-0 top-0 h-[2px] -translate-y-[0.5px] bg-[#c2410c] dark:bg-[#ea580c] transition-all duration-200"
+            className="absolute left-0 top-0 h-[2px] -translate-y-[0.5px] bg-[#02838d] dark:bg-[#02838d] transition-all duration-200"
             style={{ width: `${clampedRatio}%` }}
           />
 
@@ -60,7 +60,7 @@ export const ScaleMilestoneRule: React.FC<ScaleMilestoneRuleProps> = ({
             return (
               <span
                 key={val}
-                className="absolute top-0 h-1.5 w-px -translate-x-1/2 bg-[#e5e1d8] dark:bg-[#332f2b]"
+                className="absolute top-0 h-1.5 w-px -translate-x-1/2 bg-[#e5e5e5] dark:bg-[#333333]"
                 style={{ left: `${pos}%` }}
                 aria-hidden="true"
               />
@@ -88,18 +88,18 @@ export const ScaleMilestoneRule: React.FC<ScaleMilestoneRuleProps> = ({
                 <span
                   className={`block -translate-x-1/2 -translate-y-1 transition-colors duration-200 ${
                     reached
-                      ? 'h-3 w-[2px] bg-[#c2410c] dark:bg-[#ea580c]'
+                      ? 'h-3 w-[2px] bg-[#02838d] dark:bg-[#02838d]'
                       : isMilestone
-                      ? 'h-2.5 w-px bg-[#a8a29e] dark:bg-[#57534e]'
-                      : 'h-2 w-px bg-[#d6d0c4] dark:bg-[#3f3a34]'
+                      ? 'h-2.5 w-px bg-[#a3a3a3] dark:bg-[#666666]'
+                      : 'h-2 w-px bg-[#d4d4d4] dark:bg-[#333333]'
                   }`}
                   aria-hidden="true"
                 />
                 <span
                   className={`block mt-1.5 text-[11px] leading-none tabular-nums whitespace-nowrap ${alignClass} ${
                     reached
-                      ? 'font-medium text-[#c2410c] dark:text-[#ea580c]'
-                      : 'font-normal text-[#78716c] dark:text-[#8c857d]'
+                      ? 'font-medium text-[#02838d] dark:text-[#2dd4bf]'
+                      : 'font-normal text-[#666666] dark:text-[#a3a3a3]'
                   }`}
                 >
                   {tick}%
@@ -111,7 +111,7 @@ export const ScaleMilestoneRule: React.FC<ScaleMilestoneRuleProps> = ({
           {/* Current position needle tick */}
           {safePercent > 0 && (
             <span
-              className="absolute top-0 -translate-x-1/2 -translate-y-1.5 h-3.5 w-[2px] bg-[#c2410c] dark:bg-[#ea580c] transition-all duration-200"
+              className="absolute top-0 -translate-x-1/2 -translate-y-1.5 h-3.5 w-[2px] bg-[#02838d] dark:bg-[#02838d] transition-all duration-200"
               style={{ left: `${clampedRatio}%` }}
               aria-hidden="true"
             />

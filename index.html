@@ -15,7 +15,7 @@
     <link rel="alternate" hreflang="it" href="https://www.weightlosspercentage.com/it/" />
     <link rel="alternate" hreflang="x-default" href="https://www.weightlosspercentage.com/" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#1c1917" />
+    <meta name="theme-color" content="#ffffff" />
     <meta name="google-adsense-account" content="ca-pub-7203223934454111" />
     <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com" />
     <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin />
@@ -24,21 +24,27 @@
     <style id="critical-path-css">
       :root {
         color-scheme: light;
-        --cp-bg: #faf9f7;
-        --cp-surface: #ffffff;
-        --cp-text: #1c1917;
-        --cp-muted: #57534e;
-        --cp-border: #e5e1d8;
-        --cp-accent: #c2410c;
+        --cp-bg: #ffffff;
+        --cp-surface: #000000;
+        --cp-bg-secondary: #000000;
+        --cp-text: #231f20;
+        --cp-muted: #666666;
+        --cp-on-surface: #ffffff;
+        --cp-on-surface-muted: #d4d4d4;
+        --cp-border: #e5e5e5;
+        --cp-accent: #02838d;
       }
       html.dark {
         color-scheme: dark;
-        --cp-bg: #141210;
-        --cp-surface: #1c1917;
-        --cp-text: #f5f3ef;
-        --cp-muted: #b5afa6;
-        --cp-border: #332f2b;
-        --cp-accent: #ea580c;
+        --cp-bg: #000000;
+        --cp-surface: #231f20;
+        --cp-bg-secondary: #231f20;
+        --cp-text: #ffffff;
+        --cp-muted: #d4d4d4;
+        --cp-on-surface: #ffffff;
+        --cp-on-surface-muted: #d4d4d4;
+        --cp-border: #333333;
+        --cp-accent: #2dd4bf;
       }
       *, *::before, *::after {
         box-sizing: border-box;
@@ -61,6 +67,7 @@
         height: 48px;
         display: flex;
         align-items: center;
+        color: var(--cp-on-surface);
       }
       .cp-container {
         width: 100%;
@@ -74,23 +81,23 @@
         gap: 0.5rem;
         font-weight: 600;
         font-size: 1rem;
-        color: var(--cp-text);
+        color: var(--cp-on-surface);
         text-decoration: none;
       }
       .cp-brand-badge {
         width: 2rem;
         height: 2rem;
         border-radius: 8px;
-        background: #1c1917;
-        color: #faf9f7;
+        background: #ffffff;
+        color: #000000;
         display: inline-flex;
         align-items: center;
         justify-content: center;
         font-weight: 600;
       }
       html.dark .cp-brand-badge {
-        background: #f5f3ef;
-        color: #1c1917;
+        background: #ffffff;
+        color: #231f20;
       }
       .cp-main {
         max-width: 80rem;
@@ -121,7 +128,8 @@
         max-width: 56rem;
       }
       .cp-hero-card {
-        background: var(--cp-surface);
+        background: var(--cp-bg-secondary);
+        color: var(--cp-on-surface);
         border: 1px solid var(--cp-border);
         border-radius: 14px;
         min-height: 420px;
@@ -272,7 +280,7 @@
       }
     </script>
   </head>
-  <body class="bg-[#faf9f7] text-[#1c1917] antialiased selection:bg-[#c2410c] selection:text-white">
+  <body class="bg-[#ffffff] text-[#231f20] antialiased selection:bg-[#02838d] selection:text-white">
     <div id="root">
       <!-- Critical Path Above-the-Fold HTML Shell for Immediate FCP & LCP before JS Hydration -->
       <div class="cp-shell-header">
@@ -292,13 +300,13 @@
           Enter your starting weight and current weight below to see your exact weight loss percentage, check a newborn’s first-week weight change, or find your daily calorie target.
         </p>
         <div class="cp-hero-card" aria-busy="true">
-          <div style="font-size: 0.8125rem; font-weight: 500; color: var(--cp-muted);">
+          <div style="font-size: 0.8125rem; font-weight: 500; color: var(--cp-on-surface-muted);">
             Your weight loss percentage
           </div>
           <div style="font-size: 2.75rem; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--cp-accent); margin-top: 0.25rem;">
-            -10% <span style="font-size: 1rem; font-weight: 400; color: var(--cp-muted);">(-21.5 lbs)</span>
+            -10% <span style="font-size: 1rem; font-weight: 400; color: var(--cp-on-surface-muted);">(-21.5 lbs)</span>
           </div>
-          <div style="font-size: 0.8125rem; color: var(--cp-muted); margin-top: 0.5rem;">
+          <div style="font-size: 0.8125rem; color: var(--cp-on-surface-muted); margin-top: 0.5rem;">
             Formula: ((Starting Weight − Current Weight) ÷ Starting Weight) × 100
           </div>
         </div>
@@ -307,179 +315,179 @@
 
     <noscript>
       <nav aria-label="Directory Navigation" style="padding: 2rem 1rem; max-width: 80rem; margin: 0 auto; font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;">
-        <h2 style="font-size: 1.4rem; font-weight: 600; margin: 0 0 1rem; color: #1c1917;">Site Directory &amp; Health Calculators Index</h2>
+        <h2 style="font-size: 1.4rem; font-weight: 600; margin: 0 0 1rem; color: #231f20;">Site Directory &amp; Health Calculators Index</h2>
         <section style="margin-bottom: 1.5rem;">
-          <h3 style="font-size: 1.05rem; font-weight: 600; margin: 0.5rem 0; border-bottom: 1px solid #e5e1d8; padding-bottom: 0.35rem;">Calculators (69)</h3>
+          <h3 style="font-size: 1.05rem; font-weight: 600; margin: 0.5rem 0; border-bottom: 1px solid #e5e5e5; padding-bottom: 0.35rem;">Calculators (69)</h3>
           <ul style="list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 0.4rem; font-size: 0.85rem;">
-            <li><a href="/" style="color: #1c1917; text-decoration: underline;">Weight Loss Percentage Calculator (Home)</a></li>
-            <li><a href="/au/calculators/baby-weight-loss/" style="color: #1c1917; text-decoration: underline;">Baby Weight Loss Calculator (lbs/oz &amp; Grams)</a></li>
-            <li><a href="/au/calculators/bariatric-surgery-weight-loss/" style="color: #1c1917; text-decoration: underline;">Bariatric Weight Loss Calculator by Month (%EWL, RNY Bypass, Sleeve &amp; Duodenal Switch)</a></li>
-            <li><a href="/au/calculators/biggest-loser/" style="color: #1c1917; text-decoration: underline;">Weight Loss Percentage Calculator Australia (kg, lbs &amp; Baby)</a></li>
-            <li><a href="/au/calculators/bmr/" style="color: #1c1917; text-decoration: underline;">BMR &amp; Daily Calorie Calculator (Mifflin-St Jeor TDEE + Weekly Forecast)</a></li>
-            <li><a href="/au/calculators/calorie-deficit/" style="color: #1c1917; text-decoration: underline;">Calorie Deficit &amp; 12-Week Weight Loss Projection Calculator (BMR + TDEE)</a></li>
-            <li><a href="/au/calculators/calorie/" style="color: #1c1917; text-decoration: underline;">BMR &amp; Daily Calorie Calculator (Mifflin-St Jeor TDEE + Weekly Forecast)</a></li>
-            <li><a href="/au/calculators/newborn-weight-loss/" style="color: #1c1917; text-decoration: underline;">Newborn &amp; Infant Weight Loss Percentage Calculator (lbs/oz &amp; Grams)</a></li>
-            <li><a href="/au/calculators/tdee/" style="color: #1c1917; text-decoration: underline;">TDEE Calculator — Total Daily Energy Expenditure (BMR × Activity)</a></li>
-            <li><a href="/au/calculators/walking/" style="color: #1c1917; text-decoration: underline;">Walking Calorie &amp; Weight Loss Calculator (Speed, Incline &amp; Distance)</a></li>
-            <li><a href="/au/calculators/weight-loss/" style="color: #1c1917; text-decoration: underline;">Weight Loss Percentage Calculator Australia (kg, lbs &amp; Baby)</a></li>
-            <li><a href="/ca/calculators/baby-weight-loss/" style="color: #1c1917; text-decoration: underline;">Baby Weight Loss Calculator (lbs/oz &amp; Grams)</a></li>
-            <li><a href="/ca/calculators/bariatric-surgery-weight-loss/" style="color: #1c1917; text-decoration: underline;">Bariatric Weight Loss Calculator by Month (%EWL, RNY Bypass, Sleeve &amp; Duodenal Switch)</a></li>
-            <li><a href="/ca/calculators/biggest-loser/" style="color: #1c1917; text-decoration: underline;">Weight Loss Percentage Calculator Canada (lbs, kg &amp; Newborn)</a></li>
-            <li><a href="/ca/calculators/bmr/" style="color: #1c1917; text-decoration: underline;">BMR &amp; Daily Calorie Calculator (Mifflin-St Jeor TDEE + Weekly Forecast)</a></li>
-            <li><a href="/ca/calculators/calorie-deficit/" style="color: #1c1917; text-decoration: underline;">Calorie Deficit &amp; 12-Week Weight Loss Projection Calculator (BMR + TDEE)</a></li>
-            <li><a href="/ca/calculators/calorie/" style="color: #1c1917; text-decoration: underline;">BMR &amp; Daily Calorie Calculator (Mifflin-St Jeor TDEE + Weekly Forecast)</a></li>
-            <li><a href="/ca/calculators/newborn-weight-loss/" style="color: #1c1917; text-decoration: underline;">Newborn &amp; Infant Weight Loss Percentage Calculator (lbs/oz &amp; Grams)</a></li>
-            <li><a href="/ca/calculators/tdee/" style="color: #1c1917; text-decoration: underline;">TDEE Calculator — Total Daily Energy Expenditure (BMR × Activity)</a></li>
-            <li><a href="/ca/calculators/weight-loss/" style="color: #1c1917; text-decoration: underline;">Weight Loss Percentage Calculator Canada (lbs, kg &amp; Newborn)</a></li>
-            <li><a href="/calculators/" style="color: #1c1917; text-decoration: underline;">Weight Loss &amp; Clinical Health Calculators Hub (All Tools)</a></li>
-            <li><a href="/calculators/baby-weight-loss/" style="color: #1c1917; text-decoration: underline;">Baby Weight Loss Calculator (lbs/oz &amp; Grams)</a></li>
-            <li><a href="/calculators/bariatric-surgery-weight-loss/" style="color: #1c1917; text-decoration: underline;">Bariatric Weight Loss Calculator by Month (%EWL, RNY Bypass, Sleeve &amp; Duodenal Switch)</a></li>
-            <li><a href="/calculators/biggest-loser/" style="color: #1c1917; text-decoration: underline;">Weight Loss Percentage Calculator (lbs, kg &amp; Newborn Formula)</a></li>
-            <li><a href="/calculators/bmr/" style="color: #1c1917; text-decoration: underline;">BMR &amp; Daily Calorie Calculator (Mifflin-St Jeor TDEE + Weekly Forecast)</a></li>
-            <li><a href="/calculators/body-fat-percentage/" style="color: #1c1917; text-decoration: underline;">Weight Loss Percentage Calculator (lbs, kg &amp; Newborn Formula)</a></li>
-            <li><a href="/calculators/calorie-deficit/" style="color: #1c1917; text-decoration: underline;">Calorie Deficit &amp; 12-Week Weight Loss Projection Calculator (BMR + TDEE)</a></li>
-            <li><a href="/calculators/cycling/" style="color: #1c1917; text-decoration: underline;">Cycling Calorie &amp; Weight Loss Calculator (Speed, Power &amp; Duration)</a></li>
-            <li><a href="/calculators/fat-loss/" style="color: #1c1917; text-decoration: underline;">Fat Loss Percentage Calculator (Track Fat vs. Scale Weight)</a></li>
-            <li><a href="/calculators/glp1-weight-loss/" style="color: #1c1917; text-decoration: underline;">GLP-1, Semaglutide, Tirzepatide &amp; Mounjaro Weight Loss Calculator (+ FDA Titration PDF)</a></li>
-            <li><a href="/calculators/how-much-weight-can-i-lose-in-a-month/" style="color: #1c1917; text-decoration: underline;">How Much Weight Can I Lose in a Month Calculator (Safe Pace + Timeline)</a></li>
-            <li><a href="/calculators/infant-weight-loss/" style="color: #1c1917; text-decoration: underline;">Newborn &amp; Infant Weight Loss Percentage Calculator (lbs/oz &amp; Grams)</a></li>
-            <li><a href="/calculators/keto/" style="color: #1c1917; text-decoration: underline;">Keto Diet Calculator (Macros + Expected Weight Loss)</a></li>
-            <li><a href="/calculators/newborn-weight-loss/" style="color: #1c1917; text-decoration: underline;">Newborn &amp; Infant Weight Loss Percentage Calculator (lbs/oz &amp; Grams)</a></li>
-            <li><a href="/calculators/omad-weight-loss/" style="color: #1c1917; text-decoration: underline;">OMAD &amp; Intermittent Fasting Weight Loss Calculator (Fat vs. Water)</a></li>
-            <li><a href="/calculators/postpartum-weight-loss/" style="color: #1c1917; text-decoration: underline;">Postpartum &amp; Breastfeeding Weight Loss Calorie Calculator</a></li>
-            <li><a href="/calculators/rowing/" style="color: #1c1917; text-decoration: underline;">Rowing Machine Calorie &amp; Weight Loss Calculator (Split &amp; Intensity)</a></li>
-            <li><a href="/calculators/running/" style="color: #1c1917; text-decoration: underline;">Running Calorie &amp; Weight Loss Calculator (Pace, Distance &amp; Burn)</a></li>
-            <li><a href="/calculators/smoothie/" style="color: #1c1917; text-decoration: underline;">Weight Loss Percentage Calculator (lbs, kg &amp; Newborn Formula)</a></li>
-            <li><a href="/calculators/tdee/" style="color: #1c1917; text-decoration: underline;">TDEE Calculator — Total Daily Energy Expenditure (BMR × Activity)</a></li>
-            <li><a href="/calculators/walking/" style="color: #1c1917; text-decoration: underline;">Walking Calorie &amp; Weight Loss Calculator (Speed, Incline &amp; Distance)</a></li>
-            <li><a href="/calculators/water-fasting-weight-loss/" style="color: #1c1917; text-decoration: underline;">Water Fast Weight Loss Calculator (24h, 72h, 7-Day &amp; OMAD Fat Loss)</a></li>
-            <li><a href="/calculators/water-intake/" style="color: #1c1917; text-decoration: underline;">Water Intake Calculator for Weight Loss (Daily ml by Body Weight)</a></li>
-            <li><a href="/calculators/weight-loss/" style="color: #1c1917; text-decoration: underline;">Weight Loss Percentage Calculator (lbs, kg &amp; Newborn Formula)</a></li>
-            <li><a href="/de/calculators/weight-loss/" style="color: #1c1917; text-decoration: underline;">Gewichtsverlust-Rechner (Weight Loss Calculator) | Prozent, Neugeborene &amp; BMR</a></li>
-            <li><a href="/it/calculators/bmr/" style="color: #1c1917; text-decoration: underline;">BMR &amp; Daily Calorie Calculator (Mifflin-St Jeor TDEE + Weekly Forecast)</a></li>
-            <li><a href="/it/calculators/tdee/" style="color: #1c1917; text-decoration: underline;">TDEE Calculator — Total Daily Energy Expenditure (BMR × Activity)</a></li>
-            <li><a href="/it/calculators/weight-loss/" style="color: #1c1917; text-decoration: underline;">Calcolatore Perdita di Peso (Weight Loss Calculator) | Percentuale, Neonato &amp; BMR</a></li>
-            <li><a href="/ru/calculators/fat-loss/" style="color: #1c1917; text-decoration: underline;">Fat Loss Percentage Calculator (Track Fat vs. Scale Weight)</a></li>
-            <li><a href="/ru/calculators/walking/" style="color: #1c1917; text-decoration: underline;">Walking Calorie &amp; Weight Loss Calculator (Speed, Incline &amp; Distance)</a></li>
-            <li><a href="/ru/calculators/weight-loss/" style="color: #1c1917; text-decoration: underline;">Калькулятор потери веса (Weight Loss Calculator) | Процент, Новорожденные и BMR</a></li>
-            <li><a href="/uk/calculators/baby-weight-loss/" style="color: #1c1917; text-decoration: underline;">Baby Weight Loss Calculator UK (lbs/oz &amp; Grams)</a></li>
-            <li><a href="/uk/calculators/bariatric-surgery-weight-loss/" style="color: #1c1917; text-decoration: underline;">Bariatric Weight Loss Calculator by Month (%EWL, RNY Bypass, Sleeve &amp; Duodenal Switch)</a></li>
-            <li><a href="/uk/calculators/biggest-loser/" style="color: #1c1917; text-decoration: underline;">Weight Loss Percentage Calculator UK (kg, lbs &amp; Baby Weight)</a></li>
-            <li><a href="/uk/calculators/bmr/" style="color: #1c1917; text-decoration: underline;">BMR &amp; Daily Calorie Calculator (Mifflin-St Jeor TDEE + Weekly Forecast)</a></li>
-            <li><a href="/uk/calculators/calorie-deficit/" style="color: #1c1917; text-decoration: underline;">Calorie Deficit &amp; 12-Week Weight Loss Projection Calculator (BMR + TDEE)</a></li>
-            <li><a href="/uk/calculators/fat-loss/" style="color: #1c1917; text-decoration: underline;">Fat Loss Percentage Calculator (Track Fat vs. Scale Weight)</a></li>
-            <li><a href="/uk/calculators/keto/" style="color: #1c1917; text-decoration: underline;">Keto Diet Calculator (Macros + Expected Weight Loss)</a></li>
-            <li><a href="/uk/calculators/newborn-weight-loss/" style="color: #1c1917; text-decoration: underline;">Baby &amp; Newborn Weight Loss Calculator UK (lbs/oz &amp; Grams)</a></li>
-            <li><a href="/uk/calculators/postpartum-weight-loss/" style="color: #1c1917; text-decoration: underline;">Postpartum &amp; Breastfeeding Weight Loss Calorie Calculator</a></li>
-            <li><a href="/uk/calculators/tdee/" style="color: #1c1917; text-decoration: underline;">TDEE Calculator — Total Daily Energy Expenditure (BMR × Activity)</a></li>
-            <li><a href="/uk/calculators/walking/" style="color: #1c1917; text-decoration: underline;">Walking Calorie &amp; Weight Loss Calculator (Speed, Incline &amp; Distance)</a></li>
-            <li><a href="/uk/calculators/weight-loss/" style="color: #1c1917; text-decoration: underline;">Weight Loss Percentage Calculator UK (kg, lbs &amp; Baby Weight)</a></li>
-            <li><a href="/zh/calculators/calorie-deficit/" style="color: #1c1917; text-decoration: underline;">Calorie Deficit &amp; 12-Week Weight Loss Projection Calculator (BMR + TDEE)</a></li>
-            <li><a href="/zh/calculators/walking/" style="color: #1c1917; text-decoration: underline;">Walking Calorie &amp; Weight Loss Calculator (Speed, Incline &amp; Distance)</a></li>
-            <li><a href="/zh/calculators/weight-loss/" style="color: #1c1917; text-decoration: underline;">减重百分比计算器 (Weight Loss Calculator) | 成人、新生儿体重与基础代谢 BMR</a></li>
-                      <li><a href="/calculators/bmi/" style="color: #1c1917; text-decoration: underline;">BMI Calculator: Check Your BMI Online in kg/cm or lbs/inches</a></li>
-            <li><a href="/calculators/bmi-chart/" style="color: #1c1917; text-decoration: underline;">BMI Chart for Women and Men: BMI by Age and Category</a></li>
-            <li><a href="/calculators/ideal-weight/" style="color: #1c1917; text-decoration: underline;">Ideal Weight by Height: Healthy Weight Range and Table</a></li>
+            <li><a href="/" style="color: #231f20; text-decoration: underline;">Weight Loss Percentage Calculator (Home)</a></li>
+            <li><a href="/au/calculators/baby-weight-loss/" style="color: #231f20; text-decoration: underline;">Baby Weight Loss Calculator (lbs/oz &amp; Grams)</a></li>
+            <li><a href="/au/calculators/bariatric-surgery-weight-loss/" style="color: #231f20; text-decoration: underline;">Bariatric Weight Loss Calculator by Month (%EWL, RNY Bypass, Sleeve &amp; Duodenal Switch)</a></li>
+            <li><a href="/au/calculators/biggest-loser/" style="color: #231f20; text-decoration: underline;">Weight Loss Percentage Calculator Australia (kg, lbs &amp; Baby)</a></li>
+            <li><a href="/au/calculators/bmr/" style="color: #231f20; text-decoration: underline;">BMR &amp; Daily Calorie Calculator (Mifflin-St Jeor TDEE + Weekly Forecast)</a></li>
+            <li><a href="/au/calculators/calorie-deficit/" style="color: #231f20; text-decoration: underline;">Calorie Deficit &amp; 12-Week Weight Loss Projection Calculator (BMR + TDEE)</a></li>
+            <li><a href="/au/calculators/calorie/" style="color: #231f20; text-decoration: underline;">BMR &amp; Daily Calorie Calculator (Mifflin-St Jeor TDEE + Weekly Forecast)</a></li>
+            <li><a href="/au/calculators/newborn-weight-loss/" style="color: #231f20; text-decoration: underline;">Newborn &amp; Infant Weight Loss Percentage Calculator (lbs/oz &amp; Grams)</a></li>
+            <li><a href="/au/calculators/tdee/" style="color: #231f20; text-decoration: underline;">TDEE Calculator — Total Daily Energy Expenditure (BMR × Activity)</a></li>
+            <li><a href="/au/calculators/walking/" style="color: #231f20; text-decoration: underline;">Walking Calorie &amp; Weight Loss Calculator (Speed, Incline &amp; Distance)</a></li>
+            <li><a href="/au/calculators/weight-loss/" style="color: #231f20; text-decoration: underline;">Weight Loss Percentage Calculator Australia (kg, lbs &amp; Baby)</a></li>
+            <li><a href="/ca/calculators/baby-weight-loss/" style="color: #231f20; text-decoration: underline;">Baby Weight Loss Calculator (lbs/oz &amp; Grams)</a></li>
+            <li><a href="/ca/calculators/bariatric-surgery-weight-loss/" style="color: #231f20; text-decoration: underline;">Bariatric Weight Loss Calculator by Month (%EWL, RNY Bypass, Sleeve &amp; Duodenal Switch)</a></li>
+            <li><a href="/ca/calculators/biggest-loser/" style="color: #231f20; text-decoration: underline;">Weight Loss Percentage Calculator Canada (lbs, kg &amp; Newborn)</a></li>
+            <li><a href="/ca/calculators/bmr/" style="color: #231f20; text-decoration: underline;">BMR &amp; Daily Calorie Calculator (Mifflin-St Jeor TDEE + Weekly Forecast)</a></li>
+            <li><a href="/ca/calculators/calorie-deficit/" style="color: #231f20; text-decoration: underline;">Calorie Deficit &amp; 12-Week Weight Loss Projection Calculator (BMR + TDEE)</a></li>
+            <li><a href="/ca/calculators/calorie/" style="color: #231f20; text-decoration: underline;">BMR &amp; Daily Calorie Calculator (Mifflin-St Jeor TDEE + Weekly Forecast)</a></li>
+            <li><a href="/ca/calculators/newborn-weight-loss/" style="color: #231f20; text-decoration: underline;">Newborn &amp; Infant Weight Loss Percentage Calculator (lbs/oz &amp; Grams)</a></li>
+            <li><a href="/ca/calculators/tdee/" style="color: #231f20; text-decoration: underline;">TDEE Calculator — Total Daily Energy Expenditure (BMR × Activity)</a></li>
+            <li><a href="/ca/calculators/weight-loss/" style="color: #231f20; text-decoration: underline;">Weight Loss Percentage Calculator Canada (lbs, kg &amp; Newborn)</a></li>
+            <li><a href="/calculators/" style="color: #231f20; text-decoration: underline;">Weight Loss &amp; Clinical Health Calculators Hub (All Tools)</a></li>
+            <li><a href="/calculators/baby-weight-loss/" style="color: #231f20; text-decoration: underline;">Baby Weight Loss Calculator (lbs/oz &amp; Grams)</a></li>
+            <li><a href="/calculators/bariatric-surgery-weight-loss/" style="color: #231f20; text-decoration: underline;">Bariatric Weight Loss Calculator by Month (%EWL, RNY Bypass, Sleeve &amp; Duodenal Switch)</a></li>
+            <li><a href="/calculators/biggest-loser/" style="color: #231f20; text-decoration: underline;">Weight Loss Percentage Calculator (lbs, kg &amp; Newborn Formula)</a></li>
+            <li><a href="/calculators/bmr/" style="color: #231f20; text-decoration: underline;">BMR &amp; Daily Calorie Calculator (Mifflin-St Jeor TDEE + Weekly Forecast)</a></li>
+            <li><a href="/calculators/body-fat-percentage/" style="color: #231f20; text-decoration: underline;">Weight Loss Percentage Calculator (lbs, kg &amp; Newborn Formula)</a></li>
+            <li><a href="/calculators/calorie-deficit/" style="color: #231f20; text-decoration: underline;">Calorie Deficit &amp; 12-Week Weight Loss Projection Calculator (BMR + TDEE)</a></li>
+            <li><a href="/calculators/cycling/" style="color: #231f20; text-decoration: underline;">Cycling Calorie &amp; Weight Loss Calculator (Speed, Power &amp; Duration)</a></li>
+            <li><a href="/calculators/fat-loss/" style="color: #231f20; text-decoration: underline;">Fat Loss Percentage Calculator (Track Fat vs. Scale Weight)</a></li>
+            <li><a href="/calculators/glp1-weight-loss/" style="color: #231f20; text-decoration: underline;">GLP-1, Semaglutide, Tirzepatide &amp; Mounjaro Weight Loss Calculator (+ FDA Titration PDF)</a></li>
+            <li><a href="/calculators/how-much-weight-can-i-lose-in-a-month/" style="color: #231f20; text-decoration: underline;">How Much Weight Can I Lose in a Month Calculator (Safe Pace + Timeline)</a></li>
+            <li><a href="/calculators/infant-weight-loss/" style="color: #231f20; text-decoration: underline;">Newborn &amp; Infant Weight Loss Percentage Calculator (lbs/oz &amp; Grams)</a></li>
+            <li><a href="/calculators/keto/" style="color: #231f20; text-decoration: underline;">Keto Diet Calculator (Macros + Expected Weight Loss)</a></li>
+            <li><a href="/calculators/newborn-weight-loss/" style="color: #231f20; text-decoration: underline;">Newborn &amp; Infant Weight Loss Percentage Calculator (lbs/oz &amp; Grams)</a></li>
+            <li><a href="/calculators/omad-weight-loss/" style="color: #231f20; text-decoration: underline;">OMAD &amp; Intermittent Fasting Weight Loss Calculator (Fat vs. Water)</a></li>
+            <li><a href="/calculators/postpartum-weight-loss/" style="color: #231f20; text-decoration: underline;">Postpartum &amp; Breastfeeding Weight Loss Calorie Calculator</a></li>
+            <li><a href="/calculators/rowing/" style="color: #231f20; text-decoration: underline;">Rowing Machine Calorie &amp; Weight Loss Calculator (Split &amp; Intensity)</a></li>
+            <li><a href="/calculators/running/" style="color: #231f20; text-decoration: underline;">Running Calorie &amp; Weight Loss Calculator (Pace, Distance &amp; Burn)</a></li>
+            <li><a href="/calculators/smoothie/" style="color: #231f20; text-decoration: underline;">Weight Loss Percentage Calculator (lbs, kg &amp; Newborn Formula)</a></li>
+            <li><a href="/calculators/tdee/" style="color: #231f20; text-decoration: underline;">TDEE Calculator — Total Daily Energy Expenditure (BMR × Activity)</a></li>
+            <li><a href="/calculators/walking/" style="color: #231f20; text-decoration: underline;">Walking Calorie &amp; Weight Loss Calculator (Speed, Incline &amp; Distance)</a></li>
+            <li><a href="/calculators/water-fasting-weight-loss/" style="color: #231f20; text-decoration: underline;">Water Fast Weight Loss Calculator (24h, 72h, 7-Day &amp; OMAD Fat Loss)</a></li>
+            <li><a href="/calculators/water-intake/" style="color: #231f20; text-decoration: underline;">Water Intake Calculator for Weight Loss (Daily ml by Body Weight)</a></li>
+            <li><a href="/calculators/weight-loss/" style="color: #231f20; text-decoration: underline;">Weight Loss Percentage Calculator (lbs, kg &amp; Newborn Formula)</a></li>
+            <li><a href="/de/calculators/weight-loss/" style="color: #231f20; text-decoration: underline;">Gewichtsverlust-Rechner (Weight Loss Calculator) | Prozent, Neugeborene &amp; BMR</a></li>
+            <li><a href="/it/calculators/bmr/" style="color: #231f20; text-decoration: underline;">BMR &amp; Daily Calorie Calculator (Mifflin-St Jeor TDEE + Weekly Forecast)</a></li>
+            <li><a href="/it/calculators/tdee/" style="color: #231f20; text-decoration: underline;">TDEE Calculator — Total Daily Energy Expenditure (BMR × Activity)</a></li>
+            <li><a href="/it/calculators/weight-loss/" style="color: #231f20; text-decoration: underline;">Calcolatore Perdita di Peso (Weight Loss Calculator) | Percentuale, Neonato &amp; BMR</a></li>
+            <li><a href="/ru/calculators/fat-loss/" style="color: #231f20; text-decoration: underline;">Fat Loss Percentage Calculator (Track Fat vs. Scale Weight)</a></li>
+            <li><a href="/ru/calculators/walking/" style="color: #231f20; text-decoration: underline;">Walking Calorie &amp; Weight Loss Calculator (Speed, Incline &amp; Distance)</a></li>
+            <li><a href="/ru/calculators/weight-loss/" style="color: #231f20; text-decoration: underline;">Калькулятор потери веса (Weight Loss Calculator) | Процент, Новорожденные и BMR</a></li>
+            <li><a href="/uk/calculators/baby-weight-loss/" style="color: #231f20; text-decoration: underline;">Baby Weight Loss Calculator UK (lbs/oz &amp; Grams)</a></li>
+            <li><a href="/uk/calculators/bariatric-surgery-weight-loss/" style="color: #231f20; text-decoration: underline;">Bariatric Weight Loss Calculator by Month (%EWL, RNY Bypass, Sleeve &amp; Duodenal Switch)</a></li>
+            <li><a href="/uk/calculators/biggest-loser/" style="color: #231f20; text-decoration: underline;">Weight Loss Percentage Calculator UK (kg, lbs &amp; Baby Weight)</a></li>
+            <li><a href="/uk/calculators/bmr/" style="color: #231f20; text-decoration: underline;">BMR &amp; Daily Calorie Calculator (Mifflin-St Jeor TDEE + Weekly Forecast)</a></li>
+            <li><a href="/uk/calculators/calorie-deficit/" style="color: #231f20; text-decoration: underline;">Calorie Deficit &amp; 12-Week Weight Loss Projection Calculator (BMR + TDEE)</a></li>
+            <li><a href="/uk/calculators/fat-loss/" style="color: #231f20; text-decoration: underline;">Fat Loss Percentage Calculator (Track Fat vs. Scale Weight)</a></li>
+            <li><a href="/uk/calculators/keto/" style="color: #231f20; text-decoration: underline;">Keto Diet Calculator (Macros + Expected Weight Loss)</a></li>
+            <li><a href="/uk/calculators/newborn-weight-loss/" style="color: #231f20; text-decoration: underline;">Baby &amp; Newborn Weight Loss Calculator UK (lbs/oz &amp; Grams)</a></li>
+            <li><a href="/uk/calculators/postpartum-weight-loss/" style="color: #231f20; text-decoration: underline;">Postpartum &amp; Breastfeeding Weight Loss Calorie Calculator</a></li>
+            <li><a href="/uk/calculators/tdee/" style="color: #231f20; text-decoration: underline;">TDEE Calculator — Total Daily Energy Expenditure (BMR × Activity)</a></li>
+            <li><a href="/uk/calculators/walking/" style="color: #231f20; text-decoration: underline;">Walking Calorie &amp; Weight Loss Calculator (Speed, Incline &amp; Distance)</a></li>
+            <li><a href="/uk/calculators/weight-loss/" style="color: #231f20; text-decoration: underline;">Weight Loss Percentage Calculator UK (kg, lbs &amp; Baby Weight)</a></li>
+            <li><a href="/zh/calculators/calorie-deficit/" style="color: #231f20; text-decoration: underline;">Calorie Deficit &amp; 12-Week Weight Loss Projection Calculator (BMR + TDEE)</a></li>
+            <li><a href="/zh/calculators/walking/" style="color: #231f20; text-decoration: underline;">Walking Calorie &amp; Weight Loss Calculator (Speed, Incline &amp; Distance)</a></li>
+            <li><a href="/zh/calculators/weight-loss/" style="color: #231f20; text-decoration: underline;">减重百分比计算器 (Weight Loss Calculator) | 成人、新生儿体重与基础代谢 BMR</a></li>
+                      <li><a href="/calculators/bmi/" style="color: #231f20; text-decoration: underline;">BMI Calculator: Check Your BMI Online in kg/cm or lbs/inches</a></li>
+            <li><a href="/calculators/bmi-chart/" style="color: #231f20; text-decoration: underline;">BMI Chart for Women and Men: BMI by Age and Category</a></li>
+            <li><a href="/calculators/ideal-weight/" style="color: #231f20; text-decoration: underline;">Ideal Weight by Height: Healthy Weight Range and Table</a></li>
           </ul>
         </section>
         <section style="margin-bottom: 1.5rem;">
-          <h3 style="font-size: 1.05rem; font-weight: 600; margin: 0.5rem 0; border-bottom: 1px solid #e5e1d8; padding-bottom: 0.35rem;">Blog (32)</h3>
+          <h3 style="font-size: 1.05rem; font-weight: 600; margin: 0.5rem 0; border-bottom: 1px solid #e5e5e5; padding-bottom: 0.35rem;">Blog (32)</h3>
           <ul style="list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 0.4rem; font-size: 0.85rem;">
-            <li><a href="/blog/newborn-weight-loss/" style="color: #1c1917; text-decoration: underline;">Newborn &amp; Infant Weight Loss Percentage Calculator</a></li>
-            <li><a href="/uk/blog/newborn-weight-loss/" style="color: #1c1917; text-decoration: underline;">Baby &amp; Newborn Weight Loss Percentage Calculator (UK)</a></li>
-            <li><a href="/ca/blog/newborn-weight-loss/" style="color: #1c1917; text-decoration: underline;">Newborn &amp; Infant Weight Loss Percentage Calculator (CA)</a></li>
-            <li><a href="/blog/weight-loss-percentage-chart/" style="color: #1c1917; text-decoration: underline;">Weight Loss Percentage Chart, Formula &amp; Monthly Guide</a></li>
-            <li><a href="/uk/blog/weight-loss-percentage-chart/" style="color: #1c1917; text-decoration: underline;">Weight Loss Percentage Chart, Formula &amp; Monthly Guide (UK)</a></li>
-            <li><a href="/ca/blog/weight-loss-percentage-chart/" style="color: #1c1917; text-decoration: underline;">Weight Loss Percentage Chart, Formula &amp; Monthly Guide (CA)</a></li>
-            <li><a href="/blog/how-to-calculate-weight-loss-percentage/" style="color: #1c1917; text-decoration: underline;">How to Calculate Weight Loss Percentage (Formula + Examples)</a></li>
-            <li><a href="/uk/blog/how-to-calculate-weight-loss-percentage/" style="color: #1c1917; text-decoration: underline;">How to Calculate Weight Loss Percentage (Formula + Examples) (UK)</a></li>
-            <li><a href="/ca/blog/how-to-calculate-weight-loss-percentage/" style="color: #1c1917; text-decoration: underline;">How to Calculate Weight Loss Percentage (Formula + Examples) (CA)</a></li>
-            <li><a href="/blog/healthy-weight-loss-per-month/" style="color: #1c1917; text-decoration: underline;">How Much Weight Can You Lose in a Month? Healthy Pace Guide</a></li>
-            <li><a href="/uk/blog/healthy-weight-loss-per-month/" style="color: #1c1917; text-decoration: underline;">How Much Weight Can You Lose in a Month? Healthy Pace Guide (UK)</a></li>
-            <li><a href="/ca/blog/healthy-weight-loss-per-month/" style="color: #1c1917; text-decoration: underline;">How Much Weight Can You Lose in a Month? Healthy Pace Guide (CA)</a></li>
-            <li><a href="/au/blog/healthy-weight-loss-per-month/" style="color: #1c1917; text-decoration: underline;">How Much Weight Can You Lose in a Month? Healthy Pace Guide (AU)</a></li>
-            <li><a href="/blog/weight-loss-percentage-by-starting-weight/" style="color: #1c1917; text-decoration: underline;">Weight Loss Percentage Chart, Formula &amp; Monthly Guide</a></li>
-            <li><a href="/blog/5-percent-weight-loss/" style="color: #1c1917; text-decoration: underline;">5% Weight Loss: Clinical Health Benefits &amp; Calculation</a></li>
-            <li><a href="/blog/weight-loss-formulas-explained/" style="color: #1c1917; text-decoration: underline;">Weight Loss Percentage Chart, Formula &amp; Monthly Guide</a></li>
-            <li><a href="/ca/blog/weight-loss-formulas-explained/" style="color: #1c1917; text-decoration: underline;">Weight Loss Percentage Chart, Formula &amp; Monthly Guide (CA)</a></li>
-            <li><a href="/blog/calorie-deficit-weight-loss/" style="color: #1c1917; text-decoration: underline;">Calorie Deficit &amp; 12-Week Weight Loss Projection Calculator</a></li>
-            <li><a href="/ca/blog/calorie-deficit-weight-loss/" style="color: #1c1917; text-decoration: underline;">Calorie Deficit &amp; 12-Week Weight Loss Projection Calculator (CA)</a></li>
-            <li><a href="/au/blog/calorie-deficit-weight-loss/" style="color: #1c1917; text-decoration: underline;">Calorie Deficit &amp; 12-Week Weight Loss Projection Calculator (AU)</a></li>
-            <li><a href="/zh/blog/calorie-deficit-weight-loss/" style="color: #1c1917; text-decoration: underline;">Calorie Deficit &amp; 12-Week Weight Loss Projection Calculator (ZH)</a></li>
-            <li><a href="/blog/signs-body-burning-fat/" style="color: #1c1917; text-decoration: underline;">Weight Loss Percentage Chart, Formula &amp; Monthly Guide</a></li>
-            <li><a href="/ca/blog/signs-body-burning-fat/" style="color: #1c1917; text-decoration: underline;">Weight Loss Percentage Chart, Formula &amp; Monthly Guide (CA)</a></li>
-            <li><a href="/au/blog/signs-body-burning-fat/" style="color: #1c1917; text-decoration: underline;">Weight Loss Percentage Chart, Formula &amp; Monthly Guide (AU)</a></li>
-            <li><a href="/blog/how-to-calculate-body-fat/" style="color: #1c1917; text-decoration: underline;">Weight Loss Percentage Chart, Formula &amp; Monthly Guide</a></li>
-            <li><a href="/uk/blog/how-to-calculate-body-fat/" style="color: #1c1917; text-decoration: underline;">Weight Loss Percentage Chart, Formula &amp; Monthly Guide (UK)</a></li>
-            <li><a href="/au/blog/how-to-calculate-body-fat/" style="color: #1c1917; text-decoration: underline;">Weight Loss Percentage Chart, Formula &amp; Monthly Guide (AU)</a></li>
-            <li><a href="/blog/weight-tracking-guide/" style="color: #1c1917; text-decoration: underline;">Weight Loss Percentage Chart, Formula &amp; Monthly Guide</a></li>
-            <li><a href="/ca/blog/weight-tracking-guide/" style="color: #1c1917; text-decoration: underline;">Weight Loss Percentage Chart, Formula &amp; Monthly Guide (CA)</a></li>
-            <li><a href="/blog/water-fasting-weight-loss/" style="color: #1c1917; text-decoration: underline;">Water Fasting &amp; OMAD Weight Loss Calculator</a></li>
-            <li><a href="/ca/blog/water-fasting-weight-loss/" style="color: #1c1917; text-decoration: underline;">Water Fasting &amp; OMAD Weight Loss Calculator (CA)</a></li>
-            <li><a href="/zh/blog/water-fasting-weight-loss/" style="color: #1c1917; text-decoration: underline;">Water Fasting &amp; OMAD Weight Loss Calculator (ZH)</a></li>
+            <li><a href="/blog/newborn-weight-loss/" style="color: #231f20; text-decoration: underline;">Newborn &amp; Infant Weight Loss Percentage Calculator</a></li>
+            <li><a href="/uk/blog/newborn-weight-loss/" style="color: #231f20; text-decoration: underline;">Baby &amp; Newborn Weight Loss Percentage Calculator (UK)</a></li>
+            <li><a href="/ca/blog/newborn-weight-loss/" style="color: #231f20; text-decoration: underline;">Newborn &amp; Infant Weight Loss Percentage Calculator (CA)</a></li>
+            <li><a href="/blog/weight-loss-percentage-chart/" style="color: #231f20; text-decoration: underline;">Weight Loss Percentage Chart, Formula &amp; Monthly Guide</a></li>
+            <li><a href="/uk/blog/weight-loss-percentage-chart/" style="color: #231f20; text-decoration: underline;">Weight Loss Percentage Chart, Formula &amp; Monthly Guide (UK)</a></li>
+            <li><a href="/ca/blog/weight-loss-percentage-chart/" style="color: #231f20; text-decoration: underline;">Weight Loss Percentage Chart, Formula &amp; Monthly Guide (CA)</a></li>
+            <li><a href="/blog/how-to-calculate-weight-loss-percentage/" style="color: #231f20; text-decoration: underline;">How to Calculate Weight Loss Percentage (Formula + Examples)</a></li>
+            <li><a href="/uk/blog/how-to-calculate-weight-loss-percentage/" style="color: #231f20; text-decoration: underline;">How to Calculate Weight Loss Percentage (Formula + Examples) (UK)</a></li>
+            <li><a href="/ca/blog/how-to-calculate-weight-loss-percentage/" style="color: #231f20; text-decoration: underline;">How to Calculate Weight Loss Percentage (Formula + Examples) (CA)</a></li>
+            <li><a href="/blog/healthy-weight-loss-per-month/" style="color: #231f20; text-decoration: underline;">How Much Weight Can You Lose in a Month? Healthy Pace Guide</a></li>
+            <li><a href="/uk/blog/healthy-weight-loss-per-month/" style="color: #231f20; text-decoration: underline;">How Much Weight Can You Lose in a Month? Healthy Pace Guide (UK)</a></li>
+            <li><a href="/ca/blog/healthy-weight-loss-per-month/" style="color: #231f20; text-decoration: underline;">How Much Weight Can You Lose in a Month? Healthy Pace Guide (CA)</a></li>
+            <li><a href="/au/blog/healthy-weight-loss-per-month/" style="color: #231f20; text-decoration: underline;">How Much Weight Can You Lose in a Month? Healthy Pace Guide (AU)</a></li>
+            <li><a href="/blog/weight-loss-percentage-by-starting-weight/" style="color: #231f20; text-decoration: underline;">Weight Loss Percentage Chart, Formula &amp; Monthly Guide</a></li>
+            <li><a href="/blog/5-percent-weight-loss/" style="color: #231f20; text-decoration: underline;">5% Weight Loss: Clinical Health Benefits &amp; Calculation</a></li>
+            <li><a href="/blog/weight-loss-formulas-explained/" style="color: #231f20; text-decoration: underline;">Weight Loss Percentage Chart, Formula &amp; Monthly Guide</a></li>
+            <li><a href="/ca/blog/weight-loss-formulas-explained/" style="color: #231f20; text-decoration: underline;">Weight Loss Percentage Chart, Formula &amp; Monthly Guide (CA)</a></li>
+            <li><a href="/blog/calorie-deficit-weight-loss/" style="color: #231f20; text-decoration: underline;">Calorie Deficit &amp; 12-Week Weight Loss Projection Calculator</a></li>
+            <li><a href="/ca/blog/calorie-deficit-weight-loss/" style="color: #231f20; text-decoration: underline;">Calorie Deficit &amp; 12-Week Weight Loss Projection Calculator (CA)</a></li>
+            <li><a href="/au/blog/calorie-deficit-weight-loss/" style="color: #231f20; text-decoration: underline;">Calorie Deficit &amp; 12-Week Weight Loss Projection Calculator (AU)</a></li>
+            <li><a href="/zh/blog/calorie-deficit-weight-loss/" style="color: #231f20; text-decoration: underline;">Calorie Deficit &amp; 12-Week Weight Loss Projection Calculator (ZH)</a></li>
+            <li><a href="/blog/signs-body-burning-fat/" style="color: #231f20; text-decoration: underline;">Weight Loss Percentage Chart, Formula &amp; Monthly Guide</a></li>
+            <li><a href="/ca/blog/signs-body-burning-fat/" style="color: #231f20; text-decoration: underline;">Weight Loss Percentage Chart, Formula &amp; Monthly Guide (CA)</a></li>
+            <li><a href="/au/blog/signs-body-burning-fat/" style="color: #231f20; text-decoration: underline;">Weight Loss Percentage Chart, Formula &amp; Monthly Guide (AU)</a></li>
+            <li><a href="/blog/how-to-calculate-body-fat/" style="color: #231f20; text-decoration: underline;">Weight Loss Percentage Chart, Formula &amp; Monthly Guide</a></li>
+            <li><a href="/uk/blog/how-to-calculate-body-fat/" style="color: #231f20; text-decoration: underline;">Weight Loss Percentage Chart, Formula &amp; Monthly Guide (UK)</a></li>
+            <li><a href="/au/blog/how-to-calculate-body-fat/" style="color: #231f20; text-decoration: underline;">Weight Loss Percentage Chart, Formula &amp; Monthly Guide (AU)</a></li>
+            <li><a href="/blog/weight-tracking-guide/" style="color: #231f20; text-decoration: underline;">Weight Loss Percentage Chart, Formula &amp; Monthly Guide</a></li>
+            <li><a href="/ca/blog/weight-tracking-guide/" style="color: #231f20; text-decoration: underline;">Weight Loss Percentage Chart, Formula &amp; Monthly Guide (CA)</a></li>
+            <li><a href="/blog/water-fasting-weight-loss/" style="color: #231f20; text-decoration: underline;">Water Fasting &amp; OMAD Weight Loss Calculator</a></li>
+            <li><a href="/ca/blog/water-fasting-weight-loss/" style="color: #231f20; text-decoration: underline;">Water Fasting &amp; OMAD Weight Loss Calculator (CA)</a></li>
+            <li><a href="/zh/blog/water-fasting-weight-loss/" style="color: #231f20; text-decoration: underline;">Water Fasting &amp; OMAD Weight Loss Calculator (ZH)</a></li>
           </ul>
         </section>
         <section style="margin-bottom: 1.5rem;">
-          <h3 style="font-size: 1.05rem; font-weight: 600; margin: 0.5rem 0; border-bottom: 1px solid #e5e1d8; padding-bottom: 0.35rem;">Restaurants (10)</h3>
+          <h3 style="font-size: 1.05rem; font-weight: 600; margin: 0.5rem 0; border-bottom: 1px solid #e5e5e5; padding-bottom: 0.35rem;">Restaurants (10)</h3>
           <ul style="list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 0.4rem; font-size: 0.85rem;">
-            <li><a href="/restaurants/mcdonalds/" style="color: #1c1917; text-decoration: underline;">McDonald's &amp; Restaurant Calorie Calculator</a></li>
-            <li><a href="/uk/restaurants/mcdonalds/" style="color: #1c1917; text-decoration: underline;">McDonald's &amp; Restaurant Calorie Calculator (UK)</a></li>
-            <li><a href="/au/restaurants/mcdonalds/" style="color: #1c1917; text-decoration: underline;">McDonald's &amp; Restaurant Calorie Calculator (AU)</a></li>
-            <li><a href="/ca/restaurants/mcdonalds/" style="color: #1c1917; text-decoration: underline;">McDonald's &amp; Restaurant Calorie Calculator (CA)</a></li>
-            <li><a href="/zh/restaurants/mcdonalds/" style="color: #1c1917; text-decoration: underline;">McDonald's &amp; Restaurant Calorie Calculator (ZH)</a></li>
-            <li><a href="/restaurants/subway/" style="color: #1c1917; text-decoration: underline;">Subway &amp; Restaurant Calorie Calculator</a></li>
-            <li><a href="/uk/restaurants/subway/" style="color: #1c1917; text-decoration: underline;">Subway &amp; Restaurant Calorie Calculator (UK)</a></li>
-            <li><a href="/au/restaurants/subway/" style="color: #1c1917; text-decoration: underline;">Subway &amp; Restaurant Calorie Calculator (AU)</a></li>
-            <li><a href="/ca/restaurants/subway/" style="color: #1c1917; text-decoration: underline;">Subway &amp; Restaurant Calorie Calculator (CA)</a></li>
-            <li><a href="/restaurants/five-guys/" style="color: #1c1917; text-decoration: underline;">Five Guys Calorie &amp; Nutrition Calculator</a></li>
+            <li><a href="/restaurants/mcdonalds/" style="color: #231f20; text-decoration: underline;">McDonald's &amp; Restaurant Calorie Calculator</a></li>
+            <li><a href="/uk/restaurants/mcdonalds/" style="color: #231f20; text-decoration: underline;">McDonald's &amp; Restaurant Calorie Calculator (UK)</a></li>
+            <li><a href="/au/restaurants/mcdonalds/" style="color: #231f20; text-decoration: underline;">McDonald's &amp; Restaurant Calorie Calculator (AU)</a></li>
+            <li><a href="/ca/restaurants/mcdonalds/" style="color: #231f20; text-decoration: underline;">McDonald's &amp; Restaurant Calorie Calculator (CA)</a></li>
+            <li><a href="/zh/restaurants/mcdonalds/" style="color: #231f20; text-decoration: underline;">McDonald's &amp; Restaurant Calorie Calculator (ZH)</a></li>
+            <li><a href="/restaurants/subway/" style="color: #231f20; text-decoration: underline;">Subway &amp; Restaurant Calorie Calculator</a></li>
+            <li><a href="/uk/restaurants/subway/" style="color: #231f20; text-decoration: underline;">Subway &amp; Restaurant Calorie Calculator (UK)</a></li>
+            <li><a href="/au/restaurants/subway/" style="color: #231f20; text-decoration: underline;">Subway &amp; Restaurant Calorie Calculator (AU)</a></li>
+            <li><a href="/ca/restaurants/subway/" style="color: #231f20; text-decoration: underline;">Subway &amp; Restaurant Calorie Calculator (CA)</a></li>
+            <li><a href="/restaurants/five-guys/" style="color: #231f20; text-decoration: underline;">Five Guys Calorie &amp; Nutrition Calculator</a></li>
           </ul>
         </section>
         <section style="margin-bottom: 1.5rem;">
-          <h3 style="font-size: 1.05rem; font-weight: 600; margin: 0.5rem 0; border-bottom: 1px solid #e5e1d8; padding-bottom: 0.35rem;">Compare (1)</h3>
+          <h3 style="font-size: 1.05rem; font-weight: 600; margin: 0.5rem 0; border-bottom: 1px solid #e5e5e5; padding-bottom: 0.35rem;">Compare (1)</h3>
           <ul style="list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 0.4rem; font-size: 0.85rem;">
-            <li><a href="/compare/" style="color: #1c1917; text-decoration: underline;">Compare Weight Loss Methods &amp; Diets</a></li>
+            <li><a href="/compare/" style="color: #231f20; text-decoration: underline;">Compare Weight Loss Methods &amp; Diets</a></li>
           </ul>
         </section>
         <section style="margin-bottom: 1.5rem;">
-          <h3 style="font-size: 1.05rem; font-weight: 600; margin: 0.5rem 0; border-bottom: 1px solid #e5e1d8; padding-bottom: 0.35rem;">Glossary (1)</h3>
+          <h3 style="font-size: 1.05rem; font-weight: 600; margin: 0.5rem 0; border-bottom: 1px solid #e5e5e5; padding-bottom: 0.35rem;">Glossary (1)</h3>
           <ul style="list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 0.4rem; font-size: 0.85rem;">
-            <li><a href="/glossary/" style="color: #1c1917; text-decoration: underline;">Clinical Weight Loss Glossary</a></li>
+            <li><a href="/glossary/" style="color: #231f20; text-decoration: underline;">Clinical Weight Loss Glossary</a></li>
           </ul>
         </section>
         <section style="margin-bottom: 1.5rem;">
-          <h3 style="font-size: 1.05rem; font-weight: 600; margin: 0.5rem 0; border-bottom: 1px solid #e5e1d8; padding-bottom: 0.35rem;">Categories (3)</h3>
+          <h3 style="font-size: 1.05rem; font-weight: 600; margin: 0.5rem 0; border-bottom: 1px solid #e5e5e5; padding-bottom: 0.35rem;">Categories (3)</h3>
           <ul style="list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 0.4rem; font-size: 0.85rem;">
-            <li><a href="/category/clinical-calculators/" style="color: #1c1917; text-decoration: underline;">Clinical Calculators</a></li>
-            <li><a href="/category/nutrition-calculators/" style="color: #1c1917; text-decoration: underline;">Nutrition &amp; Restaurant Calculators</a></li>
-            <li><a href="/category/guides/" style="color: #1c1917; text-decoration: underline;">Clinical Guides &amp; Reference</a></li>
+            <li><a href="/category/clinical-calculators/" style="color: #231f20; text-decoration: underline;">Clinical Calculators</a></li>
+            <li><a href="/category/nutrition-calculators/" style="color: #231f20; text-decoration: underline;">Nutrition &amp; Restaurant Calculators</a></li>
+            <li><a href="/category/guides/" style="color: #231f20; text-decoration: underline;">Clinical Guides &amp; Reference</a></li>
           </ul>
         </section>
         <section style="margin-bottom: 1.5rem;">
-          <h3 style="font-size: 1.05rem; font-weight: 600; margin: 0.5rem 0; border-bottom: 1px solid #e5e1d8; padding-bottom: 0.35rem;">Authors (1)</h3>
+          <h3 style="font-size: 1.05rem; font-weight: 600; margin: 0.5rem 0; border-bottom: 1px solid #e5e5e5; padding-bottom: 0.35rem;">Authors (1)</h3>
           <ul style="list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 0.4rem; font-size: 0.85rem;">
-            <li><a href="/authors/dr-rekha-kumar/" style="color: #1c1917; text-decoration: underline;">Dr. Rekha Kumar, M.D., M.S. (Lead Medical Reviewer)</a></li>
+            <li><a href="/authors/dr-rekha-kumar/" style="color: #231f20; text-decoration: underline;">Dr. Rekha Kumar, M.D., M.S. (Lead Medical Reviewer)</a></li>
           </ul>
         </section>
         <section style="margin-bottom: 1.5rem;">
-          <h3 style="font-size: 1.05rem; font-weight: 600; margin: 0.5rem 0; border-bottom: 1px solid #e5e1d8; padding-bottom: 0.35rem;">About/Legal (5)</h3>
+          <h3 style="font-size: 1.05rem; font-weight: 600; margin: 0.5rem 0; border-bottom: 1px solid #e5e5e5; padding-bottom: 0.35rem;">About/Legal (5)</h3>
           <ul style="list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 0.4rem; font-size: 0.85rem;">
-            <li><a href="/about/" style="color: #1c1917; text-decoration: underline;">About Us</a></li>
-            <li><a href="/methodology/" style="color: #1c1917; text-decoration: underline;">Medical Review &amp; Methodology</a></li>
-            <li><a href="/privacy-policy/" style="color: #1c1917; text-decoration: underline;">Privacy Policy</a></li>
-            <li><a href="/terms-of-service/" style="color: #1c1917; text-decoration: underline;">Terms of Service</a></li>
-            <li><a href="/contact/" style="color: #1c1917; text-decoration: underline;">Contact Us</a></li>
+            <li><a href="/about/" style="color: #231f20; text-decoration: underline;">About Us</a></li>
+            <li><a href="/methodology/" style="color: #231f20; text-decoration: underline;">Medical Review &amp; Methodology</a></li>
+            <li><a href="/privacy-policy/" style="color: #231f20; text-decoration: underline;">Privacy Policy</a></li>
+            <li><a href="/terms-of-service/" style="color: #231f20; text-decoration: underline;">Terms of Service</a></li>
+            <li><a href="/contact/" style="color: #231f20; text-decoration: underline;">Contact Us</a></li>
           </ul>
         </section>
         <section style="margin-bottom: 1.5rem;">
-          <h3 style="font-size: 1.05rem; font-weight: 600; margin: 0.5rem 0; border-bottom: 1px solid #e5e1d8; padding-bottom: 0.35rem;">Languages (7)</h3>
+          <h3 style="font-size: 1.05rem; font-weight: 600; margin: 0.5rem 0; border-bottom: 1px solid #e5e5e5; padding-bottom: 0.35rem;">Languages (7)</h3>
           <ul style="list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 0.4rem; font-size: 0.85rem;">
-            <li><a href="/uk/" style="color: #1c1917; text-decoration: underline;">United Kingdom (NHS / Stones)</a></li>
-            <li><a href="/ca/" style="color: #1c1917; text-decoration: underline;">Canada (Metric / lbs)</a></li>
-            <li><a href="/au/" style="color: #1c1917; text-decoration: underline;">Australia (Metric / kg)</a></li>
-            <li><a href="/de/" style="color: #1c1917; text-decoration: underline;">Deutsch (German)</a></li>
-            <li><a href="/it/" style="color: #1c1917; text-decoration: underline;">Italiano (Italian)</a></li>
-            <li><a href="/ru/" style="color: #1c1917; text-decoration: underline;">Русский (Russian)</a></li>
-            <li><a href="/zh/" style="color: #1c1917; text-decoration: underline;">中文 (Simplified Chinese)</a></li>
+            <li><a href="/uk/" style="color: #231f20; text-decoration: underline;">United Kingdom (NHS / Stones)</a></li>
+            <li><a href="/ca/" style="color: #231f20; text-decoration: underline;">Canada (Metric / lbs)</a></li>
+            <li><a href="/au/" style="color: #231f20; text-decoration: underline;">Australia (Metric / kg)</a></li>
+            <li><a href="/de/" style="color: #231f20; text-decoration: underline;">Deutsch (German)</a></li>
+            <li><a href="/it/" style="color: #231f20; text-decoration: underline;">Italiano (Italian)</a></li>
+            <li><a href="/ru/" style="color: #231f20; text-decoration: underline;">Русский (Russian)</a></li>
+            <li><a href="/zh/" style="color: #231f20; text-decoration: underline;">中文 (Simplified Chinese)</a></li>
           </ul>
         </section>
       </nav>

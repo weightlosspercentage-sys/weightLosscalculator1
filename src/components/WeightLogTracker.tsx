@@ -173,7 +173,7 @@ export const WeightLogTracker: React.FC<WeightLogTrackerProps> = ({
               Total Weight Lost
             </span>
             <div className="mt-1 flex items-baseline gap-1.5">
-              <span className="text-2xl font-semibold text-[#c2410c]">
+              <span className="text-2xl font-semibold text-[#02838d]">
                 {summary.netPercent > 0 ? `-${summary.netPercent}%` : `${summary.netPercent}%`}
               </span>
             </div>
@@ -207,7 +207,7 @@ export const WeightLogTracker: React.FC<WeightLogTrackerProps> = ({
               </span>
               <span className="text-xs text-slate-500">{unitLabel}</span>
             </div>
-            <span className="text-xs text-[#c2410c] mt-0.5 block font-medium">
+            <span className="text-xs text-[#02838d] mt-0.5 block font-medium">
               Peak historic progress
             </span>
           </div>
@@ -229,7 +229,7 @@ export const WeightLogTracker: React.FC<WeightLogTrackerProps> = ({
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-100 pb-3">
           <div>
             <h2 className="text-lg font-bold text-slate-900 flex items-center gap-2">
-              <ChartIcon className="w-5 h-5 text-[#c2410c]" />
+              <ChartIcon className="w-5 h-5 text-[#02838d]" />
               Weight Loss & Percentage Trajectory
             </h2>
             <p className="text-xs text-slate-500">
@@ -261,7 +261,7 @@ export const WeightLogTracker: React.FC<WeightLogTrackerProps> = ({
           <div className="h-72 w-full pt-2">
             <ResponsiveContainer width="100%" height="100%">
               <LineChart data={chartData} margin={{ top: 10, right: 30, left: 0, bottom: 0 }}>
-                <CartesianGrid strokeDasharray="3 3" stroke="#f1f5f9" />
+                <CartesianGrid strokeDasharray="3 3" stroke="#f5f5f5" />
                 <XAxis dataKey="displayDate" stroke="#94a3b8" fontSize={11} tickLine={false} />
                 <YAxis
                   stroke="#94a3b8"
@@ -277,14 +277,14 @@ export const WeightLogTracker: React.FC<WeightLogTrackerProps> = ({
                       return (
                         <div className="bg-slate-900 text-white p-3 rounded-xl shadow-lg text-xs space-y-1">
                           <p className="font-semibold text-slate-300">{data.date}</p>
-                          <p className="text-sm font-bold text-orange-400">
+                          <p className="text-sm font-bold text-teal-400">
                             {data.weight} {unitLabel}
                           </p>
                           <p className="text-slate-300">
                             Total % Lost: <strong className="text-white">{data.percentLost}%</strong>
                           </p>
                           {data.delta !== 0 && (
-                            <p className={data.delta < 0 ? 'text-orange-300' : 'text-rose-300'}>
+                            <p className={data.delta < 0 ? 'text-teal-300' : 'text-rose-300'}>
                               Change: {data.delta > 0 ? `+${data.delta}` : data.delta} {unitLabel}
                             </p>
                           )}
@@ -346,7 +346,7 @@ export const WeightLogTracker: React.FC<WeightLogTrackerProps> = ({
         {/* Form */}
         <div className="lg:col-span-4 bg-white rounded-2xl p-6 border border-slate-200 shadow-xs space-y-4">
           <h3 className="font-bold text-slate-900 text-base flex items-center gap-2">
-            <Plus className="w-4 h-4 text-[#c2410c]" />
+            <Plus className="w-4 h-4 text-[#02838d]" />
             Add New Weigh-In
           </h3>
 
@@ -408,7 +408,7 @@ export const WeightLogTracker: React.FC<WeightLogTrackerProps> = ({
 
             <button
               type="submit"
-              className="w-full py-2.5 rounded-xl bg-[#c2410c] hover:bg-[#9a3412] text-white font-semibold text-xs transition-colors flex items-center justify-center gap-1.5 shadow-xs"
+              className="w-full py-2.5 rounded-xl bg-[#02838d] hover:bg-[#08565c] text-white font-semibold text-xs transition-colors flex items-center justify-center gap-1.5 shadow-xs"
             >
               <Plus className="w-4 h-4" />
               Save Weigh-In
@@ -479,14 +479,14 @@ export const WeightLogTracker: React.FC<WeightLogTrackerProps> = ({
                           {index === 0 ? (
                             <span className="text-slate-400">Baseline</span>
                           ) : (
-                            <span className={stepDelta < 0 ? 'text-[#c2410c]' : stepDelta > 0 ? 'text-rose-600' : 'text-slate-400'}>
+                            <span className={stepDelta < 0 ? 'text-[#02838d]' : stepDelta > 0 ? 'text-rose-600' : 'text-slate-400'}>
                               {stepDelta > 0 ? `+${stepDelta}` : `${stepDelta}`} {unitLabel}
                             </span>
                           )}
                         </td>
                         <td className="py-2.5 px-3 whitespace-nowrap">
                           {pctFromStart > 0 ? (
-                            <span className="inline-flex items-center px-2 py-0.5 rounded-full bg-orange-50 text-[#c2410c] font-bold">
+                            <span className="inline-flex items-center px-2 py-0.5 rounded-full bg-teal-50 text-[#02838d] font-bold">
                               -{pctFromStart}%
                             </span>
                           ) : pctFromStart < 0 ? (

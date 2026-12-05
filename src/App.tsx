@@ -408,7 +408,7 @@ export const App: React.FC = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-[#faf9f7] dark:bg-[#141210] text-[#1c1917] dark:text-[#f5f3ef] flex flex-col font-sans selection:bg-[#c2410c] selection:text-white pb-20 lg:pb-0 transition-colors duration-200">
+    <div className="min-h-screen bg-[#ffffff] dark:bg-[#000000] text-[#231f20] dark:text-[#ffffff] flex flex-col font-sans selection:bg-[#02838d] selection:text-white pb-20 lg:pb-0 transition-colors duration-200">
       {/* Inject Structured Data (JSON-LD) into DOM head */}
       <StructuredData
         locale={selectedLocale}
@@ -418,7 +418,7 @@ export const App: React.FC = () => {
       />
 
       {/* Top Navigation Bar */}
-      <header className="sticky top-0 z-40 bg-white dark:bg-[#1c1917] border-b border-[#e5e1d8] dark:border-[#332f2b] transition-colors duration-200">
+      <header className="sticky top-0 z-40 bg-white dark:bg-[#231f20] border-b border-[#e5e5e5] dark:border-[#333333] transition-colors duration-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between gap-2 h-12 sm:h-14">
             {/* Zone 1: Brand Logo (Solid Neutral Tile) */}
@@ -430,16 +430,16 @@ export const App: React.FC = () => {
               }}
               className="flex items-center gap-2 sm:gap-2.5 group min-w-0 shrink"
             >
-              <div className="w-8 h-8 rounded-[8px] bg-[#1c1917] dark:bg-[#f5f3ef] flex items-center justify-center text-[#faf9f7] dark:text-[#1c1917] shrink-0 font-semibold text-sm sm:text-base leading-none select-none">
+              <div className="w-8 h-8 rounded-[8px] bg-[#231f20] dark:bg-[#ffffff] flex items-center justify-center text-[#ffffff] dark:text-[#231f20] shrink-0 font-semibold text-sm sm:text-base leading-none select-none">
                 %
               </div>
-              <span className="font-semibold text-[#1c1917] dark:text-[#f5f3ef] text-sm sm:text-lg tracking-tight whitespace-nowrap">
+              <span className="font-semibold text-[#231f20] dark:text-[#ffffff] text-sm sm:text-lg tracking-tight whitespace-nowrap">
                 Weight Loss Percentage
               </span>
             </a>
 
             {/* Zone 2: Concise Single-Line Desktop Nav Links */}
-            <nav className="hidden lg:flex items-center gap-1 text-xs font-medium text-[#57534e] dark:text-[#b5afa6]">
+            <nav className="hidden lg:flex items-center gap-1 text-xs font-medium text-[#666666] dark:text-[#d4d4d4]">
               <a
                 href="#percentage"
                 onClick={(e) => {
@@ -449,8 +449,8 @@ export const App: React.FC = () => {
                 aria-current={activeView === 'home' && activeBottomNav === 'adult' ? 'page' : undefined}
                 className={`px-3 py-1.5 rounded-lg transition-colors duration-150 whitespace-nowrap shrink-0 ${
                   activeView === 'home' && activeBottomNav === 'adult'
-                    ? 'bg-[#f3f1ed] dark:bg-[#25221f] text-[#1c1917] dark:text-[#f5f3ef]'
-                    : 'hover:text-[#1c1917] dark:hover:text-[#f5f3ef] hover:bg-[#faf9f7] dark:hover:bg-[#25221f]/60'
+                    ? 'bg-[#f5f5f5] dark:bg-[#231f20] text-[#231f20] dark:text-[#ffffff]'
+                    : 'hover:text-[#231f20] dark:hover:text-[#ffffff] hover:bg-[#ffffff] dark:hover:bg-[#231f20]/60'
                 }`}
               >
                 {t.navPercentage}
@@ -464,8 +464,8 @@ export const App: React.FC = () => {
                 aria-current={activeView === 'home' && activeBottomNav === 'newborn' ? 'page' : undefined}
                 className={`px-3 py-1.5 rounded-lg transition-colors duration-150 whitespace-nowrap shrink-0 ${
                   activeView === 'home' && activeBottomNav === 'newborn'
-                    ? 'bg-[#f3f1ed] dark:bg-[#25221f] text-[#1c1917] dark:text-[#f5f3ef]'
-                    : 'hover:text-[#1c1917] dark:hover:text-[#f5f3ef] hover:bg-[#faf9f7] dark:hover:bg-[#25221f]/60'
+                    ? 'bg-[#f5f5f5] dark:bg-[#231f20] text-[#231f20] dark:text-[#ffffff]'
+                    : 'hover:text-[#231f20] dark:hover:text-[#ffffff] hover:bg-[#ffffff] dark:hover:bg-[#231f20]/60'
                 }`}
               >
                 {t.navNewborn}
@@ -479,8 +479,8 @@ export const App: React.FC = () => {
                 aria-current={activeView === 'home' && activeBottomNav === 'bmr' ? 'page' : undefined}
                 className={`px-3 py-1.5 rounded-lg transition-colors duration-150 whitespace-nowrap shrink-0 ${
                   activeView === 'home' && activeBottomNav === 'bmr'
-                    ? 'bg-[#f3f1ed] dark:bg-[#25221f] text-[#1c1917] dark:text-[#f5f3ef]'
-                    : 'hover:text-[#1c1917] dark:hover:text-[#f5f3ef] hover:bg-[#faf9f7] dark:hover:bg-[#25221f]/60'
+                    ? 'bg-[#f5f5f5] dark:bg-[#231f20] text-[#231f20] dark:text-[#ffffff]'
+                    : 'hover:text-[#231f20] dark:hover:text-[#ffffff] hover:bg-[#ffffff] dark:hover:bg-[#231f20]/60'
                 }`}
               >
                 {t.navBmr}
@@ -494,8 +494,8 @@ export const App: React.FC = () => {
                 aria-current={activeView === 'home' && activeBottomNav === 'faq' ? 'page' : undefined}
                 className={`px-3 py-1.5 rounded-lg transition-colors duration-150 whitespace-nowrap shrink-0 ${
                   activeView === 'home' && activeBottomNav === 'faq'
-                    ? 'bg-[#f3f1ed] dark:bg-[#25221f] text-[#1c1917] dark:text-[#f5f3ef]'
-                    : 'hover:text-[#1c1917] dark:hover:text-[#f5f3ef] hover:bg-[#faf9f7] dark:hover:bg-[#25221f]/60'
+                    ? 'bg-[#f5f5f5] dark:bg-[#231f20] text-[#231f20] dark:text-[#ffffff]'
+                    : 'hover:text-[#231f20] dark:hover:text-[#ffffff] hover:bg-[#ffffff] dark:hover:bg-[#231f20]/60'
                 }`}
               >
                 {t.navFaq}
@@ -506,11 +506,11 @@ export const App: React.FC = () => {
                 aria-current={activeView === 'reviewer' ? 'page' : undefined}
                 className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer ${
                   activeView === 'reviewer'
-                    ? 'bg-[#f3f1ed] dark:bg-[#25221f] text-[#1c1917] dark:text-[#f5f3ef]'
-                    : 'hover:text-[#1c1917] dark:hover:text-[#f5f3ef] hover:bg-[#faf9f7] dark:hover:bg-[#25221f]/60'
+                    ? 'bg-[#f5f5f5] dark:bg-[#231f20] text-[#231f20] dark:text-[#ffffff]'
+                    : 'hover:text-[#231f20] dark:hover:text-[#ffffff] hover:bg-[#ffffff] dark:hover:bg-[#231f20]/60'
                 }`}
               >
-                <Stethoscope className="w-4 h-4 text-[#78716c] dark:text-[#8c857d]" strokeWidth={1.75} />
+                <Stethoscope className="w-4 h-4 text-[#666666] dark:text-[#a3a3a3]" strokeWidth={1.75} />
                 <span>Dr. Rekha Kumar, M.D.</span>
               </button>
             </nav>
@@ -523,23 +523,23 @@ export const App: React.FC = () => {
                 aria-label={darkMode ? 'Switch to light mode' : 'Switch to dark mode'}
                 aria-pressed={darkMode}
                 title={darkMode ? 'Switch to light mode' : 'Switch to dark mode'}
-                className="min-h-[36px] px-2.5 py-1.5 rounded-lg bg-[#f3f1ed] dark:bg-[#25221f] hover:bg-[#e5e1d8] dark:hover:bg-[#332f2b] border border-[#e5e1d8] dark:border-[#332f2b] text-[#1c1917] dark:text-[#f5f3ef] flex items-center gap-1.5 text-xs font-medium transition-colors duration-150 cursor-pointer"
+                className="min-h-[36px] px-2.5 py-1.5 rounded-lg bg-[#f5f5f5] dark:bg-[#231f20] hover:bg-[#e5e5e5] dark:hover:bg-[#333333] border border-[#e5e5e5] dark:border-[#333333] text-[#231f20] dark:text-[#ffffff] flex items-center gap-1.5 text-xs font-medium transition-colors duration-150 cursor-pointer"
               >
                 {darkMode ? (
                   <>
-                    <Sun className="w-4 h-4 text-[#b5afa6] shrink-0" strokeWidth={1.75} />
+                    <Sun className="w-4 h-4 text-[#d4d4d4] shrink-0" strokeWidth={1.75} />
                     <span className="hidden sm:inline">Light</span>
                   </>
                 ) : (
                   <>
-                    <Moon className="w-4 h-4 text-[#57534e] shrink-0" strokeWidth={1.75} />
+                    <Moon className="w-4 h-4 text-[#666666] shrink-0" strokeWidth={1.75} />
                     <span className="hidden sm:inline">Dark</span>
                   </>
                 )}
               </button>
 
-              <div className="flex items-center gap-1.5 bg-[#f3f1ed] dark:bg-[#25221f] border border-[#e5e1d8] dark:border-[#332f2b] px-2 py-1 rounded-lg text-xs font-medium text-[#1c1917] dark:text-[#f5f3ef] min-h-[36px]">
-                <Globe className="w-4 h-4 text-[#78716c] dark:text-[#8c857d] shrink-0" strokeWidth={1.75} />
+              <div className="flex items-center gap-1.5 bg-[#f5f5f5] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] px-2 py-1 rounded-lg text-xs font-medium text-[#231f20] dark:text-[#ffffff] min-h-[36px]">
+                <Globe className="w-4 h-4 text-[#666666] dark:text-[#a3a3a3] shrink-0" strokeWidth={1.75} />
                 <select
                   value={selectedLocale}
                   onChange={(e) => {
@@ -554,11 +554,11 @@ export const App: React.FC = () => {
                       }
                     }
                   }}
-                  className="bg-transparent dark:bg-[#25221f] focus:outline-none cursor-pointer font-medium text-[#1c1917] dark:text-[#f5f3ef] text-xs"
+                  className="bg-transparent dark:bg-[#231f20] focus:outline-none cursor-pointer font-medium text-[#231f20] dark:text-[#ffffff] text-xs"
                   aria-label="Select Regional Health Locale"
                 >
                   {LOCALES.map((loc) => (
-                    <option key={loc.code} value={loc.code} className="bg-white dark:bg-[#1c1917] text-[#1c1917] dark:text-[#f5f3ef]">
+                    <option key={loc.code} value={loc.code} className="bg-white dark:bg-[#231f20] text-[#231f20] dark:text-[#ffffff]">
                       {loc.code.toUpperCase()}
                     </option>
                   ))}
@@ -570,8 +570,8 @@ export const App: React.FC = () => {
                 onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
                 className={`lg:hidden w-10 h-10 flex items-center justify-center rounded-lg transition-colors duration-150 shrink-0 cursor-pointer ${
                   mobileMenuOpen
-                    ? 'bg-[#1c1917] text-[#faf9f7] dark:bg-[#f5f3ef] dark:text-[#1c1917]'
-                    : 'text-[#1c1917] dark:text-[#f5f3ef] hover:bg-[#f3f1ed] dark:hover:bg-[#25221f]'
+                    ? 'bg-[#231f20] text-[#ffffff] dark:bg-[#ffffff] dark:text-[#231f20]'
+                    : 'text-[#231f20] dark:text-[#ffffff] hover:bg-[#f5f5f5] dark:hover:bg-[#231f20]'
                 }`}
                 aria-label="Toggle navigation menu"
                 aria-expanded={mobileMenuOpen}
@@ -611,7 +611,7 @@ export const App: React.FC = () => {
         {/* Backdrop */}
         <div
           onClick={() => setMobileMenuOpen(false)}
-          className={`absolute inset-0 bg-[#1c1917]/40 dark:bg-black/60 transition-opacity duration-200 ${
+          className={`absolute inset-0 bg-[#231f20]/40 dark:bg-black/60 transition-opacity duration-200 ${
             mobileMenuOpen ? 'opacity-100' : 'opacity-0'
           }`}
         />
@@ -620,16 +620,16 @@ export const App: React.FC = () => {
         <nav
           id="mobile-slide-menu"
           aria-label="Mobile Navigation Drawer"
-          className={`relative ml-auto w-full max-w-sm h-full bg-white dark:bg-[#1c1917] border-l border-[#e5e1d8] dark:border-[#332f2b] flex flex-col justify-between overflow-y-auto p-4 transform transition-transform duration-200 ease-out ${
+          className={`relative ml-auto w-full max-w-sm h-full bg-white dark:bg-[#231f20] border-l border-[#e5e5e5] dark:border-[#333333] flex flex-col justify-between overflow-y-auto p-4 transform transition-transform duration-200 ease-out ${
             mobileMenuOpen ? 'translate-x-0' : 'translate-x-full'
           }`}
         >
           <div className="space-y-4">
-            <div className="flex items-center justify-between px-1 pb-2 border-b border-[#edeae3] dark:border-[#2a2623]">
-              <span className="text-xs font-medium text-[#57534e] dark:text-[#b5afa6]">
+            <div className="flex items-center justify-between px-1 pb-2 border-b border-[#eeeeee] dark:border-[#262626]">
+              <span className="text-xs font-medium text-[#666666] dark:text-[#d4d4d4]">
                 Calculators &amp; guides
               </span>
-              <span className="text-xs text-[#78716c] dark:text-[#8c857d]">
+              <span className="text-xs text-[#666666] dark:text-[#a3a3a3]">
                 Private on device
               </span>
             </div>
@@ -651,19 +651,19 @@ export const App: React.FC = () => {
                     }}
                     className={`group flex items-center justify-between gap-3 px-3 py-2.5 rounded-xl border transition-colors duration-150 min-h-[52px] ${
                       isActive
-                        ? 'bg-[#f3f1ed] dark:bg-[#25221f] text-[#1c1917] dark:text-[#f5f3ef] border-[#d6d0c4] dark:border-[#3f3a34]'
-                        : 'bg-white dark:bg-[#1c1917] border-transparent hover:bg-[#faf9f7] dark:hover:bg-[#25221f]/60 text-[#1c1917] dark:text-[#f5f3ef]'
+                        ? 'bg-[#f5f5f5] dark:bg-[#231f20] text-[#231f20] dark:text-[#ffffff] border-[#d4d4d4] dark:border-[#333333]'
+                        : 'bg-white dark:bg-[#231f20] border-transparent hover:bg-[#ffffff] dark:hover:bg-[#231f20]/60 text-[#231f20] dark:text-[#ffffff]'
                     }`}
                   >
                     <div className="flex items-center gap-3 min-w-0">
-                      <span className="text-[#57534e] dark:text-[#b5afa6] shrink-0">
+                      <span className="text-[#666666] dark:text-[#d4d4d4] shrink-0">
                         {item.icon}
                       </span>
                       <div className="min-w-0">
                         <div className="text-xs sm:text-sm font-medium truncate">
                           {item.label}
                         </div>
-                        <div className="text-xs text-[#78716c] dark:text-[#8c857d] truncate">
+                        <div className="text-xs text-[#666666] dark:text-[#a3a3a3] truncate">
                           {item.subtitle}
                         </div>
                       </div>
@@ -671,11 +671,11 @@ export const App: React.FC = () => {
 
                     <div className="flex items-center shrink-0">
                       {isActive ? (
-                        <span className="text-xs font-medium text-[#c2410c] dark:text-[#ea580c]">
+                        <span className="text-xs font-medium text-[#02838d] dark:text-[#2dd4bf]">
                           Active
                         </span>
                       ) : (
-                        <ChevronRight className="w-4 h-4 text-[#78716c] dark:text-[#8c857d]" strokeWidth={1.75} />
+                        <ChevronRight className="w-4 h-4 text-[#666666] dark:text-[#a3a3a3]" strokeWidth={1.75} />
                       )}
                     </div>
                   </a>
@@ -684,8 +684,8 @@ export const App: React.FC = () => {
             </div>
 
             {/* Clinical Medical Reviewer Card Item */}
-            <div className="pt-3 border-t border-[#edeae3] dark:border-[#2a2623]">
-              <span className="px-1 text-xs font-medium text-[#57534e] dark:text-[#b5afa6] block mb-2">
+            <div className="pt-3 border-t border-[#eeeeee] dark:border-[#262626]">
+              <span className="px-1 text-xs font-medium text-[#666666] dark:text-[#d4d4d4] block mb-2">
                 Medical review &amp; site info
               </span>
               <button
@@ -694,22 +694,22 @@ export const App: React.FC = () => {
                 aria-current={activeView === 'reviewer' ? 'page' : undefined}
                 className={`w-full flex items-center justify-between gap-3 px-3 py-2.5 rounded-xl border transition-colors duration-150 min-h-[52px] text-left cursor-pointer ${
                   activeView === 'reviewer'
-                    ? 'bg-[#f3f1ed] dark:bg-[#25221f] text-[#1c1917] dark:text-[#f5f3ef] border-[#d6d0c4] dark:border-[#3f3a34]'
-                    : 'bg-[#faf9f7] dark:bg-[#141210] hover:bg-[#f3f1ed] dark:hover:bg-[#25221f] border-[#e5e1d8] dark:border-[#332f2b] text-[#1c1917] dark:text-[#f5f3ef]'
+                    ? 'bg-[#f5f5f5] dark:bg-[#231f20] text-[#231f20] dark:text-[#ffffff] border-[#d4d4d4] dark:border-[#333333]'
+                    : 'bg-[#ffffff] dark:bg-[#000000] hover:bg-[#f5f5f5] dark:hover:bg-[#231f20] border-[#e5e5e5] dark:border-[#333333] text-[#231f20] dark:text-[#ffffff]'
                 }`}
               >
                 <div className="flex items-center gap-3 min-w-0">
-                  <Stethoscope className="w-4 h-4 text-[#57534e] dark:text-[#b5afa6] shrink-0" strokeWidth={1.75} />
+                  <Stethoscope className="w-4 h-4 text-[#666666] dark:text-[#d4d4d4] shrink-0" strokeWidth={1.75} />
                   <div className="min-w-0">
                     <div className="text-xs sm:text-sm font-medium truncate">
                       Dr. Rekha Kumar, M.D., M.S.
                     </div>
-                    <div className="text-xs text-[#78716c] dark:text-[#8c857d] truncate">
+                    <div className="text-xs text-[#666666] dark:text-[#a3a3a3] truncate">
                       Lead Medical Reviewer · Weill Cornell Medicine
                     </div>
                   </div>
                 </div>
-                <ChevronRight className="w-4 h-4 text-[#78716c] dark:text-[#8c857d] shrink-0" strokeWidth={1.75} />
+                <ChevronRight className="w-4 h-4 text-[#666666] dark:text-[#a3a3a3] shrink-0" strokeWidth={1.75} />
               </button>
 
               {/* Quick Policy Links */}
@@ -730,8 +730,8 @@ export const App: React.FC = () => {
                       aria-current={isInfoActive ? 'page' : undefined}
                       className={`min-h-[36px] px-2 py-1.5 rounded-lg text-xs font-medium border transition-colors duration-150 cursor-pointer ${
                         isInfoActive
-                          ? 'bg-[#1c1917] text-[#faf9f7] border-[#1c1917] dark:bg-[#f5f3ef] dark:text-[#1c1917] dark:border-[#f5f3ef]'
-                          : 'bg-[#faf9f7] dark:bg-[#141210] hover:bg-[#f3f1ed] dark:hover:bg-[#25221f] text-[#57534e] dark:text-[#b5afa6] border-[#e5e1d8] dark:border-[#332f2b]'
+                          ? 'bg-[#231f20] text-[#ffffff] border-[#231f20] dark:bg-[#ffffff] dark:text-[#231f20] dark:border-[#ffffff]'
+                          : 'bg-[#ffffff] dark:bg-[#000000] hover:bg-[#f5f5f5] dark:hover:bg-[#231f20] text-[#666666] dark:text-[#d4d4d4] border-[#e5e5e5] dark:border-[#333333]'
                       }`}
                     >
                       {p.label}
@@ -743,8 +743,8 @@ export const App: React.FC = () => {
           </div>
 
           {/* Bottom Social Bar inside Mobile Slide-In Drawer */}
-          <div className="pt-3 mt-4 border-t border-[#edeae3] dark:border-[#2a2623] px-1 flex items-center justify-between">
-            <span className="text-xs font-medium text-[#57534e] dark:text-[#b5afa6]">
+          <div className="pt-3 mt-4 border-t border-[#eeeeee] dark:border-[#262626] px-1 flex items-center justify-between">
+            <span className="text-xs font-medium text-[#666666] dark:text-[#d4d4d4]">
               Follow us
             </span>
             <div className="flex items-center gap-2">
@@ -753,7 +753,7 @@ export const App: React.FC = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Follow us on X"
-                className="w-9 h-9 rounded-lg bg-[#f3f1ed] dark:bg-[#25221f] hover:bg-[#e5e1d8] dark:hover:bg-[#332f2b] text-[#57534e] dark:text-[#b5afa6] flex items-center justify-center transition-colors duration-150"
+                className="w-9 h-9 rounded-lg bg-[#f5f5f5] dark:bg-[#231f20] hover:bg-[#e5e5e5] dark:hover:bg-[#333333] text-[#666666] dark:text-[#d4d4d4] flex items-center justify-center transition-colors duration-150"
               >
                 <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
@@ -764,7 +764,7 @@ export const App: React.FC = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Follow us on Facebook"
-                className="w-9 h-9 rounded-lg bg-[#f3f1ed] dark:bg-[#25221f] hover:bg-[#e5e1d8] dark:hover:bg-[#332f2b] text-[#57534e] dark:text-[#b5afa6] flex items-center justify-center transition-colors duration-150"
+                className="w-9 h-9 rounded-lg bg-[#f5f5f5] dark:bg-[#231f20] hover:bg-[#e5e5e5] dark:hover:bg-[#333333] text-[#666666] dark:text-[#d4d4d4] flex items-center justify-center transition-colors duration-150"
               >
                 <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" />
@@ -775,7 +775,7 @@ export const App: React.FC = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Follow us on Instagram"
-                className="w-9 h-9 rounded-lg bg-[#f3f1ed] dark:bg-[#25221f] hover:bg-[#e5e1d8] dark:hover:bg-[#332f2b] text-[#57534e] dark:text-[#b5afa6] flex items-center justify-center transition-colors duration-150"
+                className="w-9 h-9 rounded-lg bg-[#f5f5f5] dark:bg-[#231f20] hover:bg-[#e5e5e5] dark:hover:bg-[#333333] text-[#666666] dark:text-[#d4d4d4] flex items-center justify-center transition-colors duration-150"
               >
                 <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
@@ -786,7 +786,7 @@ export const App: React.FC = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Follow us on YouTube"
-                className="w-9 h-9 rounded-lg bg-[#f3f1ed] dark:bg-[#25221f] hover:bg-[#e5e1d8] dark:hover:bg-[#332f2b] text-[#57534e] dark:text-[#b5afa6] flex items-center justify-center transition-colors duration-150"
+                className="w-9 h-9 rounded-lg bg-[#f5f5f5] dark:bg-[#231f20] hover:bg-[#e5e5e5] dark:hover:bg-[#333333] text-[#666666] dark:text-[#d4d4d4] flex items-center justify-center transition-colors duration-150"
               >
                 <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
@@ -800,7 +800,7 @@ export const App: React.FC = () => {
       {/* Main Content Area */}
       <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-4 sm:py-6 space-y-6 sm:space-y-10">
         {activeView === 'reviewer' ? (
-          <Suspense fallback={<div className="min-h-[480px] rounded-2xl bg-white dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] p-8" />}>
+          <Suspense fallback={<div className="min-h-[480px] rounded-2xl bg-white dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] p-8" />}>
             <MedicalReviewerProfile
               isStandalonePage={true}
               onBackToCalculator={navigateHome}
@@ -823,7 +823,7 @@ export const App: React.FC = () => {
             />
           </Suspense>
         ) : activeView === 'info' ? (
-          <Suspense fallback={<div className="min-h-[480px] rounded-2xl bg-white dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] p-8" />}>
+          <Suspense fallback={<div className="min-h-[480px] rounded-2xl bg-white dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] p-8" />}>
             <SiteInfoPages
               activePage={activeSitePage}
               onSelectPage={navigateSitePage}
@@ -845,34 +845,34 @@ export const App: React.FC = () => {
           <>
             {/* Above-The-Fold: Main Heading, Concise Intro & Clinical Reviewer Byline */}
             <section className="space-y-2 max-w-4xl">
-              <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-[#57534e] dark:text-[#b5afa6] font-normal">
+              <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-[#666666] dark:text-[#d4d4d4] font-normal">
                 <button
                   type="button"
                   onClick={navigateReviewerProfile}
-                  className="inline-flex items-center gap-1.5 text-[#1c1917] dark:text-[#f5f3ef] hover:underline underline-offset-2 font-medium cursor-pointer"
+                  className="inline-flex items-center gap-1.5 text-[#231f20] dark:text-[#ffffff] hover:underline underline-offset-2 font-medium cursor-pointer"
                 >
                   <span>{t.bylineReviewed}</span>
                 </button>
-                <span aria-hidden="true" className="text-[#d6d0c4] dark:text-[#3f3a34]">·</span>
+                <span aria-hidden="true" className="text-[#d4d4d4] dark:text-[#333333]">·</span>
                 <span>{t.bylinePrivate}</span>
-                <span aria-hidden="true" className="text-[#d6d0c4] dark:text-[#3f3a34]">·</span>
+                <span aria-hidden="true" className="text-[#d4d4d4] dark:text-[#333333]">·</span>
                 <span>{t.bylinePdf}</span>
                 {routeIntent.intentBadge && (
                   <>
-                    <span aria-hidden="true" className="text-[#d6d0c4] dark:text-[#3f3a34]">·</span>
-                    <span className="text-xs font-medium text-[#57534e] dark:text-[#b5afa6]">
+                    <span aria-hidden="true" className="text-[#d4d4d4] dark:text-[#333333]">·</span>
+                    <span className="text-xs font-medium text-[#666666] dark:text-[#d4d4d4]">
                       {routeIntent.intentBadge}
                     </span>
                   </>
                 )}
               </div>
 
-              <h1 className="text-2xl sm:text-4xl font-semibold text-[#1c1917] dark:text-[#f5f3ef] tracking-tight leading-tight">
+              <h1 className="text-2xl sm:text-4xl font-semibold text-[#231f20] dark:text-[#ffffff] tracking-tight leading-tight">
                 {routeIntent.customHeroTitle || t.heroTitle}
               </h1>
 
               {/* Intro text */}
-              <p className="text-xs sm:text-sm text-[#57534e] dark:text-[#b5afa6] leading-relaxed font-normal">
+              <p className="text-xs sm:text-sm text-[#666666] dark:text-[#d4d4d4] leading-relaxed font-normal">
                 {routeIntent.customHeroIntro || t.heroIntro}
               </p>
             </section>
@@ -960,7 +960,7 @@ export const App: React.FC = () => {
       {/* Fixed Bottom Thumb-Zone Navigation Bar on Mobile (< lg) */}
       <nav
         aria-label="Mobile Quick Navigation"
-        className="lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-white dark:bg-[#1c1917] border-t border-[#e5e1d8] dark:border-[#332f2b] px-2 pb-safe transition-colors duration-200"
+        className="lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-white dark:bg-[#231f20] border-t border-[#e5e5e5] dark:border-[#333333] px-2 pb-safe transition-colors duration-200"
       >
         <div className="grid grid-cols-5 items-center h-14 max-w-md mx-auto">
           <button
@@ -969,12 +969,12 @@ export const App: React.FC = () => {
             aria-current={activeBottomNav === 'adult' && activeView === 'home' ? 'page' : undefined}
             className={`relative flex flex-col items-center justify-center h-full min-h-[44px] transition-colors duration-150 ${
               activeBottomNav === 'adult' && activeView === 'home'
-                ? 'text-[#1c1917] dark:text-[#f5f3ef] font-medium'
-                : 'text-[#78716c] dark:text-[#8c857d] hover:text-[#1c1917] dark:hover:text-[#f5f3ef]'
+                ? 'text-[#231f20] dark:text-[#ffffff] font-medium'
+                : 'text-[#666666] dark:text-[#a3a3a3] hover:text-[#231f20] dark:hover:text-[#ffffff]'
             }`}
           >
             {activeBottomNav === 'adult' && activeView === 'home' && (
-              <span aria-hidden="true" className="absolute top-0 inset-x-3 h-0.5 bg-[#1c1917] dark:bg-[#f5f3ef]" />
+              <span aria-hidden="true" className="absolute top-0 inset-x-3 h-0.5 bg-[#231f20] dark:bg-[#ffffff]" />
             )}
             <Scale className="w-4 h-4" strokeWidth={1.75} />
             <span className="text-[11px] mt-1 whitespace-nowrap">Weight %</span>
@@ -986,12 +986,12 @@ export const App: React.FC = () => {
             aria-current={activeBottomNav === 'newborn' && activeView === 'home' ? 'page' : undefined}
             className={`relative flex flex-col items-center justify-center h-full min-h-[44px] transition-colors duration-150 ${
               activeBottomNav === 'newborn' && activeView === 'home'
-                ? 'text-[#1c1917] dark:text-[#f5f3ef] font-medium'
-                : 'text-[#78716c] dark:text-[#8c857d] hover:text-[#1c1917] dark:hover:text-[#f5f3ef]'
+                ? 'text-[#231f20] dark:text-[#ffffff] font-medium'
+                : 'text-[#666666] dark:text-[#a3a3a3] hover:text-[#231f20] dark:hover:text-[#ffffff]'
             }`}
           >
             {activeBottomNav === 'newborn' && activeView === 'home' && (
-              <span aria-hidden="true" className="absolute top-0 inset-x-3 h-0.5 bg-[#1c1917] dark:bg-[#f5f3ef]" />
+              <span aria-hidden="true" className="absolute top-0 inset-x-3 h-0.5 bg-[#231f20] dark:bg-[#ffffff]" />
             )}
             <Baby className="w-4 h-4" strokeWidth={1.75} />
             <span className="text-[11px] mt-1 whitespace-nowrap">Newborn</span>
@@ -1003,12 +1003,12 @@ export const App: React.FC = () => {
             aria-current={activeBottomNav === 'bmr' && activeView === 'home' ? 'page' : undefined}
             className={`relative flex flex-col items-center justify-center h-full min-h-[44px] transition-colors duration-150 ${
               activeBottomNav === 'bmr' && activeView === 'home'
-                ? 'text-[#1c1917] dark:text-[#f5f3ef] font-medium'
-                : 'text-[#78716c] dark:text-[#8c857d] hover:text-[#1c1917] dark:hover:text-[#f5f3ef]'
+                ? 'text-[#231f20] dark:text-[#ffffff] font-medium'
+                : 'text-[#666666] dark:text-[#a3a3a3] hover:text-[#231f20] dark:hover:text-[#ffffff]'
             }`}
           >
             {activeBottomNav === 'bmr' && activeView === 'home' && (
-              <span aria-hidden="true" className="absolute top-0 inset-x-3 h-0.5 bg-[#1c1917] dark:bg-[#f5f3ef]" />
+              <span aria-hidden="true" className="absolute top-0 inset-x-3 h-0.5 bg-[#231f20] dark:bg-[#ffffff]" />
             )}
             <Flame className="w-4 h-4" strokeWidth={1.75} />
             <span className="text-[11px] mt-1 whitespace-nowrap">BMR/TDEE</span>
@@ -1020,12 +1020,12 @@ export const App: React.FC = () => {
             aria-current={activeBottomNav === 'faq' && activeView === 'home' ? 'page' : undefined}
             className={`relative flex flex-col items-center justify-center h-full min-h-[44px] transition-colors duration-150 ${
               activeBottomNav === 'faq' && activeView === 'home'
-                ? 'text-[#1c1917] dark:text-[#f5f3ef] font-medium'
-                : 'text-[#78716c] dark:text-[#8c857d] hover:text-[#1c1917] dark:hover:text-[#f5f3ef]'
+                ? 'text-[#231f20] dark:text-[#ffffff] font-medium'
+                : 'text-[#666666] dark:text-[#a3a3a3] hover:text-[#231f20] dark:hover:text-[#ffffff]'
             }`}
           >
             {activeBottomNav === 'faq' && activeView === 'home' && (
-              <span aria-hidden="true" className="absolute top-0 inset-x-3 h-0.5 bg-[#1c1917] dark:bg-[#f5f3ef]" />
+              <span aria-hidden="true" className="absolute top-0 inset-x-3 h-0.5 bg-[#231f20] dark:bg-[#ffffff]" />
             )}
             <HelpCircle className="w-4 h-4" strokeWidth={1.75} />
             <span className="text-[11px] mt-1 whitespace-nowrap">FAQ</span>
@@ -1037,12 +1037,12 @@ export const App: React.FC = () => {
             aria-current={activeBottomNav === 'silos' && activeView === 'home' ? 'page' : undefined}
             className={`relative flex flex-col items-center justify-center h-full min-h-[44px] transition-colors duration-150 ${
               activeBottomNav === 'silos' && activeView === 'home'
-                ? 'text-[#1c1917] dark:text-[#f5f3ef] font-medium'
-                : 'text-[#78716c] dark:text-[#8c857d] hover:text-[#1c1917] dark:hover:text-[#f5f3ef]'
+                ? 'text-[#231f20] dark:text-[#ffffff] font-medium'
+                : 'text-[#666666] dark:text-[#a3a3a3] hover:text-[#231f20] dark:hover:text-[#ffffff]'
             }`}
           >
             {activeBottomNav === 'silos' && activeView === 'home' && (
-              <span aria-hidden="true" className="absolute top-0 inset-x-3 h-0.5 bg-[#1c1917] dark:bg-[#f5f3ef]" />
+              <span aria-hidden="true" className="absolute top-0 inset-x-3 h-0.5 bg-[#231f20] dark:bg-[#ffffff]" />
             )}
             <BookOpen className="w-4 h-4" strokeWidth={1.75} />
             <span className="text-[11px] mt-1 whitespace-nowrap">Guides</span>

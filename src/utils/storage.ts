@@ -15,11 +15,11 @@ export const INITIAL_DEMO_LOGS: WeightLogEntry[] = [
 ];
 
 export const INITIAL_DEMO_PARTICIPANTS: ChallengeParticipant[] = [
-  { id: 'p1', name: 'Sarah M.', startWeight: 176, currentWeight: 158.4, unit: 'lbs', avatarColor: 'bg-[#44403c]' },
-  { id: 'p2', name: 'David K.', startWeight: 242, currentWeight: 220.2, unit: 'lbs', avatarColor: 'bg-[#57534e]' },
-  { id: 'p3', name: 'Elena R.', startWeight: 154, currentWeight: 141.6, unit: 'lbs', avatarColor: 'bg-[#78716c]' },
-  { id: 'p4', name: 'Marcus T.', startWeight: 210, currentWeight: 197.4, unit: 'lbs', avatarColor: 'bg-[#292524]' },
-  { id: 'p5', name: 'Chloe B.', startWeight: 165, currentWeight: 158.4, unit: 'lbs', avatarColor: 'bg-[#57534e]' },
+  { id: 'p1', name: 'Sarah M.', startWeight: 176, currentWeight: 158.4, unit: 'lbs', avatarColor: 'bg-[#231f20]' },
+  { id: 'p2', name: 'David K.', startWeight: 242, currentWeight: 220.2, unit: 'lbs', avatarColor: 'bg-[#666666]' },
+  { id: 'p3', name: 'Elena R.', startWeight: 154, currentWeight: 141.6, unit: 'lbs', avatarColor: 'bg-[#666666]' },
+  { id: 'p4', name: 'Marcus T.', startWeight: 210, currentWeight: 197.4, unit: 'lbs', avatarColor: 'bg-[#000000]' },
+  { id: 'p5', name: 'Chloe B.', startWeight: 165, currentWeight: 158.4, unit: 'lbs', avatarColor: 'bg-[#666666]' },
 ];
 
 export function getStoredLogs(): WeightLogEntry[] {

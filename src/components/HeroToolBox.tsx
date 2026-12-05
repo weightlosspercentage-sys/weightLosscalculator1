@@ -304,7 +304,7 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
       particleCount: 55,
       spread: 60,
       origin: { y: 0.55 },
-      colors: ['#c2410c', '#ea580c', '#78716c', '#a8a29e', '#1c1917']
+      colors: ['#02838d', '#08565c', '#666666', '#a3a3a3', '#231f20']
     });
   };
 
@@ -638,9 +638,9 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
   };
 
   return (
-    <div className="hero-tool-box relative w-full bg-[#ffffff] dark:bg-[#1c1917] rounded-2xl border border-[#e5e1d8] dark:border-[#332f2b] shadow-sm overflow-hidden transition-colors duration-200">
+    <div className="hero-tool-box relative w-full bg-[#ffffff] dark:bg-[#231f20] rounded-2xl border border-[#e5e5e5] dark:border-[#333333] shadow-sm overflow-hidden transition-colors duration-200">
       {/* Tool Topbar with Responsive Mode Selector Grid (2x2 on mobile, row on desktop) */}
-      <div className="border-b border-[#e5e1d8] dark:border-[#332f2b] bg-[#faf9f7] dark:bg-[#141210] px-4 py-3 sm:px-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+      <div className="border-b border-[#e5e5e5] dark:border-[#333333] bg-[#ffffff] dark:bg-[#000000] px-4 py-3 sm:px-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         {/* Mode Switcher: 2x2 grid on mobile for easy 44px+ touch targets */}
         <div className="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2">
           <button
@@ -648,8 +648,8 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
             onClick={() => setMode('adult')}
             className={`min-h-[40px] px-3 py-2 rounded-[8px] text-xs font-medium transition-colors duration-150 flex items-center justify-center sm:justify-start gap-2 whitespace-nowrap cursor-pointer ${
               mode === 'adult'
-                ? 'bg-[#1c1917] dark:bg-[#f5f3ef] text-[#faf9f7] dark:text-[#1c1917]'
-                : 'bg-[#f3f1ed] dark:bg-[#25221f] text-[#57534e] dark:text-[#b5afa6] hover:bg-[#e5e1d8] dark:hover:bg-[#332f2b] hover:text-[#1c1917] dark:hover:text-[#f5f3ef]'
+                ? 'bg-[#231f20] dark:bg-[#ffffff] text-[#ffffff] dark:text-[#231f20]'
+                : 'bg-[#f5f5f5] dark:bg-[#231f20] text-[#666666] dark:text-[#d4d4d4] hover:bg-[#e5e5e5] dark:hover:bg-[#333333] hover:text-[#231f20] dark:hover:text-[#ffffff]'
             }`}
           >
             <Scale className="w-4 h-4 shrink-0" strokeWidth={1.75} />
@@ -661,8 +661,8 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
             onClick={() => setMode('newborn')}
             className={`min-h-[40px] px-3 py-2 rounded-[8px] text-xs font-medium transition-colors duration-150 flex items-center justify-center sm:justify-start gap-2 whitespace-nowrap cursor-pointer ${
               mode === 'newborn'
-                ? 'bg-[#1c1917] dark:bg-[#f5f3ef] text-[#faf9f7] dark:text-[#1c1917]'
-                : 'bg-[#f3f1ed] dark:bg-[#25221f] text-[#57534e] dark:text-[#b5afa6] hover:bg-[#e5e1d8] dark:hover:bg-[#332f2b] hover:text-[#1c1917] dark:hover:text-[#f5f3ef]'
+                ? 'bg-[#231f20] dark:bg-[#ffffff] text-[#ffffff] dark:text-[#231f20]'
+                : 'bg-[#f5f5f5] dark:bg-[#231f20] text-[#666666] dark:text-[#d4d4d4] hover:bg-[#e5e5e5] dark:hover:bg-[#333333] hover:text-[#231f20] dark:hover:text-[#ffffff]'
             }`}
           >
             <Baby className="w-4 h-4 shrink-0" strokeWidth={1.75} />
@@ -674,8 +674,8 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
             onClick={() => setMode('bmr')}
             className={`min-h-[40px] px-3 py-2 rounded-[8px] text-xs font-medium transition-colors duration-150 flex items-center justify-center sm:justify-start gap-2 whitespace-nowrap cursor-pointer ${
               mode === 'bmr'
-                ? 'bg-[#1c1917] dark:bg-[#f5f3ef] text-[#faf9f7] dark:text-[#1c1917]'
-                : 'bg-[#f3f1ed] dark:bg-[#25221f] text-[#57534e] dark:text-[#b5afa6] hover:bg-[#e5e1d8] dark:hover:bg-[#332f2b] hover:text-[#1c1917] dark:hover:text-[#f5f3ef]'
+                ? 'bg-[#231f20] dark:bg-[#ffffff] text-[#ffffff] dark:text-[#231f20]'
+                : 'bg-[#f5f5f5] dark:bg-[#231f20] text-[#666666] dark:text-[#d4d4d4] hover:bg-[#e5e5e5] dark:hover:bg-[#333333] hover:text-[#231f20] dark:hover:text-[#ffffff]'
             }`}
           >
             <Flame className="w-4 h-4 shrink-0" strokeWidth={1.75} />
@@ -687,8 +687,8 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
             onClick={() => setMode('subway')}
             className={`min-h-[40px] px-3 py-2 rounded-[8px] text-xs font-medium transition-colors duration-150 flex items-center justify-center sm:justify-start gap-2 whitespace-nowrap cursor-pointer ${
               mode === 'subway'
-                ? 'bg-[#1c1917] dark:bg-[#f5f3ef] text-[#faf9f7] dark:text-[#1c1917]'
-                : 'bg-[#f3f1ed] dark:bg-[#25221f] text-[#57534e] dark:text-[#b5afa6] hover:bg-[#e5e1d8] dark:hover:bg-[#332f2b] hover:text-[#1c1917] dark:hover:text-[#f5f3ef]'
+                ? 'bg-[#231f20] dark:bg-[#ffffff] text-[#ffffff] dark:text-[#231f20]'
+                : 'bg-[#f5f5f5] dark:bg-[#231f20] text-[#666666] dark:text-[#d4d4d4] hover:bg-[#e5e5e5] dark:hover:bg-[#333333] hover:text-[#231f20] dark:hover:text-[#ffffff]'
             }`}
           >
             <Utensils className="w-4 h-4 shrink-0" strokeWidth={1.75} />
@@ -698,14 +698,14 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
 
         {/* Unit Toggle for Adult/BMR */}
         {mode === 'adult' && (
-          <div className="grid grid-cols-2 sm:flex items-center bg-[#f3f1ed] dark:bg-[#25221f] border border-[#e5e1d8] dark:border-[#332f2b] rounded-[10px] p-1 text-xs font-medium shrink-0">
+          <div className="grid grid-cols-2 sm:flex items-center bg-[#f5f5f5] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] rounded-[10px] p-1 text-xs font-medium shrink-0">
             <button
               type="button"
               onClick={() => setUnit('lbs')}
               className={`min-h-[36px] sm:min-h-[32px] px-3 py-1 rounded-[8px] transition-colors duration-150 whitespace-nowrap cursor-pointer ${
                 unit === 'lbs'
-                  ? 'bg-[#ffffff] dark:bg-[#1c1917] text-[#1c1917] dark:text-[#f5f3ef] shadow-xs'
-                  : 'text-[#57534e] dark:text-[#b5afa6] hover:text-[#1c1917] dark:hover:text-[#f5f3ef]'
+                  ? 'bg-[#ffffff] dark:bg-[#231f20] text-[#231f20] dark:text-[#ffffff] shadow-xs'
+                  : 'text-[#666666] dark:text-[#d4d4d4] hover:text-[#231f20] dark:hover:text-[#ffffff]'
               }`}
             >
               {t.unitLbs}
@@ -715,8 +715,8 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
               onClick={() => setUnit('kg')}
               className={`min-h-[36px] sm:min-h-[32px] px-3 py-1 rounded-[8px] transition-colors duration-150 whitespace-nowrap cursor-pointer ${
                 unit === 'kg'
-                  ? 'bg-[#ffffff] dark:bg-[#1c1917] text-[#1c1917] dark:text-[#f5f3ef] shadow-xs'
-                  : 'text-[#57534e] dark:text-[#b5afa6] hover:text-[#1c1917] dark:hover:text-[#f5f3ef]'
+                  ? 'bg-[#ffffff] dark:bg-[#231f20] text-[#231f20] dark:text-[#ffffff] shadow-xs'
+                  : 'text-[#666666] dark:text-[#d4d4d4] hover:text-[#231f20] dark:hover:text-[#ffffff]'
               }`}
             >
               {t.unitKg}
@@ -730,9 +730,9 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
         {/* LEFT COLUMN: Reactive Inputs & Mobile Touch Steppers */}
         <div className="lg:col-span-7 space-y-4">
           {/* Mobile Instant Live Result Strip (visible immediately above inputs on phone viewports) */}
-          <div className="lg:hidden bg-[#faf9f7] dark:bg-[#141210] border border-[#e5e1d8] dark:border-[#332f2b] rounded-xl p-4 flex items-center justify-between gap-3">
+          <div className="lg:hidden bg-[#ffffff] dark:bg-[#000000] border border-[#e5e5e5] dark:border-[#333333] rounded-xl p-4 flex items-center justify-between gap-3">
             <div>
-              <span className="text-xs font-medium text-[#57534e] dark:text-[#b5afa6] block">
+              <span className="text-xs font-medium text-[#666666] dark:text-[#d4d4d4] block">
                 {mode === 'adult'
                   ? 'Instant weight loss %'
                   : mode === 'newborn'
@@ -748,28 +748,28 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
               <div className="flex items-baseline gap-2 tabular-nums mt-0.5">
                 {mode === 'adult' && (
                   <>
-                    <span className="text-2xl font-medium text-[#c2410c] dark:text-[#ea580c]">
+                    <span className="text-2xl font-medium text-[#02838d] dark:text-[#2dd4bf]">
                       {isLoss ? `-${adultPct}%` : `${adultPct}%`}
                     </span>
-                    <span className="text-xs font-normal text-[#57534e] dark:text-[#b5afa6]">
+                    <span className="text-xs font-normal text-[#666666] dark:text-[#d4d4d4]">
                       ({isLoss ? `-${adultLost.toFixed(1)}` : `+${Math.abs(adultLost).toFixed(1)}`} {unit})
                     </span>
                   </>
                 )}
                 {mode === 'newborn' && (
                   <>
-                    <span className="text-2xl font-medium text-[#c2410c] dark:text-[#ea580c]">{newbornLossPct}%</span>
-                    <span className="text-xs font-normal text-[#57534e] dark:text-[#b5afa6]">(-{newbornGramsLost} g)</span>
+                    <span className="text-2xl font-medium text-[#02838d] dark:text-[#2dd4bf]">{newbornLossPct}%</span>
+                    <span className="text-xs font-normal text-[#666666] dark:text-[#d4d4d4]">(-{newbornGramsLost} g)</span>
                   </>
                 )}
                 {mode === 'bmr' && (
                   <>
-                    <span className="text-xl font-medium text-[#c2410c] dark:text-[#ea580c]">{calculatedBmr} kcal</span>
-                    <span className="text-xs font-normal text-[#57534e] dark:text-[#b5afa6]">/ {calculatedTdee} TDEE</span>
+                    <span className="text-xl font-medium text-[#02838d] dark:text-[#2dd4bf]">{calculatedBmr} kcal</span>
+                    <span className="text-xs font-normal text-[#666666] dark:text-[#d4d4d4]">/ {calculatedTdee} TDEE</span>
                   </>
                 )}
                 {mode === 'subway' && (
-                  <span className="text-2xl font-medium text-[#c2410c] dark:text-[#ea580c]">{activeRestaurantCalories} kcal</span>
+                  <span className="text-2xl font-medium text-[#02838d] dark:text-[#2dd4bf]">{activeRestaurantCalories} kcal</span>
                 )}
               </div>
             </div>
@@ -777,7 +777,7 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
             <button
               type="button"
               onClick={downloadResult}
-              className="min-h-[40px] px-3 py-2 rounded-[8px] bg-[#c2410c] hover:bg-[#9a3412] text-white font-medium text-xs transition-colors duration-150 flex items-center gap-1.5 shrink-0 cursor-pointer"
+              className="min-h-[40px] px-3 py-2 rounded-[8px] bg-[#02838d] hover:bg-[#08565c] text-white font-medium text-xs transition-colors duration-150 flex items-center gap-1.5 shrink-0 cursor-pointer"
             >
               <Download className="w-4 h-4" strokeWidth={1.75} />
               <span>{t.downloadReport}</span>
@@ -803,8 +803,8 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                     onClick={() => handleFocusSelect(item.id)}
                     className={`min-h-[34px] px-3 py-1 rounded-[8px] text-xs font-medium transition-colors duration-150 border cursor-pointer ${
                       activeFocus === item.id
-                        ? 'bg-[#1c1917] dark:bg-[#f5f3ef] text-[#faf9f7] dark:text-[#1c1917] border-[#1c1917] dark:border-[#f5f3ef]'
-                        : 'bg-[#f3f1ed] dark:bg-[#25221f] text-[#57534e] dark:text-[#b5afa6] border-[#e5e1d8] dark:border-[#332f2b] hover:bg-[#e5e1d8] dark:hover:bg-[#332f2b] hover:text-[#1c1917] dark:hover:text-[#f5f3ef]'
+                        ? 'bg-[#231f20] dark:bg-[#ffffff] text-[#ffffff] dark:text-[#231f20] border-[#231f20] dark:border-[#ffffff]'
+                        : 'bg-[#f5f5f5] dark:bg-[#231f20] text-[#666666] dark:text-[#d4d4d4] border-[#e5e5e5] dark:border-[#333333] hover:bg-[#e5e5e5] dark:hover:bg-[#333333] hover:text-[#231f20] dark:hover:text-[#ffffff]'
                     }`}
                   >
                     {item.label}
@@ -814,7 +814,7 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
             )}
 
             <div className="space-y-2">
-              <span className="text-xs font-medium text-[#57534e] dark:text-[#b5afa6] block">
+              <span className="text-xs font-medium text-[#666666] dark:text-[#d4d4d4] block">
                 {t.presetHeading}
               </span>
               <div className="flex flex-wrap items-center gap-2">
@@ -823,21 +823,21 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                     <button
                       type="button"
                       onClick={() => { setAdultStart('215'); setAdultCurrent('193.5'); setAdultGoal('175'); }}
-                      className="min-h-[36px] px-3 py-1 rounded-[8px] bg-[#faf9f7] dark:bg-[#141210] text-[#1c1917] dark:text-[#f5f3ef] hover:bg-[#f3f1ed] dark:hover:bg-[#25221f] font-normal text-xs border border-[#e5e1d8] dark:border-[#332f2b] transition-colors duration-150 whitespace-nowrap shrink-0 tabular-nums cursor-pointer"
+                      className="min-h-[36px] px-3 py-1 rounded-[8px] bg-[#ffffff] dark:bg-[#000000] text-[#231f20] dark:text-[#ffffff] hover:bg-[#f5f5f5] dark:hover:bg-[#231f20] font-normal text-xs border border-[#e5e5e5] dark:border-[#333333] transition-colors duration-150 whitespace-nowrap shrink-0 tabular-nums cursor-pointer"
                     >
                       10% loss (215 → 193.5)
                     </button>
                     <button
                       type="button"
                       onClick={() => { setAdultStart('180'); setAdultCurrent('171'); setAdultGoal('155'); }}
-                      className="min-h-[36px] px-3 py-1 rounded-[8px] bg-[#faf9f7] dark:bg-[#141210] text-[#1c1917] dark:text-[#f5f3ef] hover:bg-[#f3f1ed] dark:hover:bg-[#25221f] font-normal text-xs border border-[#e5e1d8] dark:border-[#332f2b] transition-colors duration-150 whitespace-nowrap shrink-0 tabular-nums cursor-pointer"
+                      className="min-h-[36px] px-3 py-1 rounded-[8px] bg-[#ffffff] dark:bg-[#000000] text-[#231f20] dark:text-[#ffffff] hover:bg-[#f5f5f5] dark:hover:bg-[#231f20] font-normal text-xs border border-[#e5e5e5] dark:border-[#333333] transition-colors duration-150 whitespace-nowrap shrink-0 tabular-nums cursor-pointer"
                     >
                       5% milestone (180 → 171)
                     </button>
                     <button
                       type="button"
                       onClick={() => { setAdultStart('260'); setAdultCurrent('221'); setAdultGoal('190'); }}
-                      className="min-h-[36px] px-3 py-1 rounded-[8px] bg-[#faf9f7] dark:bg-[#141210] text-[#1c1917] dark:text-[#f5f3ef] hover:bg-[#f3f1ed] dark:hover:bg-[#25221f] font-normal text-xs border border-[#e5e1d8] dark:border-[#332f2b] transition-colors duration-150 whitespace-nowrap shrink-0 tabular-nums cursor-pointer"
+                      className="min-h-[36px] px-3 py-1 rounded-[8px] bg-[#ffffff] dark:bg-[#000000] text-[#231f20] dark:text-[#ffffff] hover:bg-[#f5f5f5] dark:hover:bg-[#231f20] font-normal text-xs border border-[#e5e5e5] dark:border-[#333333] transition-colors duration-150 whitespace-nowrap shrink-0 tabular-nums cursor-pointer"
                     >
                       15% loss (260 → 221)
                     </button>
@@ -849,14 +849,14 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                     <button
                       type="button"
                       onClick={() => { setBirthLbs('8'); setBirthOz('4'); setCurrentLbs('7'); setCurrentOz('10'); setBabyHoursOld('48'); }}
-                      className="min-h-[36px] px-3 py-1 rounded-[8px] bg-[#faf9f7] dark:bg-[#141210] text-[#1c1917] dark:text-[#f5f3ef] hover:bg-[#f3f1ed] dark:hover:bg-[#25221f] font-normal text-xs border border-[#e5e1d8] dark:border-[#332f2b] transition-colors duration-150 whitespace-nowrap shrink-0 tabular-nums cursor-pointer"
+                      className="min-h-[36px] px-3 py-1 rounded-[8px] bg-[#ffffff] dark:bg-[#000000] text-[#231f20] dark:text-[#ffffff] hover:bg-[#f5f5f5] dark:hover:bg-[#231f20] font-normal text-xs border border-[#e5e5e5] dark:border-[#333333] transition-colors duration-150 whitespace-nowrap shrink-0 tabular-nums cursor-pointer"
                     >
                       Day 2 example (7.6% drop)
                     </button>
                     <button
                       type="button"
                       onClick={() => { setBirthLbs('7'); setBirthOz('8'); setCurrentLbs('6'); setCurrentOz('11'); setBabyHoursOld('72'); }}
-                      className="min-h-[36px] px-3 py-1 rounded-[8px] bg-[#faf9f7] dark:bg-[#141210] text-[#1c1917] dark:text-[#f5f3ef] hover:bg-[#f3f1ed] dark:hover:bg-[#25221f] font-normal text-xs border border-[#e5e1d8] dark:border-[#332f2b] transition-colors duration-150 whitespace-nowrap shrink-0 tabular-nums cursor-pointer"
+                      className="min-h-[36px] px-3 py-1 rounded-[8px] bg-[#ffffff] dark:bg-[#000000] text-[#231f20] dark:text-[#ffffff] hover:bg-[#f5f5f5] dark:hover:bg-[#231f20] font-normal text-xs border border-[#e5e5e5] dark:border-[#333333] transition-colors duration-150 whitespace-nowrap shrink-0 tabular-nums cursor-pointer"
                     >
                       Over 10% check (10.8% drop)
                     </button>
@@ -871,9 +871,9 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
             <div className="space-y-4">
               {/* Specialized Clinical Protocol Selector (when Fasting, Bariatric, GLP-1, or Postpartum is active) */}
               {activeFocus === 'fasting' && (
-                <div className="bg-[#faf9f7] dark:bg-[#141210] p-4 rounded-xl border border-[#e5e1d8] dark:border-[#332f2b] space-y-2">
+                <div className="bg-[#ffffff] dark:bg-[#000000] p-4 rounded-xl border border-[#e5e5e5] dark:border-[#333333] space-y-2">
                   <div className="flex flex-wrap items-center justify-between gap-2">
-                    <label htmlFor="fasting-protocol-select" className="text-xs font-medium text-[#1c1917] dark:text-[#f5f3ef]">
+                    <label htmlFor="fasting-protocol-select" className="text-xs font-medium text-[#231f20] dark:text-[#ffffff]">
                       Water fast / OMAD protocol duration
                     </label>
                     <button
@@ -883,7 +883,7 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                           setAdultCurrent(Math.max(1, +(sWeight - fastingTotalDrop).toFixed(1)).toString());
                         }
                       }}
-                      className="px-3 py-1 rounded-[8px] bg-[#1c1917] dark:bg-[#f5f3ef] text-[#faf9f7] dark:text-[#1c1917] text-xs font-medium hover:opacity-90 transition-opacity duration-150 tabular-nums cursor-pointer"
+                      className="px-3 py-1 rounded-[8px] bg-[#231f20] dark:bg-[#ffffff] text-[#ffffff] dark:text-[#231f20] text-xs font-medium hover:opacity-90 transition-opacity duration-150 tabular-nums cursor-pointer"
                     >
                       Apply projected weight (-{fastingTotalDrop} {unit})
                     </button>
@@ -892,7 +892,7 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                     id="fasting-protocol-select"
                     value={fastingProtocol}
                     onChange={(e) => setFastingProtocol(e.target.value as typeof fastingProtocol)}
-                    className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] rounded-[8px] text-xs sm:text-sm font-medium text-[#1c1917] dark:text-[#f5f3ef] focus:outline-none focus:border-[#1c1917] dark:focus:border-[#f5f3ef]"
+                    className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] rounded-[8px] text-xs sm:text-sm font-medium text-[#231f20] dark:text-[#ffffff] focus:outline-none focus:border-[#231f20] dark:focus:border-[#ffffff]"
                   >
                     <option value="24h">24-Hour Water Fast (1 Day • Glycogen Initiation)</option>
                     <option value="48h">48-Hour Water Fast (2 Days • Deep Ketosis Transition)</option>
@@ -906,15 +906,15 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
               )}
 
               {activeFocus === 'bariatric' && (
-                <div className="bg-[#faf9f7] dark:bg-[#141210] p-4 rounded-xl border border-[#e5e1d8] dark:border-[#332f2b] space-y-2">
-                  <label htmlFor="bariatric-procedure-select" className="block text-xs font-medium text-[#1c1917] dark:text-[#f5f3ef]">
+                <div className="bg-[#ffffff] dark:bg-[#000000] p-4 rounded-xl border border-[#e5e5e5] dark:border-[#333333] space-y-2">
+                  <label htmlFor="bariatric-procedure-select" className="block text-xs font-medium text-[#231f20] dark:text-[#ffffff]">
                     Bariatric surgical procedure (ASMBS %EWL curve)
                   </label>
                   <select
                     id="bariatric-procedure-select"
                     value={bariatricProcedure}
                     onChange={(e) => setBariatricProcedure(e.target.value as typeof bariatricProcedure)}
-                    className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] rounded-[8px] text-xs sm:text-sm font-medium text-[#1c1917] dark:text-[#f5f3ef] focus:outline-none focus:border-[#1c1917] dark:focus:border-[#f5f3ef]"
+                    className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] rounded-[8px] text-xs sm:text-sm font-medium text-[#231f20] dark:text-[#ffffff] focus:outline-none focus:border-[#231f20] dark:focus:border-[#ffffff]"
                   >
                     <option value="vsg">Vertical Sleeve Gastrectomy (VSG — ~62% EWL / ~25% TBWL)</option>
                     <option value="rny">Roux-en-Y Gastric Bypass (RNY — ~70% EWL / ~30% TBWL)</option>
@@ -924,15 +924,15 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
               )}
 
               {activeFocus === 'glp1' && (
-                <div className="bg-[#faf9f7] dark:bg-[#141210] p-4 rounded-xl border border-[#e5e1d8] dark:border-[#332f2b] space-y-2">
-                  <label htmlFor="glp1-medication-select" className="block text-xs font-medium text-[#1c1917] dark:text-[#f5f3ef]">
+                <div className="bg-[#ffffff] dark:bg-[#000000] p-4 rounded-xl border border-[#e5e5e5] dark:border-[#333333] space-y-2">
+                  <label htmlFor="glp1-medication-select" className="block text-xs font-medium text-[#231f20] dark:text-[#ffffff]">
                     GLP-1 / GIP medication and clinical trial benchmark
                   </label>
                   <select
                     id="glp1-medication-select"
                     value={glp1Medication}
                     onChange={(e) => setGlp1Medication(e.target.value as typeof glp1Medication)}
-                    className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] rounded-[8px] text-xs sm:text-sm font-medium text-[#1c1917] dark:text-[#f5f3ef] focus:outline-none focus:border-[#1c1917] dark:focus:border-[#f5f3ef]"
+                    className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] rounded-[8px] text-xs sm:text-sm font-medium text-[#231f20] dark:text-[#ffffff] focus:outline-none focus:border-[#231f20] dark:focus:border-[#ffffff]"
                   >
                     <option value="semaglutide">Semaglutide (Ozempic® / Wegovy® — STEP-1 Trial: 14.9% TBWL)</option>
                     <option value="tirzepatide">Tirzepatide (Mounjaro® / Zepbound® — SURMOUNT-1 Trial: 20.9% TBWL)</option>
@@ -943,15 +943,15 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
               )}
 
               {activeFocus === 'postpartum' && (
-                <div className="bg-[#faf9f7] dark:bg-[#141210] p-4 rounded-xl border border-[#e5e1d8] dark:border-[#332f2b] space-y-2">
-                  <label htmlFor="lactation-status-select" className="block text-xs font-medium text-[#1c1917] dark:text-[#f5f3ef]">
+                <div className="bg-[#ffffff] dark:bg-[#000000] p-4 rounded-xl border border-[#e5e5e5] dark:border-[#333333] space-y-2">
+                  <label htmlFor="lactation-status-select" className="block text-xs font-medium text-[#231f20] dark:text-[#ffffff]">
                     Postpartum lactation and breastfeeding energy output
                   </label>
                   <select
                     id="lactation-status-select"
                     value={lactationStatus}
                     onChange={(e) => setLactationStatus(e.target.value as typeof lactationStatus)}
-                    className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] rounded-[8px] text-xs sm:text-sm font-medium text-[#1c1917] dark:text-[#f5f3ef] focus:outline-none focus:border-[#1c1917] dark:focus:border-[#f5f3ef]"
+                    className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] rounded-[8px] text-xs sm:text-sm font-medium text-[#231f20] dark:text-[#ffffff] focus:outline-none focus:border-[#231f20] dark:focus:border-[#ffffff]"
                   >
                     <option value="exclusive">Exclusive Breastfeeding (+450 kcal/day milk synthesis • Min 1,800 kcal)</option>
                     <option value="combo">Combination Breast + Formula Feeding (+250 kcal/day • Min 1,650 kcal)</option>
@@ -962,8 +962,8 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 {/* Starting Weight with Touch Stepper */}
-                <div className="bg-[#faf9f7] dark:bg-[#141210] p-4 rounded-xl border border-[#e5e1d8] dark:border-[#332f2b]">
-                  <label htmlFor="adult-start-input" className="block text-xs font-medium text-[#57534e] dark:text-[#b5afa6] mb-2">
+                <div className="bg-[#ffffff] dark:bg-[#000000] p-4 rounded-xl border border-[#e5e5e5] dark:border-[#333333]">
+                  <label htmlFor="adult-start-input" className="block text-xs font-medium text-[#666666] dark:text-[#d4d4d4] mb-2">
                     {t.startWeightLabel} ({unit})
                   </label>
                   <div className="flex items-center gap-2">
@@ -971,7 +971,7 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                       type="button"
                       onClick={() => stepValue(adultStart, setAdultStart, -1)}
                       aria-label="Decrease starting weight"
-                      className="w-11 h-11 rounded-[8px] bg-[#f3f1ed] dark:bg-[#25221f] border border-[#e5e1d8] dark:border-[#332f2b] hover:bg-[#e5e1d8] dark:hover:bg-[#332f2b] flex items-center justify-center text-[#1c1917] dark:text-[#f5f3ef] shrink-0 transition-colors duration-150 cursor-pointer"
+                      className="w-11 h-11 rounded-[8px] bg-[#f5f5f5] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] hover:bg-[#e5e5e5] dark:hover:bg-[#333333] flex items-center justify-center text-[#231f20] dark:text-[#ffffff] shrink-0 transition-colors duration-150 cursor-pointer"
                     >
                       <Minus className="w-4 h-4" strokeWidth={1.75} />
                     </button>
@@ -984,14 +984,14 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                         value={adultStart}
                         onChange={(e) => setAdultStart(e.target.value)}
                         placeholder="215"
-                        className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] rounded-[8px] text-center text-lg font-medium text-[#1c1917] dark:text-[#f5f3ef] focus:outline-none focus:border-[#1c1917] dark:focus:border-[#f5f3ef] tabular-nums"
+                        className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] rounded-[8px] text-center text-lg font-medium text-[#231f20] dark:text-[#ffffff] focus:outline-none focus:border-[#231f20] dark:focus:border-[#ffffff] tabular-nums"
                       />
                     </div>
                     <button
                       type="button"
                       onClick={() => stepValue(adultStart, setAdultStart, 1)}
                       aria-label="Increase starting weight"
-                      className="w-11 h-11 rounded-[8px] bg-[#f3f1ed] dark:bg-[#25221f] border border-[#e5e1d8] dark:border-[#332f2b] hover:bg-[#e5e1d8] dark:hover:bg-[#332f2b] flex items-center justify-center text-[#1c1917] dark:text-[#f5f3ef] shrink-0 transition-colors duration-150 cursor-pointer"
+                      className="w-11 h-11 rounded-[8px] bg-[#f5f5f5] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] hover:bg-[#e5e5e5] dark:hover:bg-[#333333] flex items-center justify-center text-[#231f20] dark:text-[#ffffff] shrink-0 transition-colors duration-150 cursor-pointer"
                     >
                       <Plus className="w-4 h-4" strokeWidth={1.75} />
                     </button>
@@ -999,8 +999,8 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                 </div>
 
                 {/* Current Weight with Touch Stepper */}
-                <div className="bg-[#faf9f7] dark:bg-[#141210] p-4 rounded-xl border border-[#e5e1d8] dark:border-[#332f2b]">
-                  <label htmlFor="adult-current-input" className="block text-xs font-medium text-[#57534e] dark:text-[#b5afa6] mb-2">
+                <div className="bg-[#ffffff] dark:bg-[#000000] p-4 rounded-xl border border-[#e5e5e5] dark:border-[#333333]">
+                  <label htmlFor="adult-current-input" className="block text-xs font-medium text-[#666666] dark:text-[#d4d4d4] mb-2">
                     {t.currentWeightLabel} ({unit})
                   </label>
                   <div className="flex items-center gap-2">
@@ -1008,7 +1008,7 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                       type="button"
                       onClick={() => stepValue(adultCurrent, setAdultCurrent, -0.5)}
                       aria-label="Decrease current weight"
-                      className="w-11 h-11 rounded-[8px] bg-[#f3f1ed] dark:bg-[#25221f] border border-[#e5e1d8] dark:border-[#332f2b] hover:bg-[#e5e1d8] dark:hover:bg-[#332f2b] flex items-center justify-center text-[#1c1917] dark:text-[#f5f3ef] shrink-0 transition-colors duration-150 cursor-pointer"
+                      className="w-11 h-11 rounded-[8px] bg-[#f5f5f5] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] hover:bg-[#e5e5e5] dark:hover:bg-[#333333] flex items-center justify-center text-[#231f20] dark:text-[#ffffff] shrink-0 transition-colors duration-150 cursor-pointer"
                     >
                       <Minus className="w-4 h-4" strokeWidth={1.75} />
                     </button>
@@ -1021,14 +1021,14 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                         value={adultCurrent}
                         onChange={(e) => setAdultCurrent(e.target.value)}
                         placeholder="193.5"
-                        className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] rounded-[8px] text-center text-lg font-medium text-[#1c1917] dark:text-[#f5f3ef] focus:outline-none focus:border-[#1c1917] dark:focus:border-[#f5f3ef] tabular-nums"
+                        className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] rounded-[8px] text-center text-lg font-medium text-[#231f20] dark:text-[#ffffff] focus:outline-none focus:border-[#231f20] dark:focus:border-[#ffffff] tabular-nums"
                       />
                     </div>
                     <button
                       type="button"
                       onClick={() => stepValue(adultCurrent, setAdultCurrent, 0.5)}
                       aria-label="Increase current weight"
-                      className="w-11 h-11 rounded-[8px] bg-[#f3f1ed] dark:bg-[#25221f] border border-[#e5e1d8] dark:border-[#332f2b] hover:bg-[#e5e1d8] dark:hover:bg-[#332f2b] flex items-center justify-center text-[#1c1917] dark:text-[#f5f3ef] shrink-0 transition-colors duration-150 cursor-pointer"
+                      className="w-11 h-11 rounded-[8px] bg-[#f5f5f5] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] hover:bg-[#e5e5e5] dark:hover:bg-[#333333] flex items-center justify-center text-[#231f20] dark:text-[#ffffff] shrink-0 transition-colors duration-150 cursor-pointer"
                     >
                       <Plus className="w-4 h-4" strokeWidth={1.75} />
                     </button>
@@ -1041,9 +1041,9 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                 <div
                   role="status"
                   data-testid="input-feedback-banner"
-                  className="p-3 rounded-xl bg-[#f3f1ed] dark:bg-[#25221f] border border-[#e5e1d8] dark:border-[#332f2b] text-[#1c1917] dark:text-[#f5f3ef] text-xs flex items-start gap-2"
+                  className="p-3 rounded-xl bg-[#f5f5f5] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] text-[#231f20] dark:text-[#ffffff] text-xs flex items-start gap-2"
                 >
-                  <AlertTriangle className="w-4 h-4 text-[#57534e] dark:text-[#b5afa6] shrink-0 mt-0.5" strokeWidth={1.75} />
+                  <AlertTriangle className="w-4 h-4 text-[#666666] dark:text-[#d4d4d4] shrink-0 mt-0.5" strokeWidth={1.75} />
                   <span>
                     Please enter a starting weight and current weight above 0 {unit} to calculate your percentage change.
                   </span>
@@ -1052,9 +1052,9 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                 <div
                   role="status"
                   data-testid="input-feedback-banner"
-                  className="p-3 rounded-xl bg-[#f3f1ed] dark:bg-[#25221f] border border-[#e5e1d8] dark:border-[#332f2b] text-[#1c1917] dark:text-[#f5f3ef] text-xs flex items-start gap-2"
+                  className="p-3 rounded-xl bg-[#f5f5f5] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] text-[#231f20] dark:text-[#ffffff] text-xs flex items-start gap-2"
                 >
-                  <AlertTriangle className="w-4 h-4 text-[#57534e] dark:text-[#b5afa6] shrink-0 mt-0.5" strokeWidth={1.75} />
+                  <AlertTriangle className="w-4 h-4 text-[#666666] dark:text-[#d4d4d4] shrink-0 mt-0.5" strokeWidth={1.75} />
                   <span>
                     That weight is over 1,200 {unit}. Double-check your digits or make sure you have the right unit ({unit}) selected above.
                   </span>
@@ -1063,7 +1063,7 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                 <div
                   role="status"
                   data-testid="input-feedback-banner"
-                  className="p-3 rounded-xl bg-[#f3f1ed] dark:bg-[#25221f] border border-[#e5e1d8] dark:border-[#332f2b] text-[#1c1917] dark:text-[#f5f3ef] text-xs flex items-start justify-between gap-3"
+                  className="p-3 rounded-xl bg-[#f5f5f5] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] text-[#231f20] dark:text-[#ffffff] text-xs flex items-start justify-between gap-3"
                 >
                   <span className="tabular-nums">
                     Your current weight is <span className="font-semibold">{Math.abs(adultLost).toFixed(1)} {unit} higher</span> than your starting weight (a <span className="font-semibold">+{Math.abs(adultPct)}% weight gain</span>). If you meant to calculate weight loss, swap the two numbers.
@@ -1075,7 +1075,7 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                       setAdultStart(adultCurrent);
                       setAdultCurrent(prevStart);
                     }}
-                    className="px-3 py-1 rounded-[8px] bg-[#1c1917] dark:bg-[#f5f3ef] text-[#faf9f7] dark:text-[#1c1917] font-medium text-xs shrink-0 hover:opacity-90 transition-opacity duration-150 cursor-pointer"
+                    className="px-3 py-1 rounded-[8px] bg-[#231f20] dark:bg-[#ffffff] text-[#ffffff] dark:text-[#231f20] font-medium text-xs shrink-0 hover:opacity-90 transition-opacity duration-150 cursor-pointer"
                   >
                     {t.swapWeightsBtn}
                   </button>
@@ -1083,16 +1083,16 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
               ) : null}
 
               {/* Target Goal Weight with Touch Stepper */}
-              <div className="bg-[#faf9f7] dark:bg-[#141210] p-4 rounded-xl border border-[#e5e1d8] dark:border-[#332f2b]">
-                <label htmlFor="adult-goal-input" className="block text-xs font-medium text-[#57534e] dark:text-[#b5afa6] mb-2">
-                  {t.goalWeightLabel}{' '}({unit}){' '}<span className="text-[#78716c] dark:text-[#8c857d] font-normal">{t.optionalLabel}</span>
+              <div className="bg-[#ffffff] dark:bg-[#000000] p-4 rounded-xl border border-[#e5e5e5] dark:border-[#333333]">
+                <label htmlFor="adult-goal-input" className="block text-xs font-medium text-[#666666] dark:text-[#d4d4d4] mb-2">
+                  {t.goalWeightLabel}{' '}({unit}){' '}<span className="text-[#666666] dark:text-[#a3a3a3] font-normal">{t.optionalLabel}</span>
                 </label>
                 <div className="flex items-center gap-2">
                   <button
                     type="button"
                     onClick={() => stepValue(adultGoal, setAdultGoal, -1)}
                     aria-label="Decrease goal weight"
-                    className="w-11 h-11 rounded-[8px] bg-[#f3f1ed] dark:bg-[#25221f] border border-[#e5e1d8] dark:border-[#332f2b] hover:bg-[#e5e1d8] dark:hover:bg-[#332f2b] flex items-center justify-center text-[#1c1917] dark:text-[#f5f3ef] shrink-0 transition-colors duration-150 cursor-pointer"
+                    className="w-11 h-11 rounded-[8px] bg-[#f5f5f5] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] hover:bg-[#e5e5e5] dark:hover:bg-[#333333] flex items-center justify-center text-[#231f20] dark:text-[#ffffff] shrink-0 transition-colors duration-150 cursor-pointer"
                   >
                     <Minus className="w-4 h-4" strokeWidth={1.75} />
                   </button>
@@ -1104,13 +1104,13 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                     value={adultGoal}
                     onChange={(e) => setAdultGoal(e.target.value)}
                     placeholder="175"
-                    className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] rounded-[8px] text-center text-base font-medium text-[#1c1917] dark:text-[#f5f3ef] focus:outline-none focus:border-[#1c1917] dark:focus:border-[#f5f3ef] tabular-nums"
+                    className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] rounded-[8px] text-center text-base font-medium text-[#231f20] dark:text-[#ffffff] focus:outline-none focus:border-[#231f20] dark:focus:border-[#ffffff] tabular-nums"
                   />
                   <button
                     type="button"
                     onClick={() => stepValue(adultGoal, setAdultGoal, 1)}
                     aria-label="Increase goal weight"
-                    className="w-11 h-11 rounded-[8px] bg-[#f3f1ed] dark:bg-[#25221f] border border-[#e5e1d8] dark:border-[#332f2b] hover:bg-[#e5e1d8] dark:hover:bg-[#332f2b] flex items-center justify-center text-[#1c1917] dark:text-[#f5f3ef] shrink-0 transition-colors duration-150 cursor-pointer"
+                    className="w-11 h-11 rounded-[8px] bg-[#f5f5f5] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] hover:bg-[#e5e5e5] dark:hover:bg-[#333333] flex items-center justify-center text-[#231f20] dark:text-[#ffffff] shrink-0 transition-colors duration-150 cursor-pointer"
                   >
                     <Plus className="w-4 h-4" strokeWidth={1.75} />
                   </button>
@@ -1118,9 +1118,9 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
               </div>
 
               {/* Formula Callout */}
-              <div className="p-3 bg-[#faf9f7] dark:bg-[#141210] rounded-xl border border-[#edeae3] dark:border-[#2a2623] text-xs text-[#57534e] dark:text-[#b5afa6] flex flex-wrap items-center justify-between gap-2">
-                <span className="font-medium text-[#1c1917] dark:text-[#f5f3ef]">{t.formulaLabel}</span>
-                <span className="text-[#78716c] dark:text-[#8c857d] text-[11px]">{t.worksInUnits}</span>
+              <div className="p-3 bg-[#ffffff] dark:bg-[#000000] rounded-xl border border-[#eeeeee] dark:border-[#262626] text-xs text-[#666666] dark:text-[#d4d4d4] flex flex-wrap items-center justify-between gap-2">
+                <span className="font-medium text-[#231f20] dark:text-[#ffffff]">{t.formulaLabel}</span>
+                <span className="text-[#666666] dark:text-[#a3a3a3] text-[11px]">{t.worksInUnits}</span>
               </div>
             </div>
           )}
@@ -1134,8 +1134,8 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                   onClick={() => setBabyUnit('lbs_oz')}
                   className={`min-h-[40px] px-3 py-2 rounded-[8px] font-medium transition-colors duration-150 cursor-pointer ${
                     babyUnit === 'lbs_oz'
-                      ? 'bg-[#1c1917] dark:bg-[#f5f3ef] text-[#faf9f7] dark:text-[#1c1917]'
-                      : 'bg-[#f3f1ed] dark:bg-[#25221f] text-[#57534e] dark:text-[#b5afa6] hover:bg-[#e5e1d8] dark:hover:bg-[#332f2b]'
+                      ? 'bg-[#231f20] dark:bg-[#ffffff] text-[#ffffff] dark:text-[#231f20]'
+                      : 'bg-[#f5f5f5] dark:bg-[#231f20] text-[#666666] dark:text-[#d4d4d4] hover:bg-[#e5e5e5] dark:hover:bg-[#333333]'
                   }`}
                 >
                   {t.lbsOzUnit}
@@ -1145,8 +1145,8 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                   onClick={() => setBabyUnit('grams')}
                   className={`min-h-[40px] px-3 py-2 rounded-[8px] font-medium transition-colors duration-150 cursor-pointer ${
                     babyUnit === 'grams'
-                      ? 'bg-[#1c1917] dark:bg-[#f5f3ef] text-[#faf9f7] dark:text-[#1c1917]'
-                      : 'bg-[#f3f1ed] dark:bg-[#25221f] text-[#57534e] dark:text-[#b5afa6] hover:bg-[#e5e1d8] dark:hover:bg-[#332f2b]'
+                      ? 'bg-[#231f20] dark:bg-[#ffffff] text-[#ffffff] dark:text-[#231f20]'
+                      : 'bg-[#f5f5f5] dark:bg-[#231f20] text-[#666666] dark:text-[#d4d4d4] hover:bg-[#e5e5e5] dark:hover:bg-[#333333]'
                   }`}
                 >
                   {t.gramsUnit}
@@ -1155,8 +1155,8 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
 
               {babyUnit === 'lbs_oz' ? (
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  <div className="bg-[#faf9f7] dark:bg-[#141210] p-4 rounded-xl border border-[#e5e1d8] dark:border-[#332f2b]">
-                    <label className="block text-xs font-medium text-[#57534e] dark:text-[#b5afa6] mb-2">
+                  <div className="bg-[#ffffff] dark:bg-[#000000] p-4 rounded-xl border border-[#e5e5e5] dark:border-[#333333]">
+                    <label className="block text-xs font-medium text-[#666666] dark:text-[#d4d4d4] mb-2">
                       {t.birthWeightLbsOz}
                     </label>
                     <div className="grid grid-cols-2 gap-2">
@@ -1167,10 +1167,10 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                           aria-label="Birth weight pounds"
                           value={birthLbs}
                           onChange={(e) => setBirthLbs(e.target.value)}
-                          className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] rounded-[8px] text-base font-medium text-[#1c1917] dark:text-[#f5f3ef] focus:outline-none focus:border-[#1c1917] dark:focus:border-[#f5f3ef] tabular-nums"
+                          className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] rounded-[8px] text-base font-medium text-[#231f20] dark:text-[#ffffff] focus:outline-none focus:border-[#231f20] dark:focus:border-[#ffffff] tabular-nums"
                           placeholder="lbs"
                         />
-                        <span className="absolute right-2.5 top-3 text-xs text-[#78716c] dark:text-[#8c857d] font-normal">lbs</span>
+                        <span className="absolute right-2.5 top-3 text-xs text-[#666666] dark:text-[#a3a3a3] font-normal">lbs</span>
                       </div>
                       <div className="relative">
                         <input
@@ -1179,16 +1179,16 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                           aria-label="Birth weight ounces"
                           value={birthOz}
                           onChange={(e) => setBirthOz(e.target.value)}
-                          className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] rounded-[8px] text-base font-medium text-[#1c1917] dark:text-[#f5f3ef] focus:outline-none focus:border-[#1c1917] dark:focus:border-[#f5f3ef] tabular-nums"
+                          className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] rounded-[8px] text-base font-medium text-[#231f20] dark:text-[#ffffff] focus:outline-none focus:border-[#231f20] dark:focus:border-[#ffffff] tabular-nums"
                           placeholder="oz"
                         />
-                        <span className="absolute right-2.5 top-3 text-xs text-[#78716c] dark:text-[#8c857d] font-normal">oz</span>
+                        <span className="absolute right-2.5 top-3 text-xs text-[#666666] dark:text-[#a3a3a3] font-normal">oz</span>
                       </div>
                     </div>
                   </div>
 
-                  <div className="bg-[#faf9f7] dark:bg-[#141210] p-4 rounded-xl border border-[#e5e1d8] dark:border-[#332f2b]">
-                    <label className="block text-xs font-medium text-[#57534e] dark:text-[#b5afa6] mb-2">
+                  <div className="bg-[#ffffff] dark:bg-[#000000] p-4 rounded-xl border border-[#e5e5e5] dark:border-[#333333]">
+                    <label className="block text-xs font-medium text-[#666666] dark:text-[#d4d4d4] mb-2">
                       {t.currentWeightLbsOz}
                     </label>
                     <div className="grid grid-cols-2 gap-2">
@@ -1199,10 +1199,10 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                           aria-label="Current weight pounds"
                           value={currentLbs}
                           onChange={(e) => setCurrentLbs(e.target.value)}
-                          className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] rounded-[8px] text-base font-medium text-[#1c1917] dark:text-[#f5f3ef] focus:outline-none focus:border-[#1c1917] dark:focus:border-[#f5f3ef] tabular-nums"
+                          className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] rounded-[8px] text-base font-medium text-[#231f20] dark:text-[#ffffff] focus:outline-none focus:border-[#231f20] dark:focus:border-[#ffffff] tabular-nums"
                           placeholder="lbs"
                         />
-                        <span className="absolute right-2.5 top-3 text-xs text-[#78716c] dark:text-[#8c857d] font-normal">lbs</span>
+                        <span className="absolute right-2.5 top-3 text-xs text-[#666666] dark:text-[#a3a3a3] font-normal">lbs</span>
                       </div>
                       <div className="relative">
                         <input
@@ -1211,18 +1211,18 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                           aria-label="Current weight ounces"
                           value={currentOz}
                           onChange={(e) => setCurrentOz(e.target.value)}
-                          className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] rounded-[8px] text-base font-medium text-[#1c1917] dark:text-[#f5f3ef] focus:outline-none focus:border-[#1c1917] dark:focus:border-[#f5f3ef] tabular-nums"
+                          className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] rounded-[8px] text-base font-medium text-[#231f20] dark:text-[#ffffff] focus:outline-none focus:border-[#231f20] dark:focus:border-[#ffffff] tabular-nums"
                           placeholder="oz"
                         />
-                        <span className="absolute right-2.5 top-3 text-xs text-[#78716c] dark:text-[#8c857d] font-normal">oz</span>
+                        <span className="absolute right-2.5 top-3 text-xs text-[#666666] dark:text-[#a3a3a3] font-normal">oz</span>
                       </div>
                     </div>
                   </div>
                 </div>
               ) : (
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  <div className="bg-[#faf9f7] dark:bg-[#141210] p-4 rounded-xl border border-[#e5e1d8] dark:border-[#332f2b]">
-                    <label htmlFor="birth-grams-input" className="block text-xs font-medium text-[#57534e] dark:text-[#b5afa6] mb-2">
+                  <div className="bg-[#ffffff] dark:bg-[#000000] p-4 rounded-xl border border-[#e5e5e5] dark:border-[#333333]">
+                    <label htmlFor="birth-grams-input" className="block text-xs font-medium text-[#666666] dark:text-[#d4d4d4] mb-2">
                       {t.birthWeightGrams}
                     </label>
                     <input
@@ -1231,12 +1231,12 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                       inputMode="numeric"
                       value={birthGrams}
                       onChange={(e) => setBirthGrams(e.target.value)}
-                      className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] rounded-[8px] text-base font-medium text-[#1c1917] dark:text-[#f5f3ef] focus:outline-none focus:border-[#1c1917] dark:focus:border-[#f5f3ef] tabular-nums"
+                      className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] rounded-[8px] text-base font-medium text-[#231f20] dark:text-[#ffffff] focus:outline-none focus:border-[#231f20] dark:focus:border-[#ffffff] tabular-nums"
                       placeholder="3500"
                     />
                   </div>
-                  <div className="bg-[#faf9f7] dark:bg-[#141210] p-4 rounded-xl border border-[#e5e1d8] dark:border-[#332f2b]">
-                    <label htmlFor="current-grams-input" className="block text-xs font-medium text-[#57534e] dark:text-[#b5afa6] mb-2">
+                  <div className="bg-[#ffffff] dark:bg-[#000000] p-4 rounded-xl border border-[#e5e5e5] dark:border-[#333333]">
+                    <label htmlFor="current-grams-input" className="block text-xs font-medium text-[#666666] dark:text-[#d4d4d4] mb-2">
                       {t.currentWeightGrams}
                     </label>
                     <input
@@ -1245,15 +1245,15 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                       inputMode="numeric"
                       value={currentGrams}
                       onChange={(e) => setCurrentGrams(e.target.value)}
-                      className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] rounded-[8px] text-base font-medium text-[#1c1917] dark:text-[#f5f3ef] focus:outline-none focus:border-[#1c1917] dark:focus:border-[#f5f3ef] tabular-nums"
+                      className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] rounded-[8px] text-base font-medium text-[#231f20] dark:text-[#ffffff] focus:outline-none focus:border-[#231f20] dark:focus:border-[#ffffff] tabular-nums"
                       placeholder="3250"
                     />
                   </div>
                 </div>
               )}
 
-              <div className="bg-[#faf9f7] dark:bg-[#141210] p-4 rounded-xl border border-[#e5e1d8] dark:border-[#332f2b]">
-                <label htmlFor="baby-hours-input" className="block text-xs font-medium text-[#57534e] dark:text-[#b5afa6] mb-2">
+              <div className="bg-[#ffffff] dark:bg-[#000000] p-4 rounded-xl border border-[#e5e5e5] dark:border-[#333333]">
+                <label htmlFor="baby-hours-input" className="block text-xs font-medium text-[#666666] dark:text-[#d4d4d4] mb-2">
                   {t.babyAgeHours}
                 </label>
                 <div className="flex flex-wrap items-center gap-3">
@@ -1263,7 +1263,7 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                     inputMode="numeric"
                     value={babyHoursOld}
                     onChange={(e) => setBabyHoursOld(e.target.value)}
-                    className="w-32 h-11 px-3 bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] rounded-[8px] text-base font-medium text-[#1c1917] dark:text-[#f5f3ef] focus:outline-none focus:border-[#1c1917] dark:focus:border-[#f5f3ef] tabular-nums"
+                    className="w-32 h-11 px-3 bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] rounded-[8px] text-base font-medium text-[#231f20] dark:text-[#ffffff] focus:outline-none focus:border-[#231f20] dark:focus:border-[#ffffff] tabular-nums"
                     placeholder="48"
                   />
                   <div className="flex gap-2">
@@ -1274,8 +1274,8 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                         onClick={() => setBabyHoursOld(h)}
                         className={`min-h-[40px] px-3 rounded-[8px] text-xs font-medium border transition-colors duration-150 tabular-nums cursor-pointer ${
                           babyHoursOld === h
-                            ? 'bg-[#1c1917] dark:bg-[#f5f3ef] border-[#1c1917] dark:border-[#f5f3ef] text-[#faf9f7] dark:text-[#1c1917]'
-                            : 'bg-[#ffffff] dark:bg-[#1c1917] border-[#e5e1d8] dark:border-[#332f2b] text-[#57534e] dark:text-[#b5afa6] hover:bg-[#f3f1ed] dark:hover:bg-[#25221f]'
+                            ? 'bg-[#231f20] dark:bg-[#ffffff] border-[#231f20] dark:border-[#ffffff] text-[#ffffff] dark:text-[#231f20]'
+                            : 'bg-[#ffffff] dark:bg-[#231f20] border-[#e5e5e5] dark:border-[#333333] text-[#666666] dark:text-[#d4d4d4] hover:bg-[#f5f5f5] dark:hover:bg-[#231f20]'
                         }`}
                       >
                         {h}h
@@ -1291,51 +1291,51 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
           {mode === 'bmr' && (
             <div className="space-y-4">
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-                <div className="bg-[#faf9f7] dark:bg-[#141210] p-4 rounded-xl border border-[#e5e1d8] dark:border-[#332f2b]">
-                  <label htmlFor="bmr-age-input" className="block text-xs font-medium text-[#57534e] dark:text-[#b5afa6] mb-2">{t.ageYearsLabel}</label>
+                <div className="bg-[#ffffff] dark:bg-[#000000] p-4 rounded-xl border border-[#e5e5e5] dark:border-[#333333]">
+                  <label htmlFor="bmr-age-input" className="block text-xs font-medium text-[#666666] dark:text-[#d4d4d4] mb-2">{t.ageYearsLabel}</label>
                   <input
                     id="bmr-age-input"
                     type="number"
                     inputMode="numeric"
                     value={age}
                     onChange={(e) => setAge(e.target.value)}
-                    className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] rounded-[8px] font-medium text-base text-[#1c1917] dark:text-[#f5f3ef] focus:outline-none focus:border-[#1c1917] dark:focus:border-[#f5f3ef] tabular-nums"
+                    className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] rounded-[8px] font-medium text-base text-[#231f20] dark:text-[#ffffff] focus:outline-none focus:border-[#231f20] dark:focus:border-[#ffffff] tabular-nums"
                   />
                 </div>
-                <div className="bg-[#faf9f7] dark:bg-[#141210] p-4 rounded-xl border border-[#e5e1d8] dark:border-[#332f2b]">
-                  <label htmlFor="bmr-sex-select" className="block text-xs font-medium text-[#57534e] dark:text-[#b5afa6] mb-2">{t.sexLabel}</label>
+                <div className="bg-[#ffffff] dark:bg-[#000000] p-4 rounded-xl border border-[#e5e5e5] dark:border-[#333333]">
+                  <label htmlFor="bmr-sex-select" className="block text-xs font-medium text-[#666666] dark:text-[#d4d4d4] mb-2">{t.sexLabel}</label>
                   <select
                     id="bmr-sex-select"
                     value={gender}
                     onChange={(e) => setGender(e.target.value as 'female' | 'male')}
-                    className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] rounded-[8px] text-sm font-medium text-[#1c1917] dark:text-[#f5f3ef] focus:outline-none focus:border-[#1c1917] dark:focus:border-[#f5f3ef]"
+                    className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] rounded-[8px] text-sm font-medium text-[#231f20] dark:text-[#ffffff] focus:outline-none focus:border-[#231f20] dark:focus:border-[#ffffff]"
                   >
                     <option value="female">{t.femaleLabel}</option>
                     <option value="male">{t.maleLabel}</option>
                   </select>
                 </div>
-                <div className="bg-[#faf9f7] dark:bg-[#141210] p-4 rounded-xl border border-[#e5e1d8] dark:border-[#332f2b]">
-                  <label htmlFor="bmr-height-input" className="block text-xs font-medium text-[#57534e] dark:text-[#b5afa6] mb-2">{t.heightInchesLabel}</label>
+                <div className="bg-[#ffffff] dark:bg-[#000000] p-4 rounded-xl border border-[#e5e5e5] dark:border-[#333333]">
+                  <label htmlFor="bmr-height-input" className="block text-xs font-medium text-[#666666] dark:text-[#d4d4d4] mb-2">{t.heightInchesLabel}</label>
                   <input
                     id="bmr-height-input"
                     type="number"
                     inputMode="numeric"
                     value={heightInches}
                     onChange={(e) => setHeightInches(e.target.value)}
-                    className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] rounded-[8px] font-medium text-base text-[#1c1917] dark:text-[#f5f3ef] focus:outline-none focus:border-[#1c1917] dark:focus:border-[#f5f3ef] tabular-nums"
+                    className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] rounded-[8px] font-medium text-base text-[#231f20] dark:text-[#ffffff] focus:outline-none focus:border-[#231f20] dark:focus:border-[#ffffff] tabular-nums"
                     placeholder="66"
                   />
                 </div>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                <div className="bg-[#faf9f7] dark:bg-[#141210] p-4 rounded-xl border border-[#e5e1d8] dark:border-[#332f2b]">
-                  <label htmlFor="bmr-activity-select" className="block text-xs font-medium text-[#57534e] dark:text-[#b5afa6] mb-2">{t.activityLabel}</label>
+                <div className="bg-[#ffffff] dark:bg-[#000000] p-4 rounded-xl border border-[#e5e5e5] dark:border-[#333333]">
+                  <label htmlFor="bmr-activity-select" className="block text-xs font-medium text-[#666666] dark:text-[#d4d4d4] mb-2">{t.activityLabel}</label>
                   <select
                     id="bmr-activity-select"
                     value={activityFactor}
                     onChange={(e) => setActivityFactor(e.target.value)}
-                    className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] rounded-[8px] text-xs sm:text-sm font-medium text-[#1c1917] dark:text-[#f5f3ef] focus:outline-none focus:border-[#1c1917] dark:focus:border-[#f5f3ef]"
+                    className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] rounded-[8px] text-xs sm:text-sm font-medium text-[#231f20] dark:text-[#ffffff] focus:outline-none focus:border-[#231f20] dark:focus:border-[#ffffff]"
                   >
                     <option value="1.2">Sedentary (Desk work, minimal exercise)</option>
                     <option value="1.375">Light Activity (1-3 days/week exercise)</option>
@@ -1344,8 +1344,8 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                   </select>
                 </div>
 
-                <div className="bg-[#faf9f7] dark:bg-[#141210] p-4 rounded-xl border border-[#e5e1d8] dark:border-[#332f2b]">
-                  <label htmlFor="bmr-daily-intake-input" className="block text-xs font-medium text-[#57534e] dark:text-[#b5afa6] mb-2">
+                <div className="bg-[#ffffff] dark:bg-[#000000] p-4 rounded-xl border border-[#e5e5e5] dark:border-[#333333]">
+                  <label htmlFor="bmr-daily-intake-input" className="block text-xs font-medium text-[#666666] dark:text-[#d4d4d4] mb-2">
                     Daily calorie intake target (kcal/day)
                   </label>
                   <input
@@ -1355,7 +1355,7 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                     value={customDailyIntake}
                     onChange={(e) => setCustomDailyIntake(e.target.value)}
                     placeholder="1550"
-                    className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] rounded-[8px] font-medium text-base text-[#1c1917] dark:text-[#f5f3ef] focus:outline-none focus:border-[#1c1917] dark:focus:border-[#f5f3ef] tabular-nums"
+                    className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] rounded-[8px] font-medium text-base text-[#231f20] dark:text-[#ffffff] focus:outline-none focus:border-[#231f20] dark:focus:border-[#ffffff] tabular-nums"
                   />
                 </div>
               </div>
@@ -1372,8 +1372,8 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                   onClick={() => handleBrandSelect('mcdonalds')}
                   className={`min-h-[40px] px-2 py-2 rounded-[8px] font-medium transition-colors duration-150 cursor-pointer text-center ${
                     activeBrand === 'mcdonalds'
-                      ? 'bg-[#1c1917] dark:bg-[#f5f3ef] text-[#faf9f7] dark:text-[#1c1917]'
-                      : 'bg-[#f3f1ed] dark:bg-[#25221f] text-[#57534e] dark:text-[#b5afa6] hover:bg-[#e5e1d8] dark:hover:bg-[#332f2b]'
+                      ? 'bg-[#231f20] dark:bg-[#ffffff] text-[#ffffff] dark:text-[#231f20]'
+                      : 'bg-[#f5f5f5] dark:bg-[#231f20] text-[#666666] dark:text-[#d4d4d4] hover:bg-[#e5e5e5] dark:hover:bg-[#333333]'
                   }`}
                 >
                   {p.mcdBuilderBtn}
@@ -1383,8 +1383,8 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                   onClick={() => handleBrandSelect('subway')}
                   className={`min-h-[40px] px-2 py-2 rounded-[8px] font-medium transition-colors duration-150 cursor-pointer text-center ${
                     activeBrand === 'subway'
-                      ? 'bg-[#1c1917] dark:bg-[#f5f3ef] text-[#faf9f7] dark:text-[#1c1917]'
-                      : 'bg-[#f3f1ed] dark:bg-[#25221f] text-[#57534e] dark:text-[#b5afa6] hover:bg-[#e5e1d8] dark:hover:bg-[#332f2b]'
+                      ? 'bg-[#231f20] dark:bg-[#ffffff] text-[#ffffff] dark:text-[#231f20]'
+                      : 'bg-[#f5f5f5] dark:bg-[#231f20] text-[#666666] dark:text-[#d4d4d4] hover:bg-[#e5e5e5] dark:hover:bg-[#333333]'
                   }`}
                 >
                   {p.subwayBuilderBtn}
@@ -1394,8 +1394,8 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                   onClick={() => handleBrandSelect('five-guys')}
                   className={`min-h-[40px] px-2 py-2 rounded-[8px] font-medium transition-colors duration-150 cursor-pointer text-center ${
                     activeBrand === 'five-guys'
-                      ? 'bg-[#1c1917] dark:bg-[#f5f3ef] text-[#faf9f7] dark:text-[#1c1917]'
-                      : 'bg-[#f3f1ed] dark:bg-[#25221f] text-[#57534e] dark:text-[#b5afa6] hover:bg-[#e5e1d8] dark:hover:bg-[#332f2b]'
+                      ? 'bg-[#231f20] dark:bg-[#ffffff] text-[#ffffff] dark:text-[#231f20]'
+                      : 'bg-[#f5f5f5] dark:bg-[#231f20] text-[#666666] dark:text-[#d4d4d4] hover:bg-[#e5e5e5] dark:hover:bg-[#333333]'
                   }`}
                 >
                   Five Guys
@@ -1404,15 +1404,15 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
 
               {activeBrand === 'five-guys' ? (
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
-                  <div className="bg-[#faf9f7] dark:bg-[#141210] p-4 rounded-xl border border-[#e5e1d8] dark:border-[#332f2b] sm:col-span-2">
-                    <label htmlFor="fg-burger-select" className="block font-medium text-[#57534e] dark:text-[#b5afa6] mb-2">
+                  <div className="bg-[#ffffff] dark:bg-[#000000] p-4 rounded-xl border border-[#e5e5e5] dark:border-[#333333] sm:col-span-2">
+                    <label htmlFor="fg-burger-select" className="block font-medium text-[#666666] dark:text-[#d4d4d4] mb-2">
                       Five Guys burger selection
                     </label>
                     <select
                       id="fg-burger-select"
                       value={fiveGuysBurger}
                       onChange={(e) => setFiveGuysBurger(Number(e.target.value))}
-                      className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] rounded-[8px] text-sm font-medium text-[#1c1917] dark:text-[#f5f3ef] focus:outline-none focus:border-[#1c1917] dark:focus:border-[#f5f3ef]"
+                      className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] rounded-[8px] text-sm font-medium text-[#231f20] dark:text-[#ffffff] focus:outline-none focus:border-[#231f20] dark:focus:border-[#ffffff]"
                     >
                       <option value={840}>Hamburger (840 kcal)</option>
                       <option value={980}>Cheeseburger (980 kcal)</option>
@@ -1422,15 +1422,15 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                       <option value={610}>Little Cheeseburger (610 kcal)</option>
                     </select>
                   </div>
-                  <div className="bg-[#faf9f7] dark:bg-[#141210] p-4 rounded-xl border border-[#e5e1d8] dark:border-[#332f2b]">
-                    <label htmlFor="fg-fries-select" className="block font-medium text-[#57534e] dark:text-[#b5afa6] mb-2">
+                  <div className="bg-[#ffffff] dark:bg-[#000000] p-4 rounded-xl border border-[#e5e5e5] dark:border-[#333333]">
+                    <label htmlFor="fg-fries-select" className="block font-medium text-[#666666] dark:text-[#d4d4d4] mb-2">
                       Fresh cut peanut oil fries
                     </label>
                     <select
                       id="fg-fries-select"
                       value={fiveGuysFries}
                       onChange={(e) => setFiveGuysFries(Number(e.target.value))}
-                      className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] rounded-[8px] text-sm font-medium text-[#1c1917] dark:text-[#f5f3ef] focus:outline-none focus:border-[#1c1917] dark:focus:border-[#f5f3ef]"
+                      className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] rounded-[8px] text-sm font-medium text-[#231f20] dark:text-[#ffffff] focus:outline-none focus:border-[#231f20] dark:focus:border-[#ffffff]"
                     >
                       <option value={0}>No Fries (0 kcal)</option>
                       <option value={526}>Little Fresh Cut Fries (526 kcal)</option>
@@ -1438,15 +1438,15 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                       <option value={1314}>Large Fresh Cut Fries (1,314 kcal)</option>
                     </select>
                   </div>
-                  <div className="bg-[#faf9f7] dark:bg-[#141210] p-4 rounded-xl border border-[#e5e1d8] dark:border-[#332f2b]">
-                    <label htmlFor="fg-drink-select" className="block font-medium text-[#57534e] dark:text-[#b5afa6] mb-2">
+                  <div className="bg-[#ffffff] dark:bg-[#000000] p-4 rounded-xl border border-[#e5e5e5] dark:border-[#333333]">
+                    <label htmlFor="fg-drink-select" className="block font-medium text-[#666666] dark:text-[#d4d4d4] mb-2">
                       Beverage and shake choice
                     </label>
                     <select
                       id="fg-drink-select"
                       value={fiveGuysDrink}
                       onChange={(e) => setFiveGuysDrink(Number(e.target.value))}
-                      className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] rounded-[8px] text-sm font-medium text-[#1c1917] dark:text-[#f5f3ef] focus:outline-none focus:border-[#1c1917] dark:focus:border-[#f5f3ef]"
+                      className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] rounded-[8px] text-sm font-medium text-[#231f20] dark:text-[#ffffff] focus:outline-none focus:border-[#231f20] dark:focus:border-[#ffffff]"
                     >
                       <option value={0}>Diet Soda / Water (0 kcal)</option>
                       <option value={200}>Regular Fountain Soda (200 kcal)</option>
@@ -1457,15 +1457,15 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                 </div>
               ) : activeBrand === 'mcdonalds' ? (
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
-                  <div className="bg-[#faf9f7] dark:bg-[#141210] p-4 rounded-xl border border-[#e5e1d8] dark:border-[#332f2b]">
-                    <label htmlFor="mcd-main-select" className="block font-medium text-[#57534e] dark:text-[#b5afa6] mb-2">
+                  <div className="bg-[#ffffff] dark:bg-[#000000] p-4 rounded-xl border border-[#e5e5e5] dark:border-[#333333]">
+                    <label htmlFor="mcd-main-select" className="block font-medium text-[#666666] dark:text-[#d4d4d4] mb-2">
                       Burger / main entrée
                     </label>
                     <select
                       id="mcd-main-select"
                       value={mcdMain}
                       onChange={(e) => setMcdMain(Number(e.target.value))}
-                      className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] rounded-[8px] text-sm font-medium text-[#1c1917] dark:text-[#f5f3ef] focus:outline-none focus:border-[#1c1917] dark:focus:border-[#f5f3ef]"
+                      className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] rounded-[8px] text-sm font-medium text-[#231f20] dark:text-[#ffffff] focus:outline-none focus:border-[#231f20] dark:focus:border-[#ffffff]"
                     >
                       <option value={590}>Big Mac (590 kcal • 25g protein)</option>
                       <option value={520}>Quarter Pounder w/ Cheese (520 kcal • 30g protein)</option>
@@ -1475,15 +1475,15 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                       <option value={300}>Cheeseburger (300 kcal • 15g protein)</option>
                     </select>
                   </div>
-                  <div className="bg-[#faf9f7] dark:bg-[#141210] p-4 rounded-xl border border-[#e5e1d8] dark:border-[#332f2b]">
-                    <label htmlFor="mcd-fries-select" className="block font-medium text-[#57534e] dark:text-[#b5afa6] mb-2">
+                  <div className="bg-[#ffffff] dark:bg-[#000000] p-4 rounded-xl border border-[#e5e5e5] dark:border-[#333333]">
+                    <label htmlFor="mcd-fries-select" className="block font-medium text-[#666666] dark:text-[#d4d4d4] mb-2">
                       Fries / side portion
                     </label>
                     <select
                       id="mcd-fries-select"
                       value={mcdFries}
                       onChange={(e) => setMcdFries(Number(e.target.value))}
-                      className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] rounded-[8px] text-sm font-medium text-[#1c1917] dark:text-[#f5f3ef] focus:outline-none focus:border-[#1c1917] dark:focus:border-[#f5f3ef]"
+                      className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] rounded-[8px] text-sm font-medium text-[#231f20] dark:text-[#ffffff] focus:outline-none focus:border-[#231f20] dark:focus:border-[#ffffff]"
                     >
                       <option value={0}>No Fries / Apple Slices (15 kcal)</option>
                       <option value={230}>Small World Famous Fries (230 kcal)</option>
@@ -1491,15 +1491,15 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                       <option value={480}>Large World Famous Fries (480 kcal)</option>
                     </select>
                   </div>
-                  <div className="bg-[#faf9f7] dark:bg-[#141210] p-4 rounded-xl border border-[#e5e1d8] dark:border-[#332f2b]">
-                    <label htmlFor="mcd-drink-select" className="block font-medium text-[#57534e] dark:text-[#b5afa6] mb-2">
+                  <div className="bg-[#ffffff] dark:bg-[#000000] p-4 rounded-xl border border-[#e5e5e5] dark:border-[#333333]">
+                    <label htmlFor="mcd-drink-select" className="block font-medium text-[#666666] dark:text-[#d4d4d4] mb-2">
                       Beverage choice
                     </label>
                     <select
                       id="mcd-drink-select"
                       value={mcdDrink}
                       onChange={(e) => setMcdDrink(Number(e.target.value))}
-                      className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] rounded-[8px] text-sm font-medium text-[#1c1917] dark:text-[#f5f3ef] focus:outline-none focus:border-[#1c1917] dark:focus:border-[#f5f3ef]"
+                      className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] rounded-[8px] text-sm font-medium text-[#231f20] dark:text-[#ffffff] focus:outline-none focus:border-[#231f20] dark:focus:border-[#ffffff]"
                     >
                       <option value={0}>Diet Coke / Coke Zero / Water (0 kcal)</option>
                       <option value={140}>Iced Coffee Sugar-Free Vanilla (140 kcal)</option>
@@ -1507,15 +1507,15 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                       <option value={530}>Medium Oreo McFlurry (530 kcal)</option>
                     </select>
                   </div>
-                  <div className="bg-[#faf9f7] dark:bg-[#141210] p-4 rounded-xl border border-[#e5e1d8] dark:border-[#332f2b]">
-                    <label htmlFor="mcd-sauce-select" className="block font-medium text-[#57534e] dark:text-[#b5afa6] mb-2">
+                  <div className="bg-[#ffffff] dark:bg-[#000000] p-4 rounded-xl border border-[#e5e5e5] dark:border-[#333333]">
+                    <label htmlFor="mcd-sauce-select" className="block font-medium text-[#666666] dark:text-[#d4d4d4] mb-2">
                       Dipping sauce packet
                     </label>
                     <select
                       id="mcd-sauce-select"
                       value={mcdSauce}
                       onChange={(e) => setMcdSauce(Number(e.target.value))}
-                      className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] rounded-[8px] text-sm font-medium text-[#1c1917] dark:text-[#f5f3ef] focus:outline-none focus:border-[#1c1917] dark:focus:border-[#f5f3ef]"
+                      className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] rounded-[8px] text-sm font-medium text-[#231f20] dark:text-[#ffffff] focus:outline-none focus:border-[#231f20] dark:focus:border-[#ffffff]"
                     >
                       <option value={0}>No Dipping Sauce (0 kcal)</option>
                       <option value={45}>Tangy Barbeque Sauce (45 kcal)</option>
@@ -1532,8 +1532,8 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                       onClick={() => setSubwaySize('six_inch')}
                       className={`min-h-[40px] px-3 py-2 rounded-[8px] font-medium transition-colors duration-150 cursor-pointer ${
                         subwaySize === 'six_inch'
-                          ? 'bg-[#1c1917] dark:bg-[#f5f3ef] text-[#faf9f7] dark:text-[#1c1917]'
-                          : 'bg-[#f3f1ed] dark:bg-[#25221f] text-[#57534e] dark:text-[#b5afa6] hover:bg-[#e5e1d8] dark:hover:bg-[#332f2b]'
+                          ? 'bg-[#231f20] dark:bg-[#ffffff] text-[#ffffff] dark:text-[#231f20]'
+                          : 'bg-[#f5f5f5] dark:bg-[#231f20] text-[#666666] dark:text-[#d4d4d4] hover:bg-[#e5e5e5] dark:hover:bg-[#333333]'
                       }`}
                     >
                       6-inch sub
@@ -1543,8 +1543,8 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                       onClick={() => setSubwaySize('footlong')}
                       className={`min-h-[40px] px-3 py-2 rounded-[8px] font-medium transition-colors duration-150 cursor-pointer ${
                         subwaySize === 'footlong'
-                          ? 'bg-[#1c1917] dark:bg-[#f5f3ef] text-[#faf9f7] dark:text-[#1c1917]'
-                          : 'bg-[#f3f1ed] dark:bg-[#25221f] text-[#57534e] dark:text-[#b5afa6] hover:bg-[#e5e1d8] dark:hover:bg-[#332f2b]'
+                          ? 'bg-[#231f20] dark:bg-[#ffffff] text-[#ffffff] dark:text-[#231f20]'
+                          : 'bg-[#f5f5f5] dark:bg-[#231f20] text-[#666666] dark:text-[#d4d4d4] hover:bg-[#e5e5e5] dark:hover:bg-[#333333]'
                       }`}
                     >
                       Footlong (12-inch)
@@ -1552,26 +1552,26 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                   </div>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
-                    <div className="bg-[#faf9f7] dark:bg-[#141210] p-4 rounded-xl border border-[#e5e1d8] dark:border-[#332f2b]">
-                      <label htmlFor="subway-bread-select" className="block font-medium text-[#57534e] dark:text-[#b5afa6] mb-2">Bread choice</label>
+                    <div className="bg-[#ffffff] dark:bg-[#000000] p-4 rounded-xl border border-[#e5e5e5] dark:border-[#333333]">
+                      <label htmlFor="subway-bread-select" className="block font-medium text-[#666666] dark:text-[#d4d4d4] mb-2">Bread choice</label>
                       <select
                         id="subway-bread-select"
                         value={subwayBread}
                         onChange={(e) => setSubwayBread(Number(e.target.value))}
-                        className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] rounded-[8px] text-sm font-medium text-[#1c1917] dark:text-[#f5f3ef] focus:outline-none focus:border-[#1c1917] dark:focus:border-[#f5f3ef]"
+                        className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] rounded-[8px] text-sm font-medium text-[#231f20] dark:text-[#ffffff] focus:outline-none focus:border-[#231f20] dark:focus:border-[#ffffff]"
                       >
                         <option value={200}>9-Grain Wheat (200 kcal)</option>
                         <option value={190}>Artisan Italian White (190 kcal)</option>
                         <option value={230}>Italian Herbs & Cheese (230 kcal)</option>
                       </select>
                     </div>
-                    <div className="bg-[#faf9f7] dark:bg-[#141210] p-4 rounded-xl border border-[#e5e1d8] dark:border-[#332f2b]">
-                      <label htmlFor="subway-meat-select" className="block font-medium text-[#57534e] dark:text-[#b5afa6] mb-2">Protein filling</label>
+                    <div className="bg-[#ffffff] dark:bg-[#000000] p-4 rounded-xl border border-[#e5e5e5] dark:border-[#333333]">
+                      <label htmlFor="subway-meat-select" className="block font-medium text-[#666666] dark:text-[#d4d4d4] mb-2">Protein filling</label>
                       <select
                         id="subway-meat-select"
                         value={subwayMeat}
                         onChange={(e) => setSubwayMeat(Number(e.target.value))}
-                        className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] rounded-[8px] text-sm font-medium text-[#1c1917] dark:text-[#f5f3ef] focus:outline-none focus:border-[#1c1917] dark:focus:border-[#f5f3ef]"
+                        className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] rounded-[8px] text-sm font-medium text-[#231f20] dark:text-[#ffffff] focus:outline-none focus:border-[#231f20] dark:focus:border-[#ffffff]"
                       >
                         <option value={110}>Oven Roasted Turkey (110 kcal)</option>
                         <option value={160}>Rotisserie Style Chicken (160 kcal)</option>
@@ -1579,13 +1579,13 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                         <option value={290}>Italian B.M.T. (290 kcal)</option>
                       </select>
                     </div>
-                    <div className="bg-[#faf9f7] dark:bg-[#141210] p-4 rounded-xl border border-[#e5e1d8] dark:border-[#332f2b]">
-                      <label htmlFor="subway-cheese-select" className="block font-medium text-[#57534e] dark:text-[#b5afa6] mb-2">Cheese option</label>
+                    <div className="bg-[#ffffff] dark:bg-[#000000] p-4 rounded-xl border border-[#e5e5e5] dark:border-[#333333]">
+                      <label htmlFor="subway-cheese-select" className="block font-medium text-[#666666] dark:text-[#d4d4d4] mb-2">Cheese option</label>
                       <select
                         id="subway-cheese-select"
                         value={subwayCheese}
                         onChange={(e) => setSubwayCheese(Number(e.target.value))}
-                        className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] rounded-[8px] text-sm font-medium text-[#1c1917] dark:text-[#f5f3ef] focus:outline-none focus:border-[#1c1917] dark:focus:border-[#f5f3ef]"
+                        className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] rounded-[8px] text-sm font-medium text-[#231f20] dark:text-[#ffffff] focus:outline-none focus:border-[#231f20] dark:focus:border-[#ffffff]"
                       >
                         <option value={0}>No Cheese (0 kcal)</option>
                         <option value={40}>American Cheese (40 kcal)</option>
@@ -1593,13 +1593,13 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                         <option value={60}>Pepper Jack (60 kcal)</option>
                       </select>
                     </div>
-                    <div className="bg-[#faf9f7] dark:bg-[#141210] p-4 rounded-xl border border-[#e5e1d8] dark:border-[#332f2b]">
-                      <label htmlFor="subway-sauce-select" className="block font-medium text-[#57534e] dark:text-[#b5afa6] mb-2">Sauce / dressing</label>
+                    <div className="bg-[#ffffff] dark:bg-[#000000] p-4 rounded-xl border border-[#e5e5e5] dark:border-[#333333]">
+                      <label htmlFor="subway-sauce-select" className="block font-medium text-[#666666] dark:text-[#d4d4d4] mb-2">Sauce / dressing</label>
                       <select
                         id="subway-sauce-select"
                         value={subwaySauce}
                         onChange={(e) => setSubwaySauce(Number(e.target.value))}
-                        className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] rounded-[8px] text-sm font-medium text-[#1c1917] dark:text-[#f5f3ef] focus:outline-none focus:border-[#1c1917] dark:focus:border-[#f5f3ef]"
+                        className="w-full h-11 px-3 bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] rounded-[8px] text-sm font-medium text-[#231f20] dark:text-[#ffffff] focus:outline-none focus:border-[#231f20] dark:focus:border-[#ffffff]"
                       >
                         <option value={5}>Yellow Mustard (5 kcal)</option>
                         <option value={30}>Sweet Onion Teriyaki (30 kcal)</option>
@@ -1615,7 +1615,7 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
         </div>
 
         {/* RIGHT COLUMN: Live Result Card & Download */}
-        <div className="lg:col-span-5 relative bg-[#faf9f7] dark:bg-[#141210] rounded-2xl p-6 border border-[#e5e1d8] dark:border-[#332f2b] flex flex-col justify-between space-y-6">
+        <div className="lg:col-span-5 relative bg-[#ffffff] dark:bg-[#000000] rounded-2xl p-6 border border-[#e5e5e5] dark:border-[#333333] flex flex-col justify-between space-y-6">
           {/* Floating Print / PDF Summary Action Button */}
           <button
             type="button"
@@ -1623,7 +1623,7 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
             data-testid="floating-print-pdf-btn"
             aria-label="Print and download PDF summary"
             title="Generate and download a clean PDF summary of your results"
-            className="absolute top-4 right-4 z-10 min-h-[36px] px-3 py-1.5 rounded-[8px] bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] text-[#1c1917] dark:text-[#f5f3ef] hover:bg-[#f3f1ed] dark:hover:bg-[#25221f] transition-colors duration-150 flex items-center gap-1.5 text-xs font-medium cursor-pointer"
+            className="absolute top-4 right-4 z-10 min-h-[36px] px-3 py-1.5 rounded-[8px] bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] text-[#231f20] dark:text-[#ffffff] hover:bg-[#f5f5f5] dark:hover:bg-[#231f20] transition-colors duration-150 flex items-center gap-1.5 text-xs font-medium cursor-pointer"
           >
             {pdfDownloaded ? (
               <>
@@ -1641,25 +1641,25 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
           {/* Main Visual Stat */}
           {mode === 'adult' && (
             <div>
-              <span className="text-xs font-medium text-[#57534e] dark:text-[#b5afa6] block mb-2 pr-28">
+              <span className="text-xs font-medium text-[#666666] dark:text-[#d4d4d4] block mb-2 pr-28">
                 {t.resultHeadingAdult}
               </span>
               <div className="flex flex-wrap items-baseline gap-2">
-                <span className={`text-4xl sm:text-5xl font-medium tracking-tight tabular-nums ${isLoss ? 'text-[#c2410c] dark:text-[#ea580c]' : 'text-[#1c1917] dark:text-[#f5f3ef]'}`}>
+                <span className={`text-4xl sm:text-5xl font-medium tracking-tight tabular-nums ${isLoss ? 'text-[#02838d] dark:text-[#2dd4bf]' : 'text-[#231f20] dark:text-[#ffffff]'}`}>
                   {isLoss ? `-${adultPct}%` : `${adultPct}%`}
                 </span>
-                <span className="text-sm font-normal text-[#57534e] dark:text-[#b5afa6] tabular-nums">
+                <span className="text-sm font-normal text-[#666666] dark:text-[#d4d4d4] tabular-nums">
                   ({isLoss ? `-${adultLost.toFixed(1)}` : `+${Math.abs(adultLost).toFixed(1)}`} {unit})
                 </span>
               </div>
 
               {/* UK / Imperial Stone & Pounds Equivalent */}
-              <div className="mt-2 inline-flex flex-wrap items-center gap-1.5 px-2.5 py-1 rounded-[8px] bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] text-xs font-normal text-[#57534e] dark:text-[#b5afa6] tabular-nums">
+              <div className="mt-2 inline-flex flex-wrap items-center gap-1.5 px-2.5 py-1 rounded-[8px] bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] text-xs font-normal text-[#666666] dark:text-[#d4d4d4] tabular-nums">
                 <span>{p.stoneEquivalentLabel}</span>
-                <span className="font-medium text-[#1c1917] dark:text-[#f5f3ef]">
+                <span className="font-medium text-[#231f20] dark:text-[#ffffff]">
                   {isLoss ? '-' : '+'}{lostStoneAndLbs.stones} st {lostStoneAndLbs.pounds} lbs
                 </span>
-                <span className="text-[#a8a29e]">•</span>
+                <span className="text-[#a3a3a3]">•</span>
                 <span>
                   {currentStoneAndLbs.stones} st {currentStoneAndLbs.pounds} lbs
                 </span>
@@ -1667,41 +1667,41 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
 
               {/* Clinical Sub-Focus Card (Fasting/OMAD, Bariatric %EWL, GLP-1 Trajectory, or Postpartum) */}
               {activeFocus === 'fasting' && (
-                <div className="mt-4 p-4 rounded-xl bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] text-xs text-[#1c1917] dark:text-[#f5f3ef] space-y-2">
+                <div className="mt-4 p-4 rounded-xl bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] text-xs text-[#231f20] dark:text-[#ffffff] space-y-2">
                   <div className="flex items-center justify-between font-medium">
                     <span>{p.fastingLabel}</span>
-                    <span className="text-sm font-medium text-[#1c1917] dark:text-[#f5f3ef] tabular-nums">
+                    <span className="text-sm font-medium text-[#231f20] dark:text-[#ffffff] tabular-nums">
                       -{fastingTotalDrop} {unit} total scale
                     </span>
                   </div>
-                  <div className="grid grid-cols-2 gap-2 pt-2 border-t border-[#edeae3] dark:border-[#2a2623] tabular-nums">
-                    <div className="bg-[#faf9f7] dark:bg-[#141210] p-2.5 rounded-[8px] border border-[#e5e1d8] dark:border-[#332f2b]">
-                      <span className="block text-[11px] text-[#57534e] dark:text-[#b5afa6] font-normal">True fat loss (kept)</span>
-                      <span className="text-sm font-medium text-[#1c1917] dark:text-[#f5f3ef]">
+                  <div className="grid grid-cols-2 gap-2 pt-2 border-t border-[#eeeeee] dark:border-[#262626] tabular-nums">
+                    <div className="bg-[#ffffff] dark:bg-[#000000] p-2.5 rounded-[8px] border border-[#e5e5e5] dark:border-[#333333]">
+                      <span className="block text-[11px] text-[#666666] dark:text-[#d4d4d4] font-normal">True fat loss (kept)</span>
+                      <span className="text-sm font-medium text-[#231f20] dark:text-[#ffffff]">
                         -{fastingTrueFatLoss} {unit} (-{fastingNetPct}%)
                       </span>
                     </div>
-                    <div className="bg-[#faf9f7] dark:bg-[#141210] p-2.5 rounded-[8px] border border-[#e5e1d8] dark:border-[#332f2b]">
-                      <span className="block text-[11px] text-[#57534e] dark:text-[#b5afa6] font-normal">Glycogen and water</span>
-                      <span className="text-sm font-medium text-[#1c1917] dark:text-[#f5f3ef]">
+                    <div className="bg-[#ffffff] dark:bg-[#000000] p-2.5 rounded-[8px] border border-[#e5e5e5] dark:border-[#333333]">
+                      <span className="block text-[11px] text-[#666666] dark:text-[#d4d4d4] font-normal">Glycogen and water</span>
+                      <span className="text-sm font-medium text-[#231f20] dark:text-[#ffffff]">
                         -{fastingWaterLoss} {unit} (refeed)
                       </span>
                     </div>
                   </div>
-                  <p className="text-[11px] text-[#57534e] dark:text-[#b5afa6] leading-relaxed">
+                  <p className="text-[11px] text-[#666666] dark:text-[#d4d4d4] leading-relaxed">
                     {p.fastingDesc}
                   </p>
                 </div>
               )}
 
               {activeFocus === 'bariatric' && (
-                <div className="mt-4 p-4 rounded-xl bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] text-xs text-[#1c1917] dark:text-[#f5f3ef] space-y-2">
+                <div className="mt-4 p-4 rounded-xl bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] text-xs text-[#231f20] dark:text-[#ffffff] space-y-2">
                   <div className="flex items-center justify-between font-medium">
                     <span>{p.ewlLabel}</span>
-                    <span className="text-sm font-medium text-[#1c1917] dark:text-[#f5f3ef] tabular-nums">{excessWeightLostPct}% EWL</span>
+                    <span className="text-sm font-medium text-[#231f20] dark:text-[#ffffff] tabular-nums">{excessWeightLostPct}% EWL</span>
                   </div>
                   {/* Month-by-Month Post-Op Timeline Table (1M, 3M, 6M, 12M, 18M) */}
-                  <div className="grid grid-cols-5 gap-1.5 pt-2 border-t border-[#edeae3] dark:border-[#2a2623] text-center tabular-nums">
+                  <div className="grid grid-cols-5 gap-1.5 pt-2 border-t border-[#eeeeee] dark:border-[#262626] text-center tabular-nums">
                     {[
                       { m: '1M', ewl: activeBariatric.ewlMonths[0] },
                       { m: '3M', ewl: activeBariatric.ewlMonths[1] },
@@ -1711,47 +1711,47 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                     ].map((pt) => {
                       const projWeight = Math.max(gWeight || sWeight * 0.65, +(sWeight - (excessWeightTotal * pt.ewl) / 100).toFixed(0));
                       return (
-                        <div key={pt.m} className="bg-[#faf9f7] dark:bg-[#141210] p-1.5 rounded-[8px] border border-[#e5e1d8] dark:border-[#332f2b]">
-                          <span className="block text-[10px] font-normal text-[#57534e] dark:text-[#b5afa6]">{pt.m} ({pt.ewl}%)</span>
-                          <span className="text-[11px] font-medium text-[#1c1917] dark:text-[#f5f3ef]">{projWeight} {unit}</span>
+                        <div key={pt.m} className="bg-[#ffffff] dark:bg-[#000000] p-1.5 rounded-[8px] border border-[#e5e5e5] dark:border-[#333333]">
+                          <span className="block text-[10px] font-normal text-[#666666] dark:text-[#d4d4d4]">{pt.m} ({pt.ewl}%)</span>
+                          <span className="text-[11px] font-medium text-[#231f20] dark:text-[#ffffff]">{projWeight} {unit}</span>
                         </div>
                       );
                     })}
                   </div>
-                  <p className="text-[11px] text-[#57534e] dark:text-[#b5afa6] leading-relaxed">
+                  <p className="text-[11px] text-[#666666] dark:text-[#d4d4d4] leading-relaxed">
                     {p.ewlDesc((gWeight || sWeight * 0.65).toFixed(0), unit)}
                   </p>
                 </div>
               )}
 
               {activeFocus === 'glp1' && (
-                <div className="mt-4 p-4 rounded-xl bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] text-xs text-[#1c1917] dark:text-[#f5f3ef] space-y-2">
+                <div className="mt-4 p-4 rounded-xl bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] text-xs text-[#231f20] dark:text-[#ffffff] space-y-2">
                   <div className="flex items-center justify-between font-medium">
                     <span>{activeGlp1.name}</span>
-                    <span className="text-[#1c1917] dark:text-[#f5f3ef] tabular-nums">
+                    <span className="text-[#231f20] dark:text-[#ffffff] tabular-nums">
                       {(sWeight * (1 - activeGlp1.meanTbwlPct / 100)).toFixed(1)} {unit} (-{activeGlp1.meanTbwlPct}%)
                     </span>
                   </div>
-                  <div className="p-2.5 rounded-[8px] bg-[#faf9f7] dark:bg-[#141210] border border-[#e5e1d8] dark:border-[#332f2b] text-[11px]">
-                    <span className="font-medium text-[#1c1917] dark:text-[#f5f3ef] block mb-0.5">
+                  <div className="p-2.5 rounded-[8px] bg-[#ffffff] dark:bg-[#000000] border border-[#e5e5e5] dark:border-[#333333] text-[11px]">
+                    <span className="font-medium text-[#231f20] dark:text-[#ffffff] block mb-0.5">
                       {activeGlp1.trialName} escalation:
                     </span>
-                    <span className="text-[#57534e] dark:text-[#b5afa6]">{activeGlp1.titrationSchedule}</span>
+                    <span className="text-[#666666] dark:text-[#d4d4d4]">{activeGlp1.titrationSchedule}</span>
                   </div>
-                  <p className="text-[11px] text-[#57534e] dark:text-[#b5afa6] leading-relaxed">
-                    <span className="font-medium text-[#1c1917] dark:text-[#f5f3ef]">Clinical safety note:</span> FDA-approved GLP-1/GIP therapies are dispensed in calibrated pre-filled pens. Avoid unapproved research peptides or DIY syringe reconstitution.
+                  <p className="text-[11px] text-[#666666] dark:text-[#d4d4d4] leading-relaxed">
+                    <span className="font-medium text-[#231f20] dark:text-[#ffffff]">Clinical safety note:</span> FDA-approved GLP-1/GIP therapies are dispensed in calibrated pre-filled pens. Avoid unapproved research peptides or DIY syringe reconstitution.
                   </p>
                 </div>
               )}
 
               {activeFocus === 'postpartum' && (
-                <div className="mt-4 p-4 rounded-xl bg-[#ffffff] dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] text-xs text-[#1c1917] dark:text-[#f5f3ef] space-y-1.5">
+                <div className="mt-4 p-4 rounded-xl bg-[#ffffff] dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] text-xs text-[#231f20] dark:text-[#ffffff] space-y-1.5">
                   <div className="flex items-center justify-between font-medium">
                     <span>{p.postpartumLabel}</span>
-                    <span className="text-[#1c1917] dark:text-[#f5f3ef] tabular-nums">{postpartumSafeDailyKcal} kcal/day safe goal</span>
+                    <span className="text-[#231f20] dark:text-[#ffffff] tabular-nums">{postpartumSafeDailyKcal} kcal/day safe goal</span>
                   </div>
-                  <p className="text-[11px] text-[#57534e] dark:text-[#b5afa6] leading-relaxed">
-                    Includes <span className="font-medium text-[#1c1917] dark:text-[#f5f3ef]">+{activeLactation.kcalAdder} kcal/day</span> lactation synthesis allowance ({p.postpartumPace}) to protect maternal milk supply.
+                  <p className="text-[11px] text-[#666666] dark:text-[#d4d4d4] leading-relaxed">
+                    Includes <span className="font-medium text-[#231f20] dark:text-[#ffffff]">+{activeLactation.kcalAdder} kcal/day</span> lactation synthesis allowance ({p.postpartumPace}) to protect maternal milk supply.
                   </p>
                 </div>
               )}
@@ -1759,15 +1759,15 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
               {/* Progress to Goal */}
               {gWeight > 0 && sWeight !== gWeight && (
                 <div className="mt-4 space-y-2">
-                  <div className="flex justify-between text-xs font-normal text-[#57534e] dark:text-[#b5afa6] tabular-nums">
+                  <div className="flex justify-between text-xs font-normal text-[#666666] dark:text-[#d4d4d4] tabular-nums">
                     <span>{t.goalLabel}: {gWeight} {unit}</span>
-                    <span className="text-[#1c1917] dark:text-[#f5f3ef] font-medium">
+                    <span className="text-[#231f20] dark:text-[#ffffff] font-medium">
                       {Math.max(0, Math.min(100, +(((sWeight - cWeight) / (sWeight - gWeight)) * 100).toFixed(0)))}% {t.ofGoalLabel}
                     </span>
                   </div>
-                  <div className="w-full bg-[#e5e1d8] dark:bg-[#332f2b] rounded-full h-1.5 overflow-hidden">
+                  <div className="w-full bg-[#e5e5e5] dark:bg-[#333333] rounded-full h-1.5 overflow-hidden">
                     <div
-                      className="bg-[#1c1917] dark:bg-[#f5f3ef] h-full rounded-full transition-all duration-200"
+                      className="bg-[#231f20] dark:bg-[#ffffff] h-full rounded-full transition-all duration-200"
                       style={{
                         width: `${Math.min(100, Math.max(0, ((sWeight - cWeight) / (sWeight - gWeight)) * 100))}%`
                       }}
@@ -1777,7 +1777,7 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
               )}
 
               {/* Scale-Tick Clinical Milestone Rule + Plain Summary */}
-              <div className="mt-4 pt-4 border-t border-[#e5e1d8] dark:border-[#332f2b] space-y-3">
+              <div className="mt-4 pt-4 border-t border-[#e5e5e5] dark:border-[#333333] space-y-3">
                 <ScaleMilestoneRule
                   percentLoss={isLoss ? adultPct : 0}
                   maxPercent={15}
@@ -1785,7 +1785,7 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                   statusText={isLoss ? `${adultPct}% lost` : '0%'}
                   compact
                 />
-                <div className="text-xs text-[#1c1917] dark:text-[#f5f3ef] space-y-1">
+                <div className="text-xs text-[#231f20] dark:text-[#ffffff] space-y-1">
                   <p className="font-medium leading-snug">
                     {locale === 'en'
                       ? adultPct >= 15
@@ -1804,7 +1804,7 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                           : t.milestoneNext5
                         ).replace(/!/g, '')}
                   </p>
-                  <p className="text-[11px] text-[#57534e] dark:text-[#b5afa6] leading-relaxed">
+                  <p className="text-[11px] text-[#666666] dark:text-[#d4d4d4] leading-relaxed">
                     {t.milestoneDescReached}
                   </p>
                 </div>
@@ -1814,25 +1814,25 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
 
           {mode === 'newborn' && (
             <div>
-              <span className="text-xs font-medium text-[#57534e] dark:text-[#b5afa6] block mb-2 pr-28">
+              <span className="text-xs font-medium text-[#666666] dark:text-[#d4d4d4] block mb-2 pr-28">
                 {t.resultHeadingNewborn}
               </span>
               <div className="flex flex-wrap items-baseline gap-2">
-                <span className="text-4xl sm:text-5xl font-medium tracking-tight tabular-nums text-[#c2410c] dark:text-[#ea580c]">
+                <span className="text-4xl sm:text-5xl font-medium tracking-tight tabular-nums text-[#02838d] dark:text-[#2dd4bf]">
                   {newbornLossPct}%
                 </span>
-                <span className="text-xs font-normal text-[#57534e] dark:text-[#b5afa6] tabular-nums">
+                <span className="text-xs font-normal text-[#666666] dark:text-[#d4d4d4] tabular-nums">
                   (-{newbornGramsLost} g, {babyHoursOld} {t.hoursOldSuffix})
                 </span>
               </div>
 
               {/* AAP Guideline Callout */}
-              <div className="mt-4 p-4 rounded-xl border border-[#e5e1d8] dark:border-[#332f2b] bg-[#ffffff] dark:bg-[#1c1917] text-xs text-[#1c1917] dark:text-[#f5f3ef]">
+              <div className="mt-4 p-4 rounded-xl border border-[#e5e5e5] dark:border-[#333333] bg-[#ffffff] dark:bg-[#231f20] text-xs text-[#231f20] dark:text-[#ffffff]">
                 <div className="flex items-center gap-2 font-medium mb-1">
                   {newbornLossPct > 10 ? (
-                    <AlertTriangle className="w-4 h-4 text-[#1c1917] dark:text-[#f5f3ef] shrink-0" strokeWidth={1.75} />
+                    <AlertTriangle className="w-4 h-4 text-[#231f20] dark:text-[#ffffff] shrink-0" strokeWidth={1.75} />
                   ) : (
-                    <CheckCircle2 className="w-4 h-4 text-[#1c1917] dark:text-[#f5f3ef] shrink-0" strokeWidth={1.75} />
+                    <CheckCircle2 className="w-4 h-4 text-[#231f20] dark:text-[#ffffff] shrink-0" strokeWidth={1.75} />
                   )}
                   <span>
                     {newbornLossPct > 10
@@ -1842,7 +1842,7 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                       : t.aapUnder7Title}
                   </span>
                 </div>
-                <p className="text-[11px] text-[#57534e] dark:text-[#b5afa6] leading-relaxed">
+                <p className="text-[11px] text-[#666666] dark:text-[#d4d4d4] leading-relaxed">
                   {newbornLossPct > 10
                     ? t.aapOver10Desc
                     : newbornLossPct >= 7
@@ -1855,28 +1855,28 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
 
           {mode === 'bmr' && (
             <div>
-              <span className="text-xs font-medium text-[#57534e] dark:text-[#b5afa6] block mb-3 pr-28">
+              <span className="text-xs font-medium text-[#666666] dark:text-[#d4d4d4] block mb-3 pr-28">
                 {t.resultHeadingBmr}
               </span>
               <div className="space-y-2.5 tabular-nums">
-                <div className="flex justify-between items-baseline border-b border-[#e5e1d8] dark:border-[#332f2b] pb-2">
-                  <span className="text-xs font-normal text-[#57534e] dark:text-[#b5afa6]">{t.restingBurnLabel}</span>
-                  <span className="text-xl font-medium text-[#c2410c] dark:text-[#ea580c]">{calculatedBmr} <span className="text-xs font-normal text-[#78716c] dark:text-[#8c857d]">kcal/day</span></span>
+                <div className="flex justify-between items-baseline border-b border-[#e5e5e5] dark:border-[#333333] pb-2">
+                  <span className="text-xs font-normal text-[#666666] dark:text-[#d4d4d4]">{t.restingBurnLabel}</span>
+                  <span className="text-xl font-medium text-[#02838d] dark:text-[#2dd4bf]">{calculatedBmr} <span className="text-xs font-normal text-[#666666] dark:text-[#a3a3a3]">kcal/day</span></span>
                 </div>
-                <div className="flex justify-between items-baseline border-b border-[#e5e1d8] dark:border-[#332f2b] pb-2">
-                  <span className="text-xs font-normal text-[#57534e] dark:text-[#b5afa6]">{t.maintenanceLabel}</span>
-                  <span className="text-xl font-medium text-[#1c1917] dark:text-[#f5f3ef]">{calculatedTdee} <span className="text-xs font-normal text-[#78716c] dark:text-[#8c857d]">kcal/day</span></span>
+                <div className="flex justify-between items-baseline border-b border-[#e5e5e5] dark:border-[#333333] pb-2">
+                  <span className="text-xs font-normal text-[#666666] dark:text-[#d4d4d4]">{t.maintenanceLabel}</span>
+                  <span className="text-xl font-medium text-[#231f20] dark:text-[#ffffff]">{calculatedTdee} <span className="text-xs font-normal text-[#666666] dark:text-[#a3a3a3]">kcal/day</span></span>
                 </div>
                 <div className="flex justify-between items-baseline">
-                  <span className="text-xs font-normal text-[#57534e] dark:text-[#b5afa6]">{t.steadyLossLabel}</span>
-                  <span className="text-xl font-medium text-[#1c1917] dark:text-[#f5f3ef]">{Math.max(1200, calculatedTdee - 500)} <span className="text-xs font-normal text-[#78716c] dark:text-[#8c857d]">kcal/day</span></span>
+                  <span className="text-xs font-normal text-[#666666] dark:text-[#d4d4d4]">{t.steadyLossLabel}</span>
+                  <span className="text-xl font-medium text-[#231f20] dark:text-[#ffffff]">{Math.max(1200, calculatedTdee - 500)} <span className="text-xs font-normal text-[#666666] dark:text-[#a3a3a3]">kcal/day</span></span>
                 </div>
 
                 {/* Losertown-Style 12-Week Weight & Date Forecast Table */}
-                <div className="mt-4 pt-3 border-t border-[#e5e1d8] dark:border-[#332f2b]">
-                  <div className="flex items-center justify-between text-xs font-medium text-[#1c1917] dark:text-[#f5f3ef] mb-2">
+                <div className="mt-4 pt-3 border-t border-[#e5e5e5] dark:border-[#333333]">
+                  <div className="flex items-center justify-between text-xs font-medium text-[#231f20] dark:text-[#ffffff] mb-2">
                     <span>12-week weight forecast ({intakeVal} kcal/d)</span>
-                    <span className="text-[#57534e] dark:text-[#b5afa6]">
+                    <span className="text-[#666666] dark:text-[#d4d4d4]">
                       {weeklyWeightChange >= 0 ? `-${weeklyWeightChange}` : `+${Math.abs(weeklyWeightChange)}`} {unit}/wk
                     </span>
                   </div>
@@ -1885,10 +1885,10 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
                       const projW = Math.max(40, +(cWeight - weeklyWeightChange * wk).toFixed(1));
                       const pctChange = cWeight > 0 ? +(((cWeight - projW) / cWeight) * 100).toFixed(1) : 0;
                       return (
-                        <div key={wk} className="bg-[#ffffff] dark:bg-[#1c1917] p-2 rounded-[8px] border border-[#e5e1d8] dark:border-[#332f2b]">
-                          <span className="block text-[10px] font-normal text-[#78716c] dark:text-[#8c857d]">Wk {wk}</span>
-                          <span className="block font-medium text-[#1c1917] dark:text-[#f5f3ef]">{projW} {unit}</span>
-                          <span className="block text-[10px] font-normal text-[#57534e] dark:text-[#b5afa6]">-{pctChange}%</span>
+                        <div key={wk} className="bg-[#ffffff] dark:bg-[#231f20] p-2 rounded-[8px] border border-[#e5e5e5] dark:border-[#333333]">
+                          <span className="block text-[10px] font-normal text-[#666666] dark:text-[#a3a3a3]">Wk {wk}</span>
+                          <span className="block font-medium text-[#231f20] dark:text-[#ffffff]">{projW} {unit}</span>
+                          <span className="block text-[10px] font-normal text-[#666666] dark:text-[#d4d4d4]">-{pctChange}%</span>
                         </div>
                       );
                     })}
@@ -1897,26 +1897,26 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
 
                 {/* Keto Live Macro Grams Split (70% Fat, 25% Protein, 5% Carbs) based on user TDEE */}
                 {isKeto && (
-                  <div className="mt-4 pt-3 border-t border-[#e5e1d8] dark:border-[#332f2b]">
-                    <div className="flex items-center justify-between text-xs font-medium text-[#1c1917] dark:text-[#f5f3ef] mb-2">
+                  <div className="mt-4 pt-3 border-t border-[#e5e5e5] dark:border-[#333333]">
+                    <div className="flex items-center justify-between text-xs font-medium text-[#231f20] dark:text-[#ffffff] mb-2">
                       <span>Keto macro split ({calculatedTdee} kcal TDEE)</span>
-                      <span className="text-[#57534e] dark:text-[#b5afa6]">70 / 25 / 5%</span>
+                      <span className="text-[#666666] dark:text-[#d4d4d4]">70 / 25 / 5%</span>
                     </div>
                     <div className="grid grid-cols-3 gap-2 text-center text-[11px]">
-                      <div className="bg-[#ffffff] dark:bg-[#1c1917] p-2.5 rounded-[8px] border border-[#e5e1d8] dark:border-[#332f2b]">
-                        <span className="block text-[10px] font-normal text-[#57534e] dark:text-[#b5afa6]">Fat (70%)</span>
-                        <span className="block text-sm font-medium text-[#1c1917] dark:text-[#f5f3ef]">{ketoFatG}g</span>
-                        <span className="block text-[10px] text-[#78716c] dark:text-[#8c857d]">9 kcal/g</span>
+                      <div className="bg-[#ffffff] dark:bg-[#231f20] p-2.5 rounded-[8px] border border-[#e5e5e5] dark:border-[#333333]">
+                        <span className="block text-[10px] font-normal text-[#666666] dark:text-[#d4d4d4]">Fat (70%)</span>
+                        <span className="block text-sm font-medium text-[#231f20] dark:text-[#ffffff]">{ketoFatG}g</span>
+                        <span className="block text-[10px] text-[#666666] dark:text-[#a3a3a3]">9 kcal/g</span>
                       </div>
-                      <div className="bg-[#ffffff] dark:bg-[#1c1917] p-2.5 rounded-[8px] border border-[#e5e1d8] dark:border-[#332f2b]">
-                        <span className="block text-[10px] font-normal text-[#57534e] dark:text-[#b5afa6]">Protein (25%)</span>
-                        <span className="block text-sm font-medium text-[#1c1917] dark:text-[#f5f3ef]">{ketoProteinG}g</span>
-                        <span className="block text-[10px] text-[#78716c] dark:text-[#8c857d]">4 kcal/g</span>
+                      <div className="bg-[#ffffff] dark:bg-[#231f20] p-2.5 rounded-[8px] border border-[#e5e5e5] dark:border-[#333333]">
+                        <span className="block text-[10px] font-normal text-[#666666] dark:text-[#d4d4d4]">Protein (25%)</span>
+                        <span className="block text-sm font-medium text-[#231f20] dark:text-[#ffffff]">{ketoProteinG}g</span>
+                        <span className="block text-[10px] text-[#666666] dark:text-[#a3a3a3]">4 kcal/g</span>
                       </div>
-                      <div className="bg-[#ffffff] dark:bg-[#1c1917] p-2.5 rounded-[8px] border border-[#e5e1d8] dark:border-[#332f2b]">
-                        <span className="block text-[10px] font-normal text-[#57534e] dark:text-[#b5afa6]">Net carbs (5%)</span>
-                        <span className="block text-sm font-medium text-[#1c1917] dark:text-[#f5f3ef]">{ketoCarbsG}g</span>
-                        <span className="block text-[10px] text-[#78716c] dark:text-[#8c857d]">4 kcal/g</span>
+                      <div className="bg-[#ffffff] dark:bg-[#231f20] p-2.5 rounded-[8px] border border-[#e5e5e5] dark:border-[#333333]">
+                        <span className="block text-[10px] font-normal text-[#666666] dark:text-[#d4d4d4]">Net carbs (5%)</span>
+                        <span className="block text-sm font-medium text-[#231f20] dark:text-[#ffffff]">{ketoCarbsG}g</span>
+                        <span className="block text-[10px] text-[#666666] dark:text-[#a3a3a3]">4 kcal/g</span>
                       </div>
                     </div>
                   </div>
@@ -1927,17 +1927,17 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
 
           {mode === 'subway' && (
             <div>
-              <span className="text-xs font-medium text-[#57534e] dark:text-[#b5afa6] block mb-2 pr-28">
+              <span className="text-xs font-medium text-[#666666] dark:text-[#d4d4d4] block mb-2 pr-28">
                 {activeBrand === 'five-guys'
                   ? 'Five Guys meal total'
                   : activeBrand === 'mcdonalds'
                   ? p.mcdResultHeading
                   : t.resultHeadingSubway}
               </span>
-              <div className="text-4xl sm:text-5xl font-medium text-[#c2410c] dark:text-[#ea580c] tabular-nums">
-                {activeRestaurantCalories} <span className="text-base font-normal text-[#57534e] dark:text-[#b5afa6]">kcal</span>
+              <div className="text-4xl sm:text-5xl font-medium text-[#02838d] dark:text-[#2dd4bf] tabular-nums">
+                {activeRestaurantCalories} <span className="text-base font-normal text-[#666666] dark:text-[#d4d4d4]">kcal</span>
               </div>
-              <p className="text-xs text-[#57534e] dark:text-[#b5afa6] mt-2 leading-relaxed tabular-nums">
+              <p className="text-xs text-[#666666] dark:text-[#d4d4d4] mt-2 leading-relaxed tabular-nums">
                 {activeBrand === 'five-guys'
                   ? `Represents ${Math.round((activeRestaurantCalories / Math.max(1200, calculatedTdee - 500)) * 100)}% of a ${Math.max(1200, calculatedTdee - 500)} kcal daily weight-loss budget. Fresh-cut fries cooked in pure peanut oil.`
                   : activeBrand === 'mcdonalds'
@@ -1948,11 +1948,11 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
           )}
 
           {/* Action Buttons: 48px Touch-Friendly Download PDF Report & Copy */}
-          <div className="space-y-2.5 pt-4 border-t border-[#e5e1d8] dark:border-[#332f2b]">
+          <div className="space-y-2.5 pt-4 border-t border-[#e5e5e5] dark:border-[#333333]">
             <button
               type="button"
               onClick={downloadResult}
-              className="w-full min-h-[44px] py-2.5 px-4 bg-[#c2410c] hover:bg-[#9a3412] text-white font-medium text-sm rounded-[8px] flex items-center justify-center gap-2 transition-colors duration-150 cursor-pointer"
+              className="w-full min-h-[44px] py-2.5 px-4 bg-[#02838d] hover:bg-[#08565c] text-white font-medium text-sm rounded-[8px] flex items-center justify-center gap-2 transition-colors duration-150 cursor-pointer"
             >
               {pdfDownloaded ? (
                 <>
@@ -1974,18 +1974,18 @@ export const HeroToolBox: React.FC<HeroToolBoxProps> = ({
               <button
                 type="button"
                 onClick={copySummary}
-                className="min-h-[40px] py-2 px-3 bg-[#ffffff] dark:bg-[#1c1917] hover:bg-[#f3f1ed] dark:hover:bg-[#25221f] border border-[#e5e1d8] dark:border-[#332f2b] text-[#1c1917] dark:text-[#f5f3ef] font-medium text-xs rounded-[8px] flex items-center justify-center gap-1.5 transition-colors duration-150 cursor-pointer"
+                className="min-h-[40px] py-2 px-3 bg-[#ffffff] dark:bg-[#231f20] hover:bg-[#f5f5f5] dark:hover:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] text-[#231f20] dark:text-[#ffffff] font-medium text-xs rounded-[8px] flex items-center justify-center gap-1.5 transition-colors duration-150 cursor-pointer"
               >
-                <Copy className="w-4 h-4 text-[#57534e] dark:text-[#b5afa6] shrink-0" strokeWidth={1.75} />
+                <Copy className="w-4 h-4 text-[#666666] dark:text-[#d4d4d4] shrink-0" strokeWidth={1.75} />
                 <span>{copied ? t.copied : t.copySummary}</span>
               </button>
 
               <button
                 type="button"
                 onClick={triggerCelebration}
-                className="min-h-[40px] py-2 px-3 bg-[#ffffff] dark:bg-[#1c1917] hover:bg-[#f3f1ed] dark:hover:bg-[#25221f] border border-[#e5e1d8] dark:border-[#332f2b] text-[#1c1917] dark:text-[#f5f3ef] font-medium text-xs rounded-[8px] flex items-center justify-center gap-1.5 transition-colors duration-150 cursor-pointer"
+                className="min-h-[40px] py-2 px-3 bg-[#ffffff] dark:bg-[#231f20] hover:bg-[#f5f5f5] dark:hover:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] text-[#231f20] dark:text-[#ffffff] font-medium text-xs rounded-[8px] flex items-center justify-center gap-1.5 transition-colors duration-150 cursor-pointer"
               >
-                <Award className="w-4 h-4 text-[#57534e] dark:text-[#b5afa6] shrink-0" strokeWidth={1.75} />
+                <Award className="w-4 h-4 text-[#666666] dark:text-[#d4d4d4] shrink-0" strokeWidth={1.75} />
                 <span>Mark milestone</span>
               </button>
             </div>

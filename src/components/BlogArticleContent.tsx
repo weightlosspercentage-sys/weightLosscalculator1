@@ -15,10 +15,10 @@ export const BlogArticleContent: React.FC<BlogArticleContentProps> = ({ slug }) 
     return (
       <article
         id="blog-article-how-much-weight-have-i-lost"
-        className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-8 text-slate-700 dark:text-slate-300 leading-relaxed"
+        className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-8 text-slate-700 dark:text-slate-300 leading-relaxed"
       >
         <header className="border-b border-slate-100 dark:border-slate-800 pb-5 space-y-2">
-          <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#7334fd] dark:text-indigo-400">
+          <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#02838d] dark:text-teal-400">
             <Scale className="w-4 h-4" />
             <span>Weight Loss Progress &amp; Monthly Pace Guide</span>
           </span>
@@ -27,7 +27,7 @@ export const BlogArticleContent: React.FC<BlogArticleContentProps> = ({ slug }) 
           </h2>
           <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300">
             How much weight you have lost is one number: the percentage of your starting weight that is gone. Enter your starting weight and current weight in{' '}
-            <a href="/" className="text-[#7334fd] dark:text-indigo-400 font-bold hover:underline">
+            <a href="/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               the weight loss percentage calculator
             </a>{' '}
             to see your total weight loss as both a percentage and a pound or kilogram total.
@@ -48,7 +48,7 @@ export const BlogArticleContent: React.FC<BlogArticleContentProps> = ({ slug }) 
             <h4 className="font-bold text-slate-900 dark:text-white">
               Weight Loss Percentage Formula
             </h4>
-            <p className="font-mono text-xs sm:text-sm text-[#7334fd] dark:text-indigo-300 font-bold">
+            <p className="font-mono text-xs sm:text-sm text-[#02838d] dark:text-teal-300 font-bold">
               Weight Loss Percentage = ((Starting Weight − Current Weight) ÷ Starting Weight) × 100
             </p>
             <p className="text-xs text-slate-600 dark:text-slate-300">
@@ -125,7 +125,7 @@ export const BlogArticleContent: React.FC<BlogArticleContentProps> = ({ slug }) 
           </div>
           <p>
             Going from 200 lb to 180 lb removes 20 lb, and (20 ÷ 200) × 100 = 10%. Going from 90 kg to 81 kg removes 9 kg, and (9 ÷ 90) × 100 = 10%. Going from 185 lb to 172.5 lb removes 12.5 lb, and (12.5 ÷ 185) × 100 = 6.8%. For spreadsheet formulas, see{' '}
-            <a href="/blog/how-to-calculate-weight-loss-percentage/" className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline">
+            <a href="/blog/how-to-calculate-weight-loss-percentage/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               the guide to calculating weight loss percentage
             </a>
             .
@@ -179,11 +179,11 @@ export const BlogArticleContent: React.FC<BlogArticleContentProps> = ({ slug }) 
           </div>
           <p>
             In the Look AHEAD study (<em>Diabetes Care</em>, 2011) and CDC guidance, a 5% loss is the first clinical milestone where blood pressure, blood sugar, and cholesterol improve measurably. Read more on{' '}
-            <a href="/blog/5-percent-weight-loss/" className="text-[#7334fd] dark:text-indigo-400 font-bold hover:underline">
+            <a href="/blog/5-percent-weight-loss/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               what a 5% weight loss means
             </a>{' '}
             or check your starting weight on{' '}
-            <a href="/blog/weight-loss-percentage-chart/" className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline">
+            <a href="/blog/weight-loss-percentage-chart/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               the weight loss percentage chart
             </a>
             .
@@ -192,7 +192,7 @@ export const BlogArticleContent: React.FC<BlogArticleContentProps> = ({ slug }) 
 
         <section className="space-y-3 text-xs sm:text-sm">
           <h3 className="text-lg sm:text-xl font-semibold text-slate-900 dark:text-white flex items-center gap-2">
-            <TrendingDown className="w-5 h-5 text-[#7334fd] dark:text-indigo-400 shrink-0" />
+            <TrendingDown className="w-5 h-5 text-[#02838d] dark:text-teal-400 shrink-0" />
             <span>3. How Much Weight Can You Lose in a Month? (Safe Pace)</span>
           </h3>
           <p>
@@ -232,11 +232,11 @@ export const BlogArticleContent: React.FC<BlogArticleContentProps> = ({ slug }) 
           </div>
           <p>
             First, the first month is often higher because glycogen depletion releases bound water, which is why people using a how to lose 15 pounds in a month calculator, a how much weight can you lose in a month calculator, or a how much weight can i lose in a month calculator often see a larger drop in month one that includes water weight. Second, the pace slows as you get lighter because a smaller body burns fewer calories. Third, a bigger starting weight loses more pounds at the same deficit. See{' '}
-            <a href="/blog/healthy-weight-loss-per-month/" className="text-[#4950fc] dark:text-sky-400 font-bold hover:underline">
+            <a href="/blog/healthy-weight-loss-per-month/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               the healthy monthly pace guide
             </a>{' '}
             and find your resting baseline with{' '}
-            <a href="/calculators/bmr/" className="text-[#7334fd] dark:text-indigo-400 font-bold hover:underline">
+            <a href="/calculators/bmr/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               the BMR calculator
             </a>
             .
@@ -261,11 +261,11 @@ export const BlogArticleContent: React.FC<BlogArticleContentProps> = ({ slug }) 
           </ol>
           <p>
             Read our protocol on{' '}
-            <a href="/blog/weight-tracking-guide/" className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline">
+            <a href="/blog/weight-tracking-guide/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               how to track your weight
             </a>{' '}
             and our comparison of{' '}
-            <a href="/blog/fat-loss-vs-weight-loss/" className="text-[#4950fc] dark:text-sky-400 font-bold hover:underline">
+            <a href="/blog/fat-loss-vs-weight-loss/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               fat loss vs weight loss
             </a>
             . All figures on this page are general information, not medical advice.
@@ -340,10 +340,10 @@ export const BlogArticleContent: React.FC<BlogArticleContentProps> = ({ slug }) 
     return (
       <article
         id="blog-article-fat-loss-vs-weight-loss"
-        className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-8 text-slate-700 dark:text-slate-300 leading-relaxed"
+        className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-8 text-slate-700 dark:text-slate-300 leading-relaxed"
       >
         <header className="border-b border-slate-100 dark:border-slate-800 pb-5 space-y-2">
-          <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#7334fd] dark:text-indigo-400">
+          <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#02838d] dark:text-teal-400">
             <Scale className="w-4 h-4" />
             <span>Body Composition &amp; Measurement Guide</span>
           </span>
@@ -382,7 +382,7 @@ export const BlogArticleContent: React.FC<BlogArticleContentProps> = ({ slug }) 
               <h4 className="font-bold text-slate-900 dark:text-white">
                 Total Weight Loss Percentage Formula
               </h4>
-              <p className="font-mono text-xs text-[#7334fd] dark:text-indigo-300">
+              <p className="font-mono text-xs text-[#02838d] dark:text-teal-300">
                 ((Starting Weight - Current Weight) ÷ Starting Weight) × 100
               </p>
               <p className="text-xs text-slate-600 dark:text-slate-300">
@@ -393,7 +393,7 @@ export const BlogArticleContent: React.FC<BlogArticleContentProps> = ({ slug }) 
               <h4 className="font-bold text-slate-900 dark:text-white">
                 Fat Mass &amp; Body Fat Percentage Tracking
               </h4>
-              <p className="font-mono text-xs text-[#ca3500] dark:text-orange-300">
+              <p className="font-mono text-xs text-[#02838d] dark:text-teal-300">
                 Fat Mass = Total Weight × (Body Fat % ÷ 100)
               </p>
               <p className="text-xs text-slate-600 dark:text-slate-300">
@@ -447,7 +447,7 @@ export const BlogArticleContent: React.FC<BlogArticleContentProps> = ({ slug }) 
 
         <section className="space-y-3 text-xs sm:text-sm">
           <h3 className="text-lg sm:text-xl font-semibold text-slate-900 dark:text-white flex items-center gap-2">
-            <Ruler className="w-5 h-5 text-[#ca3500] dark:text-orange-400 shrink-0" />
+            <Ruler className="w-5 h-5 text-[#02838d] dark:text-teal-400 shrink-0" />
             <span>4. How to Track Both Numbers: Scale Weight, Waist Measurement, and Body Fat</span>
           </h3>
           <p>
@@ -485,10 +485,10 @@ export const BlogArticleContent: React.FC<BlogArticleContentProps> = ({ slug }) 
   return (
     <article
       id="blog-article-weight-tracking-guide"
-      className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-8 text-slate-700 dark:text-slate-300 leading-relaxed"
+      className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-8 text-slate-700 dark:text-slate-300 leading-relaxed"
     >
       <header className="border-b border-slate-100 dark:border-slate-800 pb-5 space-y-2">
-        <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#7334fd] dark:text-indigo-400">
+        <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#02838d] dark:text-teal-400">
           <Calendar className="w-4 h-4" />
           <span>Evidence-Based Measurement Protocol</span>
         </span>
@@ -529,7 +529,7 @@ export const BlogArticleContent: React.FC<BlogArticleContentProps> = ({ slug }) 
 
       <section className="space-y-3 text-xs sm:text-sm">
         <h3 className="text-lg sm:text-xl font-semibold text-slate-900 dark:text-white flex items-center gap-2">
-          <TrendingDown className="w-5 h-5 text-[#7334fd] dark:text-indigo-400 shrink-0" />
+          <TrendingDown className="w-5 h-5 text-[#02838d] dark:text-teal-400 shrink-0" />
           <span>2. Why You Must Read the 7-Day Weekly Average, Not a Single Day</span>
         </h3>
         <p>

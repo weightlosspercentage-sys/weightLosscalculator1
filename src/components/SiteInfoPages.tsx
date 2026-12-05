@@ -37,13 +37,13 @@ export const SiteInfoPages: React.FC<SiteInfoPagesProps> = ({
   ];
 
   return (
-    <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-8 lg:p-10 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-8 text-slate-800 dark:text-slate-200 transition-colors">
+    <div className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-5 sm:p-8 lg:p-10 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-8 text-slate-800 dark:text-slate-200 transition-colors">
       {/* Top Bar */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-slate-200 dark:border-slate-800">
         <button
           type="button"
           onClick={onBackToCalculator}
-          className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-[#7334fd] dark:text-indigo-300 hover:text-[#4950fc] transition-colors min-h-[44px] px-3.5 py-2 rounded-xl bg-indigo-50/80 dark:bg-indigo-950/60 self-start"
+          className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-[#02838d] dark:text-teal-300 hover:text-[#02838d] transition-colors min-h-[44px] px-3.5 py-2 rounded-xl bg-teal-50/80 dark:bg-teal-950/60 self-start"
         >
           <ArrowLeft className="w-4 h-4" />
           <span>Back to Weight Loss Percentage Calculator</span>
@@ -58,8 +58,8 @@ export const SiteInfoPages: React.FC<SiteInfoPagesProps> = ({
               onClick={() => onSelectPage(tab.id)}
               className={`min-h-[38px] px-3 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap transition-colors ${
                 activePage === tab.id
-                  ? 'bg-[#7334fd] text-white shadow-xs'
-                  : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700'
+                  ? 'bg-[#02838d] text-white shadow-xs'
+                  : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-[#231f20] dark:hover:bg-slate-700'
               }`}
             >
               {tab.label}
@@ -72,7 +72,7 @@ export const SiteInfoPages: React.FC<SiteInfoPagesProps> = ({
       {activePage === 'about' && (
         <div className="space-y-6">
           <div className="space-y-2">
-            <span className="text-xs font-bold text-[#7334fd] dark:text-indigo-400">
+            <span className="text-xs font-bold text-[#02838d] dark:text-teal-400">
               About Weight Loss Percentage
             </span>
             <h1 className="text-2xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
@@ -91,7 +91,7 @@ export const SiteInfoPages: React.FC<SiteInfoPagesProps> = ({
                 <button
                   type="button"
                   onClick={onOpenReviewerProfile}
-                  className="text-[#7334fd] dark:text-indigo-400 font-bold hover:underline"
+                  className="text-[#02838d] dark:text-teal-400 font-bold hover:underline"
                 >
                   Dr. Rekha Kumar, M.D., M.S.
                 </button>
@@ -101,7 +101,7 @@ export const SiteInfoPages: React.FC<SiteInfoPagesProps> = ({
                 <button
                   type="button"
                   onClick={onOpenReviewerProfile}
-                  className="text-[#7334fd] dark:text-indigo-400 hover:underline"
+                  className="text-[#02838d] dark:text-teal-400 hover:underline"
                 >
                   View Dr. Kumar’s Full Profile →
                 </button>
@@ -109,7 +109,7 @@ export const SiteInfoPages: React.FC<SiteInfoPagesProps> = ({
                   href="https://www.linkedin.com/in/rekha-kumar-m-d-m-s-70b481237/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-[#0a66c2] dark:text-sky-400 hover:underline inline-flex items-center gap-1"
+                  className="text-[#0a66c2] dark:text-teal-400 hover:underline inline-flex items-center gap-1"
                 >
                   <span>LinkedIn</span>
                   <ExternalLink className="w-3 h-3" />
@@ -127,7 +127,7 @@ export const SiteInfoPages: React.FC<SiteInfoPagesProps> = ({
                   href="https://www.linkedin.com/in/wordpress-seo-specialist-abhi/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-[#7334fd] dark:text-indigo-400 hover:underline inline-flex items-center gap-1"
+                  className="text-[#02838d] dark:text-teal-400 hover:underline inline-flex items-center gap-1"
                 >
                   <span>Developed by Lead Developer (LinkedIn)</span>
                   <ExternalLink className="w-3 h-3" />
@@ -142,7 +142,7 @@ export const SiteInfoPages: React.FC<SiteInfoPagesProps> = ({
       {activePage === 'methodology' && (
         <div className="space-y-6">
           <div className="space-y-2">
-            <span className="text-xs font-bold text-[#ca3500] dark:text-orange-400">
+            <span className="text-xs font-bold text-[#02838d] dark:text-teal-400">
               Editorial &amp; Clinical Standards
             </span>
             <h1 className="text-2xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
@@ -153,7 +153,7 @@ export const SiteInfoPages: React.FC<SiteInfoPagesProps> = ({
               <button
                 type="button"
                 onClick={onOpenReviewerProfile}
-                className="text-[#7334fd] dark:text-indigo-400 font-bold hover:underline"
+                className="text-[#02838d] dark:text-teal-400 font-bold hover:underline"
               >
                 Dr. Rekha Kumar, M.D., M.S.
               </button>
@@ -164,27 +164,27 @@ export const SiteInfoPages: React.FC<SiteInfoPagesProps> = ({
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
             <div className="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 space-y-2">
               <h2 className="font-bold text-slate-900 dark:text-white flex items-center gap-2">
-                <CheckCircle2 className="w-4 h-4 text-[#7334fd] dark:text-indigo-400" />
+                <CheckCircle2 className="w-4 h-4 text-[#02838d] dark:text-teal-400" />
                 <span>1. Adult Weight Loss Percentage</span>
               </h2>
               <p className="text-slate-600 dark:text-slate-300 text-xs leading-relaxed">
-                Computed via <code className="text-indigo-700 dark:text-indigo-300">((Starting Weight - Current Weight) ÷ Starting Weight) × 100</code>. Milestones are benchmarked against the NIH Diabetes Prevention Program (DPP) and Look AHEAD trials (5%, 10%, and 15% total body weight reduction thresholds).
+                Computed via <code className="text-teal-700 dark:text-teal-300">((Starting Weight - Current Weight) ÷ Starting Weight) × 100</code>. Milestones are benchmarked against the NIH Diabetes Prevention Program (DPP) and Look AHEAD trials (5%, 10%, and 15% total body weight reduction thresholds).
               </p>
             </div>
 
             <div className="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 space-y-2">
               <h2 className="font-bold text-slate-900 dark:text-white flex items-center gap-2">
-                <CheckCircle2 className="w-4 h-4 text-[#ca3500] dark:text-orange-400" />
+                <CheckCircle2 className="w-4 h-4 text-[#02838d] dark:text-teal-400" />
                 <span>2. Newborn Weight Loss Protocol</span>
               </h2>
               <p className="text-slate-600 dark:text-slate-300 text-xs leading-relaxed">
-                Validated against American Academy of Pediatrics (AAP) clinical guidelines. Pounds and ounces are converted using exact factors (<code className="text-orange-700 dark:text-orange-300">1 lb = 16 oz</code>, <code className="text-orange-700 dark:text-orange-300">1 oz = 28.349523125 g</code>) to evaluate 5%, 7%, and 10% postnatal hydration thresholds.
+                Validated against American Academy of Pediatrics (AAP) clinical guidelines. Pounds and ounces are converted using exact factors (<code className="text-teal-700 dark:text-teal-300">1 lb = 16 oz</code>, <code className="text-teal-700 dark:text-teal-300">1 oz = 28.349523125 g</code>) to evaluate 5%, 7%, and 10% postnatal hydration thresholds.
               </p>
             </div>
 
             <div className="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 space-y-2">
               <h2 className="font-bold text-slate-900 dark:text-white flex items-center gap-2">
-                <CheckCircle2 className="w-4 h-4 text-[#4950fc] dark:text-indigo-400" />
+                <CheckCircle2 className="w-4 h-4 text-[#02838d] dark:text-teal-400" />
                 <span>3. BMR &amp; TDEE Equations</span>
               </h2>
               <p className="text-slate-600 dark:text-slate-300 text-xs leading-relaxed">
@@ -242,7 +242,7 @@ export const SiteInfoPages: React.FC<SiteInfoPagesProps> = ({
       {activePage === 'terms' && (
         <div className="space-y-5">
           <div className="flex items-center gap-2.5">
-            <Scale className="w-6 h-6 text-[#7334fd] dark:text-indigo-400" />
+            <Scale className="w-6 h-6 text-[#02838d] dark:text-teal-400" />
             <h1 className="text-2xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
               Terms of Service &amp; Clinical Disclaimer
             </h1>
@@ -272,7 +272,7 @@ export const SiteInfoPages: React.FC<SiteInfoPagesProps> = ({
       {activePage === 'contact' && (
         <div className="space-y-5">
           <div className="flex items-center gap-2.5">
-            <Mail className="w-6 h-6 text-[#ca3500] dark:text-orange-400" />
+            <Mail className="w-6 h-6 text-[#02838d] dark:text-teal-400" />
             <h1 className="text-2xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
               Contact Our Clinical &amp; Technical Team
             </h1>
@@ -285,7 +285,7 @@ export const SiteInfoPages: React.FC<SiteInfoPagesProps> = ({
               <h2 className="font-bold text-slate-900 dark:text-white text-base">Editorial &amp; Clinical Inquiries</h2>
               <p className="text-slate-600 dark:text-slate-300">
                 Email:{' '}
-                <a href="mailto:weightlosspercentage@gmail.com" className="text-[#7334fd] dark:text-indigo-400 font-bold hover:underline">
+                <a href="mailto:weightlosspercentage@gmail.com" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
                   weightlosspercentage@gmail.com
                 </a>
               </p>
@@ -294,7 +294,7 @@ export const SiteInfoPages: React.FC<SiteInfoPagesProps> = ({
                 <button
                   type="button"
                   onClick={onOpenReviewerProfile}
-                  className="text-[#7334fd] dark:text-indigo-400 font-semibold hover:underline"
+                  className="text-[#02838d] dark:text-teal-400 font-semibold hover:underline"
                 >
                   Dr. Rekha Kumar, M.D., M.S.
                 </button>
@@ -311,7 +311,7 @@ export const SiteInfoPages: React.FC<SiteInfoPagesProps> = ({
                   href="https://www.linkedin.com/in/wordpress-seo-specialist-abhi/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-[#0a66c2] dark:text-sky-400 font-bold hover:underline"
+                  className="inline-flex items-center gap-1.5 text-[#0a66c2] dark:text-teal-400 font-bold hover:underline"
                 >
                   <span>Connect with Developer on LinkedIn</span>
                   <ExternalLink className="w-3.5 h-3.5" />

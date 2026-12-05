@@ -86,10 +86,10 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
   return (
     <div className="space-y-12 sm:space-y-16" onClick={handleContainerLinkClick}>
       {/* ================= CALCULATORS & CLINICAL GUIDES DIRECTORY ================= */}
-      <section className="bg-white dark:bg-slate-900 rounded-2xl sm:rounded-3xl p-4 sm:p-8 border border-slate-200/90 dark:border-slate-800 shadow-xs transition-colors">
+      <section className="bg-black dark:bg-black wlp-dark-section rounded-2xl sm:rounded-3xl p-4 sm:p-8 border border-slate-200/90 dark:border-slate-800 shadow-xs transition-colors">
         <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
           <div className="flex items-center gap-2">
-            <Scale className="w-5 h-5 text-[#7334fd] dark:text-indigo-400" />
+            <Scale className="w-5 h-5 text-[#02838d] dark:text-teal-400" />
             <h2 className="text-lg font-bold text-slate-900 dark:text-white">
               {t.directoryTitle}
             </h2>
@@ -103,7 +103,7 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
                 <button
                   type="button"
                   onClick={onClearSearch}
-                  className="font-bold text-[#7334fd] dark:text-indigo-400 hover:underline cursor-pointer"
+                  className="font-bold text-[#02838d] dark:text-teal-400 hover:underline cursor-pointer"
                 >
                   Reset
                 </button>
@@ -120,10 +120,10 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
               <a
                 key={silo.id}
                 href={silo.anchor}
-                className="min-h-[44px] px-3 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/80 hover:bg-indigo-50/80 dark:hover:bg-indigo-950/60 active:bg-indigo-100 border border-slate-200/60 dark:border-slate-700/80 text-slate-700 dark:text-slate-200 hover:text-[#7334fd] dark:hover:text-indigo-300 font-semibold transition-colors flex items-center justify-between group"
+                className="min-h-[44px] px-3 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/80 hover:bg-[#231f20] dark:hover:bg-teal-950/60 active:bg-[#231f20] border border-slate-200/60 dark:border-slate-700/80 text-slate-700 dark:text-slate-200 hover:text-[#02838d] dark:hover:text-teal-300 font-semibold transition-colors flex items-center justify-between group"
               >
                 <span className="truncate">{p.siloHubTitles[silo.id] || silo.hubKeyword}</span>
-                <ChevronRight className="w-4 h-4 text-slate-400 group-hover:text-[#7334fd] dark:group-hover:text-indigo-300 shrink-0" />
+                <ChevronRight className="w-4 h-4 text-slate-400 group-hover:text-[#02838d] dark:group-hover:text-teal-300 shrink-0" />
               </a>
             ))}
           </div>
@@ -134,7 +134,7 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
               <button
                 type="button"
                 onClick={onClearSearch}
-                className="font-bold text-[#7334fd] dark:text-indigo-400 hover:underline cursor-pointer"
+                className="font-bold text-[#02838d] dark:text-teal-400 hover:underline cursor-pointer"
               >
                 Show all {SILOS_DATA.length} guides
               </button>
@@ -149,35 +149,35 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2 text-xs">
             <a
               href="/calculators/bmi/"
-              className="min-h-[42px] px-3 py-2 rounded-xl bg-indigo-50/70 dark:bg-indigo-950/50 hover:bg-indigo-100 dark:hover:bg-indigo-900/60 border border-indigo-200/80 dark:border-indigo-800/80 text-[#7334fd] dark:text-indigo-300 font-bold flex items-center justify-between transition-colors"
+              className="min-h-[42px] px-3 py-2 rounded-xl bg-teal-50/70 dark:bg-teal-950/50 hover:bg-[#231f20] dark:hover:bg-teal-900/60 border border-teal-200/80 dark:border-teal-800/80 text-[#02838d] dark:text-teal-300 font-bold flex items-center justify-between transition-colors"
             >
               <span className="truncate">BMI Calculator (kg/cm &amp; lbs/in)</span>
               <ChevronRight className="w-4 h-4 shrink-0" />
             </a>
             <a
               href="/calculators/bmi-chart/"
-              className="min-h-[42px] px-3 py-2 rounded-xl bg-indigo-50/70 dark:bg-indigo-950/50 hover:bg-indigo-100 dark:hover:bg-indigo-900/60 border border-indigo-200/80 dark:border-indigo-800/80 text-[#7334fd] dark:text-indigo-300 font-bold flex items-center justify-between transition-colors"
+              className="min-h-[42px] px-3 py-2 rounded-xl bg-teal-50/70 dark:bg-teal-950/50 hover:bg-[#231f20] dark:hover:bg-teal-900/60 border border-teal-200/80 dark:border-teal-800/80 text-[#02838d] dark:text-teal-300 font-bold flex items-center justify-between transition-colors"
             >
               <span className="truncate">BMI Chart (Women &amp; Men)</span>
               <ChevronRight className="w-4 h-4 shrink-0" />
             </a>
             <a
               href="/calculators/ideal-weight/"
-              className="min-h-[42px] px-3 py-2 rounded-xl bg-indigo-50/70 dark:bg-indigo-950/50 hover:bg-indigo-100 dark:hover:bg-indigo-900/60 border border-indigo-200/80 dark:border-indigo-800/80 text-[#7334fd] dark:text-indigo-300 font-bold flex items-center justify-between transition-colors"
+              className="min-h-[42px] px-3 py-2 rounded-xl bg-teal-50/70 dark:bg-teal-950/50 hover:bg-[#231f20] dark:hover:bg-teal-900/60 border border-teal-200/80 dark:border-teal-800/80 text-[#02838d] dark:text-teal-300 font-bold flex items-center justify-between transition-colors"
             >
               <span className="truncate">Ideal Weight by Height</span>
               <ChevronRight className="w-4 h-4 shrink-0" />
             </a>
             <a
               href="/calculators/newborn-weight-loss/"
-              className="min-h-[42px] px-3 py-2 rounded-xl bg-orange-50/70 dark:bg-orange-950/50 hover:bg-orange-100 dark:hover:bg-orange-900/60 border border-orange-200/80 dark:border-orange-800/80 text-[#ca3500] dark:text-orange-300 font-bold flex items-center justify-between transition-colors"
+              className="min-h-[42px] px-3 py-2 rounded-xl bg-teal-50/70 dark:bg-teal-950/50 hover:bg-[#231f20] dark:hover:bg-teal-900/60 border border-teal-200/80 dark:border-teal-800/80 text-[#02838d] dark:text-teal-300 font-bold flex items-center justify-between transition-colors"
             >
               <span className="truncate">Newborn Weight Loss Calculator</span>
               <ChevronRight className="w-4 h-4 shrink-0" />
             </a>
             <a
               href="/calculators/baby-weight-loss/"
-              className="min-h-[42px] px-3 py-2 rounded-xl bg-sky-50/70 dark:bg-sky-950/50 hover:bg-sky-100 dark:hover:bg-sky-900/60 border border-sky-200/80 dark:border-sky-800/80 text-[#4950fc] dark:text-sky-300 font-bold flex items-center justify-between transition-colors"
+              className="min-h-[42px] px-3 py-2 rounded-xl bg-teal-50/70 dark:bg-teal-950/50 hover:bg-[#231f20] dark:hover:bg-teal-900/60 border border-teal-200/80 dark:border-teal-800/80 text-[#02838d] dark:text-teal-300 font-bold flex items-center justify-between transition-colors"
             >
               <span className="truncate">Baby Weight Loss Calculator</span>
               <ChevronRight className="w-4 h-4 shrink-0" />
@@ -187,7 +187,7 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
 </section>
 
       {/* ================= SILO 1: PERCENTAGE ================= */}
-      <section id="percentage" className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
+      <section id="percentage" className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
         <div className="border-b border-slate-100 dark:border-slate-800 pb-4 space-y-2">
           <h2 className="text-2xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
             Weight Loss Percentage Calculator
@@ -199,7 +199,7 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
 
         <div className="space-y-3 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
           <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
-            <Calculator className="w-4 h-4 text-[#ca3500] dark:text-orange-400" />
+            <Calculator className="w-4 h-4 text-[#02838d] dark:text-teal-400" />
             <span>How the calculation works</span>
           </h3>
           <p>
@@ -219,11 +219,11 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
           </p>
           <p>
             Safe pace sets the timeline. Clinical guidelines recommend 1 to 2 pounds per week, or 4 to 8 pounds per month. The{' '}
-            <a href="/calculators/how-much-weight-can-i-lose-in-a-month/" className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline">
+            <a href="/calculators/how-much-weight-can-i-lose-in-a-month/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               monthly pace calculator
             </a>{' '}
             turns a daily calorie deficit into a monthly loss, and the{' '}
-            <a href="/blog/how-to-calculate-weight-loss-percentage/" className="text-[#4950fc] dark:text-sky-400 font-bold hover:underline">
+            <a href="/blog/how-to-calculate-weight-loss-percentage/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               guide to calculating weight loss percentage
             </a>{' '}
             walks through the formula step by step.
@@ -291,7 +291,7 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
 
         <div className="space-y-3 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
           <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
-            <Baby className="w-4 h-4 text-[#7334fd] dark:text-indigo-400" />
+            <Baby className="w-4 h-4 text-[#02838d] dark:text-teal-400" />
             <span>The calculator suite</span>
           </h3>
           <p>
@@ -299,26 +299,26 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
           </p>
           <p>
             Newborn tracking starts at birth. Parents tracking the first week of life use the{' '}
-            <a href="/calculators/newborn-weight-loss/" className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline">
+            <a href="/calculators/newborn-weight-loss/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               newborn weight loss calculator
             </a>
             , which compares each day&apos;s weight against the normal early-loss range of the first week of life. Tracking continues after week one. For weeks two to four, the{' '}
-            <a href="/calculators/baby-weight-loss/" className="text-[#4950fc] dark:text-sky-400 font-bold hover:underline">
+            <a href="/calculators/baby-weight-loss/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               baby weight loss percentage calculator
             </a>{' '}
             continues the same percentage tracking week by week against expected regain patterns.
           </p>
           <p>
             Metabolism tools set the calorie context. Before setting a target, the{' '}
-            <a href="/calculators/bmr/" className="text-[#7334fd] dark:text-indigo-400 font-bold hover:underline">
+            <a href="/calculators/bmr/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               BMR calculator
             </a>{' '}
             estimates the calorie floor the body needs at complete rest. The{' '}
-            <a href="/calculators/tdee/" className="text-[#4950fc] dark:text-sky-400 font-bold hover:underline">
+            <a href="/calculators/tdee/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               TDEE calculator
             </a>{' '}
             extends that resting estimate with activity level, giving the full daily budget the deficit works against. The{' '}
-            <a href="/calculators/calorie-deficit/" className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline">
+            <a href="/calculators/calorie-deficit/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               calorie deficit calculator
             </a>{' '}
             then sizes the gap between intake and budget that produces fat loss.
@@ -329,30 +329,30 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
               Subway calorie calculator
             </a>{' '}
             shows how a restaurant meal fits inside the daily budget. The{' '}
-            <a href="/calculators/bmi/" className="text-[#7334fd] dark:text-indigo-400 font-bold hover:underline">
+            <a href="/calculators/bmi/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               BMI calculator
             </a>{' '}
             classifies body mass against WHO categories. The{' '}
-            <a href="/calculators/body-fat-percentage/" className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline">
+            <a href="/calculators/body-fat-percentage/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               body fat percentage calculator
             </a>{' '}
             estimates composition with the US Navy method. The protein calculator sets daily protein targets that preserve muscle during a deficit. The{' '}
-            <a href="/calculators/water-intake/" className="text-[#4950fc] dark:text-sky-400 font-bold hover:underline">
+            <a href="/calculators/water-intake/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               water intake calculator
             </a>{' '}
             personalises hydration. The macro calculator splits calories into protein, fat and carbohydrate targets.
           </p>
           <p>
             Stage-specific tools cover special cases. The{' '}
-            <a href="/calculators/postpartum-weight-loss/" className="text-[#7334fd] dark:text-indigo-400 font-bold hover:underline">
+            <a href="/calculators/postpartum-weight-loss/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               postpartum weight loss calculator
             </a>{' '}
             plans safe breastfeeding weight loss. The{' '}
-            <a href="/calculators/bariatric-surgery-weight-loss/" className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline">
+            <a href="/calculators/bariatric-surgery-weight-loss/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               bariatric surgery calculator
             </a>{' '}
             tracks excess weight loss percentage after VSG or bypass procedures. The{' '}
-            <a href="/calculators/weight-loss/" className="text-[#4950fc] dark:text-sky-400 font-bold hover:underline">
+            <a href="/calculators/weight-loss/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               weight loss calculator
             </a>{' '}
             projects the timeline to reach a goal weight. The{' '}
@@ -412,7 +412,7 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
               <li>MedlinePlus (NIH): Health topics</li>
               <li>NIH NIDDK: Weight management</li>
               <li>
-                <a href="/methodology/" className="text-[#7334fd] dark:text-indigo-400 font-semibold hover:underline">
+                <a href="/methodology/" className="text-[#02838d] dark:text-teal-400 font-semibold hover:underline">
                   Editorial and Methodology Policy
                 </a>
                 : our accuracy standards
@@ -435,18 +435,18 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
 
         <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
           <span>Related Calculators:</span>
-          <a href="#" className="text-[#7334fd] dark:text-indigo-400 hover:underline">Weight Loss Calculator</a>
+          <a href="#" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight Loss Calculator</a>
           <span>•</span>
-          <a href="#newborn" className="text-[#ca3500] dark:text-orange-400 hover:underline">Newborn Weight Loss Calculator</a>
+          <a href="#newborn" className="text-[#02838d] dark:text-teal-400 hover:underline">Newborn Weight Loss Calculator</a>
           <span>•</span>
-          <a href="#water-fasting" className="text-[#4950fc] dark:text-sky-400 hover:underline">Water Fasting &amp; OMAD Calculator</a>
+          <a href="#water-fasting" className="text-[#02838d] dark:text-teal-400 hover:underline">Water Fasting &amp; OMAD Calculator</a>
           <span>•</span>
           <a href="#glp1-calculator" className="text-emerald-700 dark:text-emerald-400 hover:underline">GLP-1 &amp; Semaglutide Calculator</a>
         </div>
       </section>
 
       {/* ================= SILO 2: NEWBORN ================= */}
-      <section id="newborn" className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
+      <section id="newborn" className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
         <div className="border-b border-slate-100 dark:border-slate-800 pb-4 space-y-2">
           <h2 className="text-2xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
             Newborn Weight Loss Calculator
@@ -716,19 +716,19 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
         <div className="space-y-3 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
           <p>
             Birth weight returns by day 10 to 14 for most infants. After that milestone, parents can follow weekly change through the first month with the{' '}
-            <a href="/calculators/baby-weight-loss/" className="text-[#4950fc] dark:text-sky-400 font-bold hover:underline">
+            <a href="/calculators/baby-weight-loss/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               baby weight tracker
             </a>
             , which applies the same percentage method to the regain curve. After the first month, the percentage from birth weight stops being the right measure. The{' '}
-            <a href="/calculators/baby-weight-percentile/" className="text-[#4950fc] dark:text-sky-400 font-bold hover:underline">
+            <a href="/calculators/baby-weight-percentile/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               baby weight percentile calculator
             </a>{' '}
             places the same weight on the WHO and CDC growth chart for the baby&apos;s age and sex, so parents can track growth month by month instead of against birth weight. After day 14, track weekly change with the{' '}
-            <a href="/calculators/infant-weight-loss/" className="text-[#4950fc] dark:text-sky-400 font-bold hover:underline">
+            <a href="/calculators/infant-weight-loss/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               infant weight loss tracker
             </a>
             , which covers birth to 14 days and the weeks after. Mothers can track their own recovery with the{' '}
-            <a href="/calculators/postpartum-weight-loss/" className="text-[#7334fd] dark:text-indigo-400 font-bold hover:underline">
+            <a href="/calculators/postpartum-weight-loss/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               postpartum recovery calculator
             </a>
             , which measures maternal weight change while breastfeeding.
@@ -923,25 +923,25 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
             </h3>
             <ul className="list-disc pl-5 space-y-1.5">
               <li>
-                <a href="/calculators/postpartum-weight-loss/" className="text-[#7334fd] dark:text-indigo-400 font-bold hover:underline">
+                <a href="/calculators/postpartum-weight-loss/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
                   Postpartum Weight Loss Calculator
                 </a>
                 . Track maternal weight recovery while breastfeeding safely.
               </li>
               <li>
-                <a href="/calculators/baby-weight-loss/" className="text-[#4950fc] dark:text-sky-400 font-bold hover:underline">
+                <a href="/calculators/baby-weight-loss/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
                   Infant Weight Loss Tracker
                 </a>
                 . Monitor weekly weight change beyond the 14-day newborn window.
               </li>
               <li>
-                <a href="/calculators/baby-weight-percentile/" className="text-[#4950fc] dark:text-sky-400 font-bold hover:underline">
+                <a href="/calculators/baby-weight-percentile/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
                   Baby Weight Percentile Calculator
                 </a>
                 . Place the same weight on the WHO and CDC growth chart for the baby&apos;s age and sex after the first month.
               </li>
               <li>
-                <a href="/category/pregnancy/" className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline">
+                <a href="/category/pregnancy/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
                   Pregnancy Weight Gain Calculator
                 </a>
                 . Trimester-by-trimester gestational weight gain targets.
@@ -977,20 +977,20 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
 
         <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
           <span>Related Calculators:</span>
-          <a href="#" className="text-[#7334fd] dark:text-indigo-400 hover:underline">Weight Loss Calculator</a>
+          <a href="#" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight Loss Calculator</a>
           <span>•</span>
-          <a href="/calculators/baby-weight-loss/" className="text-[#4950fc] dark:text-sky-400 hover:underline">Baby Weight Loss Calculator</a>
+          <a href="/calculators/baby-weight-loss/" className="text-[#02838d] dark:text-teal-400 hover:underline">Baby Weight Loss Calculator</a>
           <span>•</span>
-          <a href="/calculators/bmi/" className="text-[#7334fd] dark:text-indigo-400 hover:underline">BMI Calculator</a>
+          <a href="/calculators/bmi/" className="text-[#02838d] dark:text-teal-400 hover:underline">BMI Calculator</a>
           <span>•</span>
-          <a href="/calculators/bmi-chart/" className="text-[#ca3500] dark:text-orange-400 hover:underline">BMI Chart</a>
+          <a href="/calculators/bmi-chart/" className="text-[#02838d] dark:text-teal-400 hover:underline">BMI Chart</a>
           <span>•</span>
           <a href="/calculators/ideal-weight/" className="text-emerald-700 dark:text-emerald-400 hover:underline">Ideal Weight by Height</a>
         </div>
       </section>
 
       {/* ================= SILO 2B: WATER FASTING & OMAD ================= */}
-      <section id="water-fasting" className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
+      <section id="water-fasting" className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
         <div className="border-b border-slate-100 dark:border-slate-800 pb-4 flex flex-wrap items-center justify-between gap-3">
           <div>
             <h2 className="text-2xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
@@ -1006,7 +1006,7 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
               onSelectToolMode?.('adult');
               onSelectClinicalFocus?.('fasting');
             }}
-            className="px-3.5 py-2 rounded-xl bg-[#7334fd] text-white font-bold text-xs shadow-xs hover:opacity-95"
+            className="px-3.5 py-2 rounded-xl bg-[#02838d] text-white font-bold text-xs shadow-xs hover:opacity-95"
           >
             Open Water Fast &amp; OMAD Mode Above
           </a>
@@ -1015,7 +1015,7 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="space-y-3">
             <h3 className="text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
-              <Flame className="w-4 h-4 text-[#ca3500] dark:text-orange-400" />
+              <Flame className="w-4 h-4 text-[#02838d] dark:text-teal-400" />
               Why Early Fasting Scale Drops Are Mostly Glycogen &amp; Water
             </h3>
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
@@ -1025,7 +1025,7 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
 
           <div className="space-y-3">
             <h3 className="text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
-              <Calculator className="w-4 h-4 text-[#7334fd] dark:text-indigo-400" />
+              <Calculator className="w-4 h-4 text-[#02838d] dark:text-teal-400" />
               True Fat Burn Formula (TDEE ÷ 3,500 kcal)
             </h3>
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
@@ -1048,31 +1048,31 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
               <tr>
                 <td className="p-3 font-semibold">24-Hour Water Fast (1 Day)</td>
                 <td className="p-3">-2.8 lbs (-1.4%)</td>
-                <td className="p-3 text-sky-700 dark:text-sky-300">-2.2 lbs water</td>
+                <td className="p-3 text-teal-700 dark:text-teal-300">-2.2 lbs water</td>
                 <td className="p-3 font-bold text-emerald-700 dark:text-emerald-400">-0.6 lbs (-0.30%)</td>
               </tr>
               <tr>
                 <td className="p-3 font-semibold">48-Hour Water Fast (2 Days)</td>
                 <td className="p-3">-5.0 lbs (-2.5%)</td>
-                <td className="p-3 text-sky-700 dark:text-sky-300">-3.8 lbs water</td>
+                <td className="p-3 text-teal-700 dark:text-teal-300">-3.8 lbs water</td>
                 <td className="p-3 font-bold text-emerald-700 dark:text-emerald-400">-1.2 lbs (-0.60%)</td>
               </tr>
               <tr>
                 <td className="p-3 font-semibold">72-Hour Water Fast (3 Days)</td>
                 <td className="p-3">-6.8 lbs (-3.4%)</td>
-                <td className="p-3 text-sky-700 dark:text-sky-300">-5.0 lbs water</td>
+                <td className="p-3 text-teal-700 dark:text-teal-300">-5.0 lbs water</td>
                 <td className="p-3 font-bold text-emerald-700 dark:text-emerald-400">-1.8 lbs (-0.90%)</td>
               </tr>
               <tr>
                 <td className="p-3 font-semibold">5-Day Water Fast (Physician-Monitored)</td>
                 <td className="p-3">-8.8 lbs (-4.4%)</td>
-                <td className="p-3 text-sky-700 dark:text-sky-300">-5.8 lbs water</td>
+                <td className="p-3 text-teal-700 dark:text-teal-300">-5.8 lbs water</td>
                 <td className="p-3 font-bold text-emerald-700 dark:text-emerald-400">-3.0 lbs (-1.50%)</td>
               </tr>
               <tr>
                 <td className="p-3 font-semibold">OMAD 23:1 (30 Days @ -750 kcal/d)</td>
                 <td className="p-3">-8.9 lbs (-4.5%)</td>
-                <td className="p-3 text-sky-700 dark:text-sky-300">-2.5 lbs water</td>
+                <td className="p-3 text-teal-700 dark:text-teal-300">-2.5 lbs water</td>
                 <td className="p-3 font-bold text-emerald-700 dark:text-emerald-400">-6.4 lbs (-3.21%)</td>
               </tr>
             </tbody>
@@ -1081,16 +1081,16 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
 
         <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
           <span>Related Calculators:</span>
-          <a href="#" className="text-[#7334fd] dark:text-indigo-400 hover:underline">Weight Loss Calculator</a>
+          <a href="#" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight Loss Calculator</a>
           <span>•</span>
-          <a href="#bmr" className="text-[#ca3500] dark:text-orange-400 hover:underline">BMR &amp; Weekly Forecast Calculator</a>
+          <a href="#bmr" className="text-[#02838d] dark:text-teal-400 hover:underline">BMR &amp; Weekly Forecast Calculator</a>
           <span>•</span>
-          <a href="#keto" className="text-[#4950fc] dark:text-sky-400 hover:underline">Keto Diet Calculator</a>
+          <a href="#keto" className="text-[#02838d] dark:text-teal-400 hover:underline">Keto Diet Calculator</a>
         </div>
       </section>
 
       {/* ================= SILO 2C: GLP-1, SEMAGLUTIDE & TIRZEPATIDE ================= */}
-      <section id="glp1-calculator" className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
+      <section id="glp1-calculator" className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
         <div className="border-b border-slate-100 dark:border-slate-800 pb-4 flex flex-wrap items-center justify-between gap-3">
           <div>
             <h2 className="text-2xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
@@ -1135,16 +1135,16 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
 
         <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
           <span>Related Calculators:</span>
-          <a href="#" className="text-[#7334fd] dark:text-indigo-400 hover:underline">Weight Loss Calculator</a>
+          <a href="#" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight Loss Calculator</a>
           <span>•</span>
-          <a href="#gastric-bypass" className="text-[#ca3500] dark:text-orange-400 hover:underline">Gastric Bypass &amp; Sleeve Calculator</a>
+          <a href="#gastric-bypass" className="text-[#02838d] dark:text-teal-400 hover:underline">Gastric Bypass &amp; Sleeve Calculator</a>
           <span>•</span>
-          <a href="#per-month" className="text-[#4950fc] dark:text-sky-400 hover:underline">Healthy Weight Loss Per Month</a>
+          <a href="#per-month" className="text-[#02838d] dark:text-teal-400 hover:underline">Healthy Weight Loss Per Month</a>
         </div>
       </section>
 
       {/* ================= SILO 3: CALORIE ================= */}
-      <section id="calorie" className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
+      <section id="calorie" className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
         <div className="border-b border-slate-100 dark:border-slate-800 pb-4">
           <h2 className="text-2xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
             Subway Calorie Calculator
@@ -1177,16 +1177,16 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
 
         <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
           <span>Related Calculators:</span>
-          <a href="#" className="text-[#7334fd] dark:text-indigo-400 hover:underline">Weight Loss Calculator</a>
+          <a href="#" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight Loss Calculator</a>
           <span>•</span>
-          <a href="#percentage" className="text-[#ca3500] dark:text-orange-400 hover:underline">Weight Loss Percentage Calculator</a>
+          <a href="#percentage" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight Loss Percentage Calculator</a>
           <span>•</span>
-          <a href="#newborn" className="text-[#4950fc] dark:text-sky-400 hover:underline">Newborn Weight Loss Calculator</a>
+          <a href="#newborn" className="text-[#02838d] dark:text-teal-400 hover:underline">Newborn Weight Loss Calculator</a>
         </div>
       </section>
 
       {/* ================= SILO 4: NUTRITION ================= */}
-      <section id="nutrition" className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
+      <section id="nutrition" className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
         <div className="border-b border-slate-100 dark:border-slate-800 pb-4">
           <h2 className="text-2xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
             Subway Nutrition Calculator
@@ -1245,16 +1245,16 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
 
         <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
           <span>Related Calculators:</span>
-          <a href="#" className="text-[#7334fd] dark:text-indigo-400 hover:underline">Weight Loss Calculator</a>
+          <a href="#" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight Loss Calculator</a>
           <span>•</span>
-          <a href="#percentage" className="text-[#ca3500] dark:text-orange-400 hover:underline">Weight Loss Percentage Calculator</a>
+          <a href="#percentage" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight Loss Percentage Calculator</a>
           <span>•</span>
-          <a href="#newborn" className="text-[#4950fc] dark:text-sky-400 hover:underline">Newborn Weight Loss Calculator</a>
+          <a href="#newborn" className="text-[#02838d] dark:text-teal-400 hover:underline">Newborn Weight Loss Calculator</a>
         </div>
       </section>
 
       {/* ================= SILO 5: LBS ================= */}
-      <section id="lbs" className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
+      <section id="lbs" className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
         <div className="border-b border-slate-100 dark:border-slate-800 pb-4">
           <h2 className="text-2xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
             5'2" 105 lbs
@@ -1281,16 +1281,16 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
 
         <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
           <span>Related Calculators:</span>
-          <a href="#" className="text-[#7334fd] dark:text-indigo-400 hover:underline">Weight Loss Calculator</a>
+          <a href="#" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight Loss Calculator</a>
           <span>•</span>
-          <a href="#percent" className="text-[#ca3500] dark:text-orange-400 hover:underline">Percent Weight Loss Calculator</a>
+          <a href="#percent" className="text-[#02838d] dark:text-teal-400 hover:underline">Percent Weight Loss Calculator</a>
           <span>•</span>
-          <a href="#baby" className="text-[#4950fc] dark:text-sky-400 hover:underline">Baby Weight Loss Calculator</a>
+          <a href="#baby" className="text-[#02838d] dark:text-teal-400 hover:underline">Baby Weight Loss Calculator</a>
         </div>
       </section>
 
       {/* ================= SILO 6: MUCH ================= */}
-      <section id="much" className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
+      <section id="much" className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
         <div className="border-b border-slate-100 dark:border-slate-800 pb-4">
           <h2 className="text-2xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
             How Much Weight Have I Lost Calculator
@@ -1303,22 +1303,22 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
         <div className="space-y-3 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
           <h3 className="font-bold text-slate-900 dark:text-white text-base">Seeing the Bigger Picture</h3>
           <p>
-            When you are working toward a long-term goal, it is easy to feel stuck if the scale only moves half a pound in a week. Checking your total pounds and percentage lost from day one reminds you how far you have already come. For most adults, losing about 0.5% to 1% of body weight per week adds up to lasting progress over a few months. Use the <a href="/calculators/how-much-weight-can-i-lose-in-a-month/" className="text-[#7334fd] dark:text-indigo-400 hover:underline font-semibold">how much weight can I lose in a month calculator</a> to turn a daily calorie deficit into a date: pick your deficit, and the tool projects your loss week by week.
+            When you are working toward a long-term goal, it is easy to feel stuck if the scale only moves half a pound in a week. Checking your total pounds and percentage lost from day one reminds you how far you have already come. For most adults, losing about 0.5% to 1% of body weight per week adds up to lasting progress over a few months. Use the <a href="/calculators/how-much-weight-can-i-lose-in-a-month/" className="text-[#02838d] dark:text-teal-400 hover:underline font-semibold">how much weight can I lose in a month calculator</a> to turn a daily calorie deficit into a date: pick your deficit, and the tool projects your loss week by week.
           </p>
         </div>
 
         <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
           <span>Related Calculators:</span>
-          <a href="#" className="text-[#7334fd] dark:text-indigo-400 hover:underline">Weight Loss Calculator</a>
+          <a href="#" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight Loss Calculator</a>
           <span>•</span>
-          <a href="#percentage" className="text-[#ca3500] dark:text-orange-400 hover:underline">Weight Loss Percentage Calculator</a>
+          <a href="#percentage" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight Loss Percentage Calculator</a>
           <span>•</span>
-          <a href="/calculators/how-much-weight-can-i-lose-in-a-month/" className="text-[#4950fc] dark:text-sky-400 hover:underline">How Much Weight Can I Lose in a Month Calculator</a>
+          <a href="/calculators/how-much-weight-can-i-lose-in-a-month/" className="text-[#02838d] dark:text-teal-400 hover:underline">How Much Weight Can I Lose in a Month Calculator</a>
         </div>
       </section>
 
       {/* ================= SILO 7: CALORIES ================= */}
-      <section id="calories" className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
+      <section id="calories" className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
         <div className="border-b border-slate-100 dark:border-slate-800 pb-4">
           <h2 className="text-2xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
             Subway Calories Calculator
@@ -1332,16 +1332,16 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
         </p>
         <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
           <span>Related Calculators:</span>
-          <a href="#" className="text-[#7334fd] dark:text-indigo-400 hover:underline">Weight Loss Calculator</a>
+          <a href="#" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight Loss Calculator</a>
           <span>•</span>
-          <a href="#percentage" className="text-[#ca3500] dark:text-orange-400 hover:underline">Weight Loss Percentage Calculator</a>
+          <a href="#percentage" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight Loss Percentage Calculator</a>
           <span>•</span>
-          <a href="#newborn" className="text-[#4950fc] dark:text-sky-400 hover:underline">Newborn Weight Loss Calculator</a>
+          <a href="#newborn" className="text-[#02838d] dark:text-teal-400 hover:underline">Newborn Weight Loss Calculator</a>
         </div>
       </section>
 
       {/* ================= SILO 8: PERCENT ================= */}
-      <section id="percent" className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
+      <section id="percent" className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
         <div className="border-b border-slate-100 dark:border-slate-800 pb-4">
           <h2 className="text-2xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
             Percent Weight Loss Calculator
@@ -1366,16 +1366,16 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
         </div>
         <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
           <span>Related Calculators:</span>
-          <a href="#" className="text-[#7334fd] dark:text-indigo-400 hover:underline">Weight Loss Calculator</a>
+          <a href="#" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight Loss Calculator</a>
           <span>•</span>
-          <a href="#lbs" className="text-[#ca3500] dark:text-orange-400 hover:underline">5'2" 105 lbs</a>
+          <a href="#lbs" className="text-[#02838d] dark:text-teal-400 hover:underline">5'2" 105 lbs</a>
           <span>•</span>
-          <a href="#baby" className="text-[#4950fc] dark:text-sky-400 hover:underline">Baby Weight Loss Calculator</a>
+          <a href="#baby" className="text-[#02838d] dark:text-teal-400 hover:underline">Baby Weight Loss Calculator</a>
         </div>
       </section>
 
       {/* ================= SILO 9: BABY ================= */}
-      <section id="baby" className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
+      <section id="baby" className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
         <div className="border-b border-slate-100 dark:border-slate-800 pb-4 space-y-2">
           <h2 className="text-2xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
             Baby Weight Loss Percentage Calculator
@@ -1392,7 +1392,7 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
             </h3>
             <p>
               A baby weight loss percentage is ((starting weight minus current weight) divided by starting weight) times 100. The tool&apos;s input is birth weight plus the baby&apos;s current weight. The tool&apos;s output is one percentage. The tool accepts pounds, ounces and grams. The reference weight is birth weight or peak weight. The first 72 hours drop fastest. For hour-by-hour thresholds in those first days, the{' '}
-              <a href="/calculators/newborn-weight-loss/" className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline">
+              <a href="/calculators/newborn-weight-loss/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
                 newborn first-days tool
               </a>
               , which maps each 24-hour window in finer detail than this monthly tracker.
@@ -1486,14 +1486,14 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
           </div>
           <p>
             Weight loss after the first 3 to 4 days is not normal. Later loss, or a failure to gain after that window, requires clinical evaluation. This tracker covers birth through the first month, including the regain curve by day 10 to 14. For day-by-day first-week physiology, see the{' '}
-            <a href="/calculators/newborn-weight-loss/" className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline">
+            <a href="/calculators/newborn-weight-loss/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               newborn weight loss calculator
             </a>
             , which examines the earliest feeding checks in finer detail.
           </p>
           <p>
             After the first month, the percentage from birth weight stops being the right measure. The{' '}
-            <a href="/calculators/baby-weight-percentile/" className="text-[#c2410c] dark:text-orange-400 font-bold hover:underline">
+            <a href="/calculators/baby-weight-percentile/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               baby weight percentile calculator
             </a>{' '}
             places the same weight on the WHO and CDC growth chart for the baby&apos;s age and sex, so parents can track growth month by month instead of against birth weight.
@@ -1554,15 +1554,15 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
             </h3>
             <p>
               The{' '}
-              <a href="/blog/how-to-calculate-weight-loss-percentage/" className="text-[#7334fd] dark:text-indigo-400 font-bold hover:underline">
+              <a href="/blog/how-to-calculate-weight-loss-percentage/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
                 guide to calculating weight loss percentage
               </a>{' '}
               works through the reasoning behind the arithmetic step by step. A printable reference of these ranges lives on the{' '}
-              <a href="/blog/weight-loss-percentage-chart/" className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline">
+              <a href="/blog/weight-loss-percentage-chart/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
                 weight loss percentage chart page
               </a>
               . Adults tracking their own progress use the{' '}
-              <a href="/" className="text-[#4950fc] dark:text-sky-400 font-bold hover:underline">
+              <a href="/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
                 general weight loss percentage calculator
               </a>
               , which applies the same percentage method to any starting weight.
@@ -1572,20 +1572,20 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
 
         <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
           <span>Related Calculators:</span>
-          <a href="#" className="text-[#7334fd] dark:text-indigo-400 hover:underline">Weight Loss Calculator</a>
+          <a href="#" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight Loss Calculator</a>
           <span>•</span>
-          <a href="/calculators/newborn-weight-loss/" className="text-[#ca3500] dark:text-orange-400 hover:underline">Newborn Weight Loss Calculator</a>
+          <a href="/calculators/newborn-weight-loss/" className="text-[#02838d] dark:text-teal-400 hover:underline">Newborn Weight Loss Calculator</a>
           <span>•</span>
-          <a href="/calculators/bmi/" className="text-[#7334fd] dark:text-indigo-400 hover:underline">BMI Calculator</a>
+          <a href="/calculators/bmi/" className="text-[#02838d] dark:text-teal-400 hover:underline">BMI Calculator</a>
           <span>•</span>
-          <a href="/calculators/bmi-chart/" className="text-[#4950fc] dark:text-sky-400 hover:underline">BMI Chart</a>
+          <a href="/calculators/bmi-chart/" className="text-[#02838d] dark:text-teal-400 hover:underline">BMI Chart</a>
           <span>•</span>
           <a href="/calculators/ideal-weight/" className="text-emerald-700 dark:text-emerald-400 hover:underline">Ideal Weight by Height</a>
         </div>
       </section>
 
       {/* ================= SILO 10: KETO ================= */}
-      <section id="keto" className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
+      <section id="keto" className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
         <div className="border-b border-slate-100 dark:border-slate-800 pb-4">
           <h2 className="text-2xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
             Keto Diet Calculator
@@ -1595,22 +1595,22 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
           </p>
         </div>
         <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-          When you cut carbohydrates sharply on a keto plan, your body uses up stored glycogen and releases the water bound to it. That often causes a fast 3 to 6 lb drop in the first week, after which weight loss settles into a steadier pace driven by your overall calorie balance. A standard keto split is about 70% fat, 25% protein, and 5% carbs. Start from your TDEE: the <a href="/calculators/tdee/" className="text-[#7334fd] dark:text-indigo-400 hover:underline font-semibold">TDEE calculator</a> sets your daily calories, then the split divides them into fat, protein, and carbs.
+          When you cut carbohydrates sharply on a keto plan, your body uses up stored glycogen and releases the water bound to it. That often causes a fast 3 to 6 lb drop in the first week, after which weight loss settles into a steadier pace driven by your overall calorie balance. A standard keto split is about 70% fat, 25% protein, and 5% carbs. Start from your TDEE: the <a href="/calculators/tdee/" className="text-[#02838d] dark:text-teal-400 hover:underline font-semibold">TDEE calculator</a> sets your daily calories, then the split divides them into fat, protein, and carbs.
         </p>
         <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
           <span>Related Calculators:</span>
-          <a href="#" className="text-[#7334fd] dark:text-indigo-400 hover:underline">Weight Loss Calculator</a>
+          <a href="#" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight Loss Calculator</a>
           <span>•</span>
-          <a href="#percentage" className="text-[#ca3500] dark:text-orange-400 hover:underline">Weight Loss Percentage Calculator</a>
+          <a href="#percentage" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight Loss Percentage Calculator</a>
           <span>•</span>
-          <a href="#newborn" className="text-[#4950fc] dark:text-sky-400 hover:underline">Newborn Weight Loss Calculator</a>
+          <a href="#newborn" className="text-[#02838d] dark:text-teal-400 hover:underline">Newborn Weight Loss Calculator</a>
           <span>•</span>
-          <a href="/calculators/tdee/" className="text-[#7334fd] dark:text-indigo-400 hover:underline">TDEE Calculator</a>
+          <a href="/calculators/tdee/" className="text-[#02838d] dark:text-teal-400 hover:underline">TDEE Calculator</a>
         </div>
       </section>
 
       {/* ================= SILO 11: METABOLIC RATE ================= */}
-      <section id="metabolic-rate" className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
+      <section id="metabolic-rate" className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
         <div className="border-b border-slate-100 dark:border-slate-800 pb-4">
           <h2 className="text-2xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
             Basal Metabolic Rate Calculator
@@ -1624,16 +1624,16 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
         </p>
         <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
           <span>Related Calculators:</span>
-          <a href="#" className="text-[#7334fd] dark:text-indigo-400 hover:underline">Weight Loss Calculator</a>
+          <a href="#" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight Loss Calculator</a>
           <span>•</span>
-          <a href="#percentage" className="text-[#ca3500] dark:text-orange-400 hover:underline">Weight Loss Percentage Calculator</a>
+          <a href="#percentage" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight Loss Percentage Calculator</a>
           <span>•</span>
-          <a href="#newborn" className="text-[#4950fc] dark:text-sky-400 hover:underline">Newborn Weight Loss Calculator</a>
+          <a href="#newborn" className="text-[#02838d] dark:text-teal-400 hover:underline">Newborn Weight Loss Calculator</a>
         </div>
       </section>
 
       {/* ================= SILO 12: GASTRIC BYPASS ================= */}
-            <section id="gastric-bypass" className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
+            <section id="gastric-bypass" className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
         <div className="border-b border-slate-100 dark:border-slate-800 pb-4">
           <h2 className="text-2xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
             Gastric bypass and gastric sleeve weight loss timeline
@@ -1644,18 +1644,18 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
         </div>
         <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
           Gastric sleeve (Vertical Sleeve Gastrectomy) and gastric bypass (Roux-en-Y) produce the fastest post-operative weight reduction during months 1 through 6, followed by steady progress through months 12 and 18. Bariatric teams measure surgical outcomes using Percentage of Excess Weight Loss (%EWL) and Percentage of Total Body Weight Loss (%TBWL) alongside regular clinical follow-ups. Open the{' '}
-          <a href="/calculators/bariatric-surgery-weight-loss/" className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline">
+          <a href="/calculators/bariatric-surgery-weight-loss/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
             bariatric gastric sleeve and gastric bypass calculator
           </a>{' '}
           to model monthly post-op milestones.
         </p>
         <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
           <span>Related Calculators:</span>
-          <a href="/calculators/bariatric-surgery-weight-loss/" className="text-[#ca3500] dark:text-orange-400 hover:underline">Bariatric gastric sleeve and gastric bypass calculator</a>
+          <a href="/calculators/bariatric-surgery-weight-loss/" className="text-[#02838d] dark:text-teal-400 hover:underline">Bariatric gastric sleeve and gastric bypass calculator</a>
           <span>•</span>
-          <a href="/calculators/ideal-weight/" className="text-[#ca3500] dark:text-orange-400 hover:underline">Ideal weight by height</a>
+          <a href="/calculators/ideal-weight/" className="text-[#02838d] dark:text-teal-400 hover:underline">Ideal weight by height</a>
           <span>•</span>
-          <a href="/" className="text-[#ca3500] dark:text-orange-400 hover:underline">Weight loss percentage calculator</a>
+          <a href="/" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight loss percentage calculator</a>
         </div>
       </section>
 
@@ -1663,7 +1663,7 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
       <AdSlot slot={AD_SLOT_IN_ARTICLE} variant="in-article" />
 
       {/* ================= SILO 13: CALCULATE BIRTH ================= */}
-      <section id="calculate-birth" className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
+      <section id="calculate-birth" className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
         <div className="border-b border-slate-100 dark:border-slate-800 pb-4">
           <h2 className="text-2xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
             Birth Weight Loss Calculator
@@ -1677,16 +1677,16 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
         </p>
         <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
           <span>Related Calculators:</span>
-          <a href="#" className="text-[#7334fd] dark:text-indigo-400 hover:underline">Weight Loss Calculator</a>
+          <a href="#" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight Loss Calculator</a>
           <span>•</span>
-          <a href="#percentage" className="text-[#ca3500] dark:text-orange-400 hover:underline">Weight Loss Percentage Calculator</a>
+          <a href="#percentage" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight Loss Percentage Calculator</a>
           <span>•</span>
-          <a href="#newborn" className="text-[#4950fc] dark:text-sky-400 hover:underline">Newborn Weight Loss Calculator</a>
+          <a href="#newborn" className="text-[#02838d] dark:text-teal-400 hover:underline">Newborn Weight Loss Calculator</a>
         </div>
       </section>
 
       {/* ================= SILO 14: PER MONTH ================= */}
-      <section id="per-month" className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
+      <section id="per-month" className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
         <div className="border-b border-slate-100 dark:border-slate-800 pb-4">
           <h2 className="text-2xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
             Healthy Weight Loss Per Month
@@ -1697,23 +1697,23 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
         </div>
         <div className="space-y-3 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
           <p>
-            Losing 4 to 8 pounds a month (about 1 to 2 pounds a week) lets you eat satisfying meals, keep your workout strength up, and hold onto lean muscle. Crash diets that promise 15+ pounds in a month mostly drain water and muscle, making weight rebound much more likely. Project your own timeline with the <a href="/calculators/how-much-weight-can-i-lose-in-a-month/" className="text-[#7334fd] dark:text-indigo-400 hover:underline font-semibold">how much weight can I lose in a month calculator</a>.
+            Losing 4 to 8 pounds a month (about 1 to 2 pounds a week) lets you eat satisfying meals, keep your workout strength up, and hold onto lean muscle. Crash diets that promise 15+ pounds in a month mostly drain water and muscle, making weight rebound much more likely. Project your own timeline with the <a href="/calculators/how-much-weight-can-i-lose-in-a-month/" className="text-[#02838d] dark:text-teal-400 hover:underline font-semibold">how much weight can I lose in a month calculator</a>.
           </p>
         </div>
         <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
           <span>Related Calculators:</span>
-          <a href="#" className="text-[#7334fd] dark:text-indigo-400 hover:underline">Weight Loss Calculator</a>
+          <a href="#" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight Loss Calculator</a>
           <span>•</span>
-          <a href="#lbs" className="text-[#ca3500] dark:text-orange-400 hover:underline">5'2" 105 lbs</a>
+          <a href="#lbs" className="text-[#02838d] dark:text-teal-400 hover:underline">5'2" 105 lbs</a>
           <span>•</span>
-          <a href="#percent" className="text-[#4950fc] dark:text-sky-400 hover:underline">Percent Weight Loss Calculator</a>
+          <a href="#percent" className="text-[#02838d] dark:text-teal-400 hover:underline">Percent Weight Loss Calculator</a>
           <span>•</span>
-          <a href="/calculators/how-much-weight-can-i-lose-in-a-month/" className="text-[#7334fd] dark:text-indigo-400 hover:underline">How Much Weight Can I Lose in a Month Calculator</a>
+          <a href="/calculators/how-much-weight-can-i-lose-in-a-month/" className="text-[#02838d] dark:text-teal-400 hover:underline">How Much Weight Can I Lose in a Month Calculator</a>
         </div>
       </section>
 
       {/* ================= SILO 15: BMR ================= */}
-      <section id="bmr" className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
+      <section id="bmr" className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
         <div className="border-b border-slate-100 dark:border-slate-800 pb-4 space-y-2">
           <h2 className="text-2xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
             BMR Calculator: Basal Metabolic Rate &amp; Resting Calories
@@ -1879,11 +1879,11 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
             </p>
             <p>
               Once you know your baseline,{' '}
-              <a href="/" className="text-[#7334fd] dark:text-indigo-400 font-bold hover:underline">
+              <a href="/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
                 the main weight loss percentage tool
               </a>{' '}
               turns any two weigh-ins into a single comparable number. For the arithmetic behind converting start and current weight into a percentage, see{' '}
-              <a href="/blog/how-to-calculate-weight-loss-percentage/" className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline">
+              <a href="/blog/how-to-calculate-weight-loss-percentage/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
                 the page that walks through the weight loss percentage formula step by step
               </a>
               .
@@ -1897,7 +1897,7 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
             <p>
               The Katch-McArdle formula is the alternative this tool offers. Its defining input is lean body mass, which the tool derives from your body fat percentage. It suits athletes and people with measured body composition, because measured lean mass reflects reality better than height-weight proxies. It suits general users less, because few people know their lean mass with precision.
             </p>
-            <div className="p-3 bg-slate-50 dark:bg-slate-800 rounded-xl font-mono text-xs text-indigo-700 dark:text-indigo-300 border border-slate-200 dark:border-slate-700">
+            <div className="p-3 bg-slate-50 dark:bg-slate-800 rounded-xl font-mono text-xs text-teal-700 dark:text-teal-300 border border-slate-200 dark:border-slate-700">
               BMR = 370 + (21.6 × Lean Body Mass in kg)
             </div>
           </div>
@@ -1936,7 +1936,7 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
           </h3>
           <p>
             People read their BMR and treat it as their daily calorie target. It is not. BMR is the floor. Total daily energy expenditure is BMR multiplied by an activity multiplier, so{' '}
-            <a href="/calculators/tdee/" className="text-[#4950fc] dark:text-sky-400 font-bold hover:underline">
+            <a href="/calculators/tdee/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               the TDEE calculator page
             </a>{' '}
             extends this resting baseline with your movement level, and that product is the number a weight loss plan works from. Eating below BMR for extended periods invites adaptive thermogenesis, the slowdown where the body conserves energy and burns muscle for fuel. The safe deficit sits between BMR and TDEE, never below the floor for long without medical supervision.
@@ -1980,11 +1980,11 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
           </div>
           <p>
             Calculate your exact maintenance number on the{' '}
-            <a href="/calculators/tdee/" className="text-[#4950fc] dark:text-sky-400 font-bold hover:underline">
+            <a href="/calculators/tdee/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               TDEE calculator
             </a>{' '}
             and model your weekly fat-loss pace on the{' '}
-            <a href="/calculators/calorie-deficit/" className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline">
+            <a href="/calculators/calorie-deficit/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               calorie deficit calculator
             </a>.
           </p>
@@ -2039,18 +2039,18 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
 
         <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
           <span>Related Calculators:</span>
-          <a href="/calculators/calorie-deficit/" className="text-[#ca3500] dark:text-orange-400 hover:underline">calorie deficit calculator</a>
+          <a href="/calculators/calorie-deficit/" className="text-[#02838d] dark:text-teal-400 hover:underline">calorie deficit calculator</a>
           <span>•</span>
-          <a href="/calculators/bmr/" className="text-[#7334fd] dark:text-indigo-400 hover:underline">BMR calculator</a>
+          <a href="/calculators/bmr/" className="text-[#02838d] dark:text-teal-400 hover:underline">BMR calculator</a>
           <span>•</span>
-          <a href="/calculators/tdee/" className="text-[#4950fc] dark:text-sky-400 hover:underline">TDEE</a>
+          <a href="/calculators/tdee/" className="text-[#02838d] dark:text-teal-400 hover:underline">TDEE</a>
           <span>•</span>
           <a href="/blog/healthy-weight-loss-per-month/" className="text-emerald-600 dark:text-emerald-400 hover:underline">healthy weight loss per month</a>
         </div>
       </section>
 
       {/* ================= SILO 16: INFANT ================= */}
-      <section id="infant" className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
+      <section id="infant" className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
         <div className="border-b border-slate-100 dark:border-slate-800 pb-4">
           <h2 className="text-2xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
             Infant Weight Loss Calculator
@@ -2064,16 +2064,16 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
         </p>
         <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
           <span>Related Calculators:</span>
-          <a href="#" className="text-[#7334fd] dark:text-indigo-400 hover:underline">Weight Loss Calculator</a>
+          <a href="#" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight Loss Calculator</a>
           <span>•</span>
-          <a href="#lbs" className="text-[#ca3500] dark:text-orange-400 hover:underline">5'2" 105 lbs</a>
+          <a href="#lbs" className="text-[#02838d] dark:text-teal-400 hover:underline">5'2" 105 lbs</a>
           <span>•</span>
-          <a href="#percent" className="text-[#4950fc] dark:text-sky-400 hover:underline">Percent Weight Loss Calculator</a>
+          <a href="#percent" className="text-[#02838d] dark:text-teal-400 hover:underline">Percent Weight Loss Calculator</a>
         </div>
       </section>
 
       {/* ================= SILO 17: BMI ================= */}
-      <section id="bmi" className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
+      <section id="bmi" className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
         <div className="border-b border-slate-100 dark:border-slate-800 pb-4">
           <h2 className="text-2xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
             5'4" 115 BMI
@@ -2087,16 +2087,16 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
         </p>
         <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
           <span>Related Calculators:</span>
-          <a href="#" className="text-[#7334fd] dark:text-indigo-400 hover:underline">Weight Loss Calculator</a>
+          <a href="#" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight Loss Calculator</a>
           <span>•</span>
-          <a href="#lbs" className="text-[#ca3500] dark:text-orange-400 hover:underline">5'2" 105 lbs</a>
+          <a href="#lbs" className="text-[#02838d] dark:text-teal-400 hover:underline">5'2" 105 lbs</a>
           <span>•</span>
-          <a href="#percent" className="text-[#4950fc] dark:text-sky-400 hover:underline">Percent Weight Loss Calculator</a>
+          <a href="#percent" className="text-[#02838d] dark:text-teal-400 hover:underline">Percent Weight Loss Calculator</a>
         </div>
       </section>
 
       {/* ================= SILO 18: SUBWAY ================= */}
-      <section id="subway" className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
+      <section id="subway" className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
         <div className="border-b border-slate-100 dark:border-slate-800 pb-4 space-y-2">
           <h2 className="text-2xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
             Subway Nutrition Calculator &amp; Calorie Counter (2026 Menu)
@@ -2213,11 +2213,11 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
             </h3>
             <p>
               To place one Subway meal inside your daily budget, the{' '}
-              <a href="/calculators/bmr/" className="text-[#7334fd] dark:text-indigo-400 font-bold hover:underline">
+              <a href="/calculators/bmr/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
                 BMR calculator sets the resting calorie floor
               </a>{' '}
               the meal must fit under, and the{' '}
-              <a href="/calculators/calorie-deficit/" className="text-[#4950fc] dark:text-sky-400 font-bold hover:underline">
+              <a href="/calculators/calorie-deficit/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
                 Calorie Deficit Calculator
               </a>{' '}
               fits a Subway meal into your daily calorie deficit.
@@ -2228,7 +2228,7 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
                 Five Guys calorie calculator
               </a>{' '}
               breaks a custom burger into the same ingredient-by-ingredient totals, while the{' '}
-              <a href="/restaurants/mcdonalds/" className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline">
+              <a href="/restaurants/mcdonalds/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
                 McDonald&apos;s Nutrition Calculator
               </a>{' '}
               covers fast-food burgers, fries and meals.
@@ -2239,7 +2239,7 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
                 guide on how to calculate weight loss percentage
               </a>{' '}
               shows the exact formula the percentage view applies to it. The{' '}
-              <a href="/" className="text-[#7334fd] dark:text-indigo-400 font-bold hover:underline">
+              <a href="/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
                 homepage calculator suite
               </a>{' '}
               extends this builder with BMI, TDEE, deficit and macro tools that carry one meal into a full day.
@@ -2262,18 +2262,18 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
 
         <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
           <span>Related Calculators:</span>
-          <a href="#" className="text-[#7334fd] dark:text-indigo-400 hover:underline">Weight Loss Calculator</a>
+          <a href="#" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight Loss Calculator</a>
           <span>•</span>
-          <a href="#percentage" className="text-[#ca3500] dark:text-orange-400 hover:underline">Weight Loss Percentage Calculator</a>
+          <a href="#percentage" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight Loss Percentage Calculator</a>
           <span>•</span>
           <a href="/restaurants/five-guys/" className="text-[#b91c1c] dark:text-red-400 hover:underline">Five Guys Calorie Calculator</a>
           <span>•</span>
-          <a href="/calculators/calorie-deficit/" className="text-[#4950fc] dark:text-sky-400 hover:underline">Calorie Deficit Calculator</a>
+          <a href="/calculators/calorie-deficit/" className="text-[#02838d] dark:text-teal-400 hover:underline">Calorie Deficit Calculator</a>
         </div>
       </section>
 
       {/* ================= SILO 19: BARIATRIC SURGERY ================= */}
-            <section id="bariatric-surgery" className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
+            <section id="bariatric-surgery" className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
         <div className="border-b border-slate-100 dark:border-slate-800 pb-4">
           <h2 className="text-2xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
             Bariatric surgery weight loss calculator: gastric sleeve and gastric bypass projections
@@ -2327,33 +2327,33 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
           </div>
           <p>
             Review your baseline BMI on the{' '}
-            <a href="/calculators/bmi/" className="text-[#7334fd] dark:text-indigo-400 font-bold hover:underline">
+            <a href="/calculators/bmi/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               BMI calculator
             </a>
             , verify your ideal reference weight on the{' '}
-            <a href="/calculators/ideal-weight/" className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline">
+            <a href="/calculators/ideal-weight/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               ideal weight by height calculator
             </a>
             , and track ongoing percentage milestones on the{' '}
-            <a href="/" className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline">
+            <a href="/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               weight loss percentage calculator
             </a>. Always follow the nutrition and follow-up protocol from your bariatric surgery team.
           </p>
         </div>
         <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
           <span>Related Calculators:</span>
-          <a href="/calculators/bariatric-surgery-weight-loss/" className="text-[#ca3500] dark:text-orange-400 hover:underline">Gastric sleeve and gastric bypass calculator</a>
+          <a href="/calculators/bariatric-surgery-weight-loss/" className="text-[#02838d] dark:text-teal-400 hover:underline">Gastric sleeve and gastric bypass calculator</a>
           <span>•</span>
-          <a href="/calculators/bmi/" className="text-[#7334fd] dark:text-indigo-400 hover:underline">BMI calculator</a>
+          <a href="/calculators/bmi/" className="text-[#02838d] dark:text-teal-400 hover:underline">BMI calculator</a>
           <span>•</span>
-          <a href="/calculators/ideal-weight/" className="text-[#ca3500] dark:text-orange-400 hover:underline">Ideal weight by height</a>
+          <a href="/calculators/ideal-weight/" className="text-[#02838d] dark:text-teal-400 hover:underline">Ideal weight by height</a>
           <span>•</span>
-          <a href="/" className="text-[#ca3500] dark:text-orange-400 hover:underline">Weight loss percentage calculator</a>
+          <a href="/" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight loss percentage calculator</a>
         </div>
       </section>
 
       {/* ================= SILO 20: BIGGEST LOSER ================= */}
-      <section id="biggest-loser" className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
+      <section id="biggest-loser" className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
         <div className="border-b border-slate-100 dark:border-slate-800 pb-4 space-y-2">
           <h2 className="text-2xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
             Biggest Loser Weight Loss Calculator
@@ -2401,11 +2401,11 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
           </div>
           <p>
             The two rows tie. The percentage states one fact about both bodies. Raw pounds would have declared the 300-lb contestant the winner. The method derives from the{' '}
-            <a href="/blog/how-to-calculate-weight-loss-percentage/" className="text-[#7334fd] dark:text-indigo-400 font-bold hover:underline">
+            <a href="/blog/how-to-calculate-weight-loss-percentage/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               standard weight loss percentage formula
             </a>{' '}
             used across clinical weight programs. Plot each weekly result on the{' '}
-            <a href="/blog/weight-loss-percentage-chart/" className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline">
+            <a href="/blog/weight-loss-percentage-chart/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               weight loss percentage chart
             </a>{' '}
             to watch the trend.
@@ -2475,7 +2475,7 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
           </p>
           <p>
             A sustainable target is 0.5% to 1.0% of body weight per week. That range sits far below show pace. It keeps the loss inside what the body can repeat. Use this calculator to track the share. Set the weekly goal from the medical range, not from television. A safe workflow runs in three steps. Firstly, estimate your baseline burn with the{' '}
-            <a href="/calculators/bmr/" className="text-[#4950fc] dark:text-sky-400 font-bold hover:underline">
+            <a href="/calculators/bmr/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               site&apos;s resting-metabolism tool
             </a>
             . Secondly, fix the weekly target inside the 0.5% to 1.0% band. Finally, record the share here each week and compare it with the stated range.
@@ -2492,7 +2492,7 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
             </p>
             <p>
               The tool serves information only. It does not replace medical advice. Consult a healthcare provider before you change your diet or training. Every calculator in the suite lives on the{' '}
-              <a href="/" className="text-[#7334fd] dark:text-indigo-400 font-bold hover:underline">
+              <a href="/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
                 Weight Loss Percentage home page
               </a>
               .
@@ -2514,18 +2514,18 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
 
         <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
           <span>Related Calculators:</span>
-          <a href="#" className="text-[#7334fd] dark:text-indigo-400 hover:underline">Weight Loss Calculator</a>
+          <a href="#" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight Loss Calculator</a>
           <span>•</span>
-          <a href="/calculators/how-much-weight-can-i-lose-in-a-month/" className="text-[#ca3500] dark:text-orange-400 hover:underline">how much weight can i lose in a month calculator</a>
+          <a href="/calculators/how-much-weight-can-i-lose-in-a-month/" className="text-[#02838d] dark:text-teal-400 hover:underline">how much weight can i lose in a month calculator</a>
           <span>•</span>
-          <a href="/calculators/calorie-deficit/" className="text-[#4950fc] dark:text-sky-400 hover:underline">calorie deficit calculator</a>
+          <a href="/calculators/calorie-deficit/" className="text-[#02838d] dark:text-teal-400 hover:underline">calorie deficit calculator</a>
           <span>•</span>
           <a href="#weight-log" className="text-emerald-600 dark:text-emerald-400 hover:underline">biggest loser calorie tracker</a>
         </div>
       </section>
 
       {/* ================= SILO 21: CALCULATE ================= */}
-      <section id="calculate" className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
+      <section id="calculate" className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
         <div className="border-b border-slate-100 dark:border-slate-800 pb-4">
           <h2 className="text-2xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
             Calculate Weight Loss
@@ -2539,16 +2539,16 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
         </p>
         <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
           <span>Related Calculators:</span>
-          <a href="#" className="text-[#7334fd] dark:text-indigo-400 hover:underline">Weight Loss Calculator</a>
+          <a href="#" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight Loss Calculator</a>
           <span>•</span>
-          <a href="#lbs" className="text-[#ca3500] dark:text-orange-400 hover:underline">5'2" 105 lbs</a>
+          <a href="#lbs" className="text-[#02838d] dark:text-teal-400 hover:underline">5'2" 105 lbs</a>
           <span>•</span>
-          <a href="#percent" className="text-[#4950fc] dark:text-sky-400 hover:underline">Percent Weight Loss Calculator</a>
+          <a href="#percent" className="text-[#02838d] dark:text-teal-400 hover:underline">Percent Weight Loss Calculator</a>
         </div>
       </section>
 
       {/* ================= SILO 22: BODY ================= */}
-      <section id="body" className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
+      <section id="body" className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
         <div className="border-b border-slate-100 dark:border-slate-800 pb-4">
           <h2 className="text-2xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
             Total Body Weight Loss
@@ -2562,16 +2562,16 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
         </p>
         <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
           <span>Related Calculators:</span>
-          <a href="#" className="text-[#7334fd] dark:text-indigo-400 hover:underline">Weight Loss Calculator</a>
+          <a href="#" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight Loss Calculator</a>
           <span>•</span>
-          <a href="#percentage" className="text-[#ca3500] dark:text-orange-400 hover:underline">Weight Loss Percentage Calculator</a>
+          <a href="#percentage" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight Loss Percentage Calculator</a>
           <span>•</span>
-          <a href="#newborn" className="text-[#4950fc] dark:text-sky-400 hover:underline">Newborn Weight Loss Calculator</a>
+          <a href="#newborn" className="text-[#02838d] dark:text-teal-400 hover:underline">Newborn Weight Loss Calculator</a>
         </div>
       </section>
 
       {/* ================= SILO 23: POUNDS ================= */}
-      <section id="pounds" className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
+      <section id="pounds" className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
         <div className="border-b border-slate-100 dark:border-slate-800 pb-4">
           <h2 className="text-2xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
             10% of 7 Pounds
@@ -2585,16 +2585,16 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
         </p>
         <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
           <span>Related Calculators:</span>
-          <a href="#" className="text-[#7334fd] dark:text-indigo-400 hover:underline">Weight Loss Calculator</a>
+          <a href="#" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight Loss Calculator</a>
           <span>•</span>
-          <a href="#lbs" className="text-[#ca3500] dark:text-orange-400 hover:underline">5'2" 105 lbs</a>
+          <a href="#lbs" className="text-[#02838d] dark:text-teal-400 hover:underline">5'2" 105 lbs</a>
           <span>•</span>
-          <a href="#percent" className="text-[#4950fc] dark:text-sky-400 hover:underline">Percent Weight Loss Calculator</a>
+          <a href="#percent" className="text-[#02838d] dark:text-teal-400 hover:underline">Percent Weight Loss Calculator</a>
         </div>
       </section>
 
       {/* ================= SILO 24: TDEE ================= */}
-            <section id="tdee" className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
+            <section id="tdee" className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
         <div className="border-b border-slate-100 dark:border-slate-800 pb-4">
           <h2 className="text-2xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
             TDEE calculator: total daily energy expenditure
@@ -2647,33 +2647,33 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
           </div>
           <p>
             Start by calculating your resting baseline on the{' '}
-            <a href="/calculators/bmr/" className="text-[#7334fd] dark:text-indigo-400 font-bold hover:underline">
+            <a href="/calculators/bmr/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               BMR calculator
             </a>
             , set your daily deficit on the{' '}
-            <a href="/calculators/calorie-deficit/" className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline">
+            <a href="/calculators/calorie-deficit/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               calorie deficit calculator
             </a>
             , and project your goal date on the{' '}
-            <a href="/calculators/weight-loss/" className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline">
+            <a href="/calculators/weight-loss/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               weight loss calculator
             </a>.
           </p>
         </div>
         <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
           <span>Related Calculators:</span>
-          <a href="/calculators/bmr/" className="text-[#7334fd] dark:text-indigo-400 hover:underline">BMR calculator</a>
+          <a href="/calculators/bmr/" className="text-[#02838d] dark:text-teal-400 hover:underline">BMR calculator</a>
           <span>•</span>
-          <a href="/calculators/tdee/" className="text-[#4950fc] dark:text-sky-400 hover:underline">TDEE calculator</a>
+          <a href="/calculators/tdee/" className="text-[#02838d] dark:text-teal-400 hover:underline">TDEE calculator</a>
           <span>•</span>
-          <a href="/calculators/calorie-deficit/" className="text-[#ca3500] dark:text-orange-400 hover:underline">Calorie deficit calculator</a>
+          <a href="/calculators/calorie-deficit/" className="text-[#02838d] dark:text-teal-400 hover:underline">Calorie deficit calculator</a>
           <span>•</span>
-          <a href="/calculators/weight-loss/" className="text-[#ca3500] dark:text-orange-400 hover:underline">Weight loss calculator</a>
+          <a href="/calculators/weight-loss/" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight loss calculator</a>
         </div>
       </section>
 
       {/* ================= SILO 25: CALORIE DEFICIT ================= */}
-      <section id="calorie-deficit" className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
+      <section id="calorie-deficit" className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
         <div className="border-b border-slate-100 dark:border-slate-800 pb-4">
           <h2 className="text-2xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
             Calorie deficit calculator and 12-week weight loss projection
@@ -2726,32 +2726,32 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
           </div>
           <p>
             Check your resting floor on the{' '}
-            <a href="/calculators/bmr/" className="text-[#7334fd] dark:text-indigo-400 font-bold hover:underline">
+            <a href="/calculators/bmr/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               BMR calculator
             </a>
             , confirm your maintenance calories on the{' '}
-            <a href="/calculators/tdee/" className="text-[#4950fc] dark:text-sky-400 font-bold hover:underline">
+            <a href="/calculators/tdee/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               TDEE calculator
             </a>
             , and track weekly outcomes on the{' '}
-            <a href="/calculators/weight-loss/" className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline">
+            <a href="/calculators/weight-loss/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               weight loss calculator
             </a>{' '}
             and{' '}
-            <a href="/" className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline">
+            <a href="/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               weight loss percentage calculator
             </a>.
           </p>
         </div>
         <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
           <span>Related Calculators:</span>
-          <a href="/calculators/bmr/" className="text-[#7334fd] dark:text-indigo-400 hover:underline">BMR calculator</a>
+          <a href="/calculators/bmr/" className="text-[#02838d] dark:text-teal-400 hover:underline">BMR calculator</a>
           <span>•</span>
-          <a href="/calculators/tdee/" className="text-[#4950fc] dark:text-sky-400 hover:underline">TDEE calculator</a>
+          <a href="/calculators/tdee/" className="text-[#02838d] dark:text-teal-400 hover:underline">TDEE calculator</a>
           <span>•</span>
-          <a href="/calculators/calorie-deficit/" className="text-[#ca3500] dark:text-orange-400 hover:underline">Calorie deficit calculator</a>
+          <a href="/calculators/calorie-deficit/" className="text-[#02838d] dark:text-teal-400 hover:underline">Calorie deficit calculator</a>
           <span>•</span>
-          <a href="/calculators/weight-loss/" className="text-[#ca3500] dark:text-orange-400 hover:underline">Weight loss calculator</a>
+          <a href="/calculators/weight-loss/" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight loss calculator</a>
         </div>
       </section>
     </div>

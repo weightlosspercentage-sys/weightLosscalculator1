@@ -124,26 +124,26 @@ export const TopToolSearchBar: React.FC<TopToolSearchBarProps> = ({
 
   const getCategoryIcon = (category: SearchableToolItem['category']) => {
     if (category === 'Calculator') {
-      return <Calculator className="w-4 h-4 shrink-0 text-[#78716c] dark:text-[#8c857d]" strokeWidth={1.75} />;
+      return <Calculator className="w-4 h-4 shrink-0 text-[#666666] dark:text-[#a3a3a3]" strokeWidth={1.75} />;
     }
     if (category === 'FAQ & Reference') {
-      return <HelpCircle className="w-4 h-4 shrink-0 text-[#78716c] dark:text-[#8c857d]" strokeWidth={1.75} />;
+      return <HelpCircle className="w-4 h-4 shrink-0 text-[#666666] dark:text-[#a3a3a3]" strokeWidth={1.75} />;
     }
-    return <BookOpen className="w-4 h-4 shrink-0 text-[#78716c] dark:text-[#8c857d]" strokeWidth={1.75} />;
+    return <BookOpen className="w-4 h-4 shrink-0 text-[#666666] dark:text-[#a3a3a3]" strokeWidth={1.75} />;
   };
 
   return (
     <div ref={containerRef} className="relative w-full">
       {/* Search Input Bar */}
       <div
-        className={`relative flex items-center w-full rounded-[10px] border transition-colors duration-150 bg-[#f3f1ed] dark:bg-[#25221f] ${
+        className={`relative flex items-center w-full rounded-[10px] border transition-colors duration-150 bg-[#f5f5f5] dark:bg-[#231f20] ${
           isOpen
-            ? 'border-[#1c1917] dark:border-[#b5afa6] bg-white dark:bg-[#1c1917]'
-            : 'border-[#e5e1d8] dark:border-[#332f2b] hover:border-[#d6d0c4] dark:hover:border-[#4a443e]'
+            ? 'border-[#231f20] dark:border-[#d4d4d4] bg-white dark:bg-[#231f20]'
+            : 'border-[#e5e5e5] dark:border-[#333333] hover:border-[#d4d4d4] dark:hover:border-[#525252]'
         }`}
       >
         <Search
-          className="w-4 h-4 ml-3 text-[#78716c] dark:text-[#8c857d] shrink-0 pointer-events-none"
+          className="w-4 h-4 ml-3 text-[#666666] dark:text-[#a3a3a3] shrink-0 pointer-events-none"
           strokeWidth={1.75}
           aria-hidden="true"
         />
@@ -164,7 +164,7 @@ export const TopToolSearchBar: React.FC<TopToolSearchBarProps> = ({
           }}
           onKeyDown={handleKeyDown}
           placeholder={t.searchPlaceholder}
-          className="w-full py-2 pl-2 pr-16 bg-transparent text-xs sm:text-sm font-normal text-[#1c1917] dark:text-[#f5f3ef] placeholder:text-[#78716c] dark:placeholder:text-[#8c857d] focus:outline-none"
+          className="w-full py-2 pl-2 pr-16 bg-transparent text-xs sm:text-sm font-normal text-[#231f20] dark:text-[#ffffff] placeholder:text-[#666666] dark:placeholder:text-[#a3a3a3] focus:outline-none"
         />
 
         <div className="absolute right-2 flex items-center gap-1">
@@ -177,14 +177,14 @@ export const TopToolSearchBar: React.FC<TopToolSearchBarProps> = ({
                 setIsOpen(true);
               }}
               aria-label="Clear search query"
-              className="p-1 rounded-lg text-[#78716c] hover:text-[#1c1917] dark:hover:text-[#f5f3ef] hover:bg-[#e5e1d8]/60 dark:hover:bg-[#332f2b] transition-colors duration-150 cursor-pointer"
+              className="p-1 rounded-lg text-[#666666] hover:text-[#231f20] dark:hover:text-[#ffffff] hover:bg-[#e5e5e5]/60 dark:hover:bg-[#333333] transition-colors duration-150 cursor-pointer"
             >
               <X className="w-4 h-4" strokeWidth={1.75} />
             </button>
           ) : (
             <kbd
               aria-hidden="true"
-              className="hidden sm:inline-flex items-center px-1.5 py-0.5 text-[11px] font-medium text-[#78716c] dark:text-[#8c857d] bg-white dark:bg-[#1c1917] border border-[#e5e1d8] dark:border-[#332f2b] rounded-md select-none"
+              className="hidden sm:inline-flex items-center px-1.5 py-0.5 text-[11px] font-medium text-[#666666] dark:text-[#a3a3a3] bg-white dark:bg-[#231f20] border border-[#e5e5e5] dark:border-[#333333] rounded-md select-none"
             >
               /
             </kbd>
@@ -198,11 +198,11 @@ export const TopToolSearchBar: React.FC<TopToolSearchBarProps> = ({
           id="calculator-search-results"
           role="listbox"
           aria-label="Available calculators and clinical guides"
-          className="absolute left-0 right-0 mt-2 bg-white dark:bg-[#1c1917] rounded-xl border border-[#e5e1d8] dark:border-[#332f2b] shadow-sm z-50 overflow-hidden"
+          className="absolute left-0 right-0 mt-2 bg-white dark:bg-[#231f20] rounded-xl border border-[#e5e5e5] dark:border-[#333333] shadow-sm z-50 overflow-hidden"
         >
           {/* Header & Quick Filter Chips */}
-          <div className="px-4 py-3 bg-[#faf9f7] dark:bg-[#141210] border-b border-[#edeae3] dark:border-[#2a2623] flex flex-wrap items-center justify-between gap-2">
-            <div className="text-xs font-medium text-[#57534e] dark:text-[#b5afa6] tabular-nums">
+          <div className="px-4 py-3 bg-[#ffffff] dark:bg-[#000000] border-b border-[#eeeeee] dark:border-[#262626] flex flex-wrap items-center justify-between gap-2">
+            <div className="text-xs font-medium text-[#666666] dark:text-[#d4d4d4] tabular-nums">
               {query.trim()
                 ? `Matching tools (${results.length} of ${ALL_SEARCHABLE_TOOLS.length})`
                 : `All ${ALL_SEARCHABLE_TOOLS.length} calculators and guides`}
@@ -221,8 +221,8 @@ export const TopToolSearchBar: React.FC<TopToolSearchBarProps> = ({
                     }}
                     className={`px-2 py-1 rounded-lg text-xs font-medium border transition-colors duration-150 cursor-pointer ${
                       isChipActive
-                        ? 'bg-[#1c1917] text-[#faf9f7] border-[#1c1917] dark:bg-[#f5f3ef] dark:text-[#1c1917] dark:border-[#f5f3ef]'
-                        : 'bg-white dark:bg-[#1c1917] text-[#57534e] dark:text-[#b5afa6] border-[#e5e1d8] dark:border-[#332f2b] hover:border-[#1c1917] dark:hover:border-[#b5afa6] hover:text-[#1c1917] dark:hover:text-[#f5f3ef]'
+                        ? 'bg-[#231f20] text-[#ffffff] border-[#231f20] dark:bg-[#ffffff] dark:text-[#231f20] dark:border-[#ffffff]'
+                        : 'bg-white dark:bg-[#231f20] text-[#666666] dark:text-[#d4d4d4] border-[#e5e5e5] dark:border-[#333333] hover:border-[#231f20] dark:hover:border-[#d4d4d4] hover:text-[#231f20] dark:hover:text-[#ffffff]'
                     }`}
                   >
                     {chip.label}
@@ -234,7 +234,7 @@ export const TopToolSearchBar: React.FC<TopToolSearchBarProps> = ({
 
           {/* Scrollable List of Matching Calculators & Guides */}
           {results.length > 0 ? (
-            <ul className="max-h-80 overflow-y-auto divide-y divide-[#edeae3] dark:divide-[#2a2623] p-2">
+            <ul className="max-h-80 overflow-y-auto divide-y divide-[#eeeeee] dark:divide-[#262626] p-2">
               {results.map((item, idx) => {
                 const isHighlighted = idx === highlightedIndex;
                 return (
@@ -245,31 +245,31 @@ export const TopToolSearchBar: React.FC<TopToolSearchBarProps> = ({
                       onClick={() => handleSelect(item)}
                       className={`w-full text-left px-3 py-2.5 rounded-lg flex items-start justify-between gap-3 transition-colors duration-150 cursor-pointer ${
                         isHighlighted
-                          ? 'bg-[#f3f1ed] dark:bg-[#25221f]'
-                          : 'hover:bg-[#faf9f7] dark:hover:bg-[#25221f]/60'
+                          ? 'bg-[#f5f5f5] dark:bg-[#231f20]'
+                          : 'hover:bg-[#ffffff] dark:hover:bg-[#231f20]/60'
                       }`}
                     >
                       <div className="min-w-0 space-y-1">
                         <div className="flex flex-wrap items-center gap-2">
                           {getCategoryIcon(item.category)}
-                          <span className="text-xs sm:text-sm font-medium text-[#1c1917] dark:text-[#f5f3ef]">
+                          <span className="text-xs sm:text-sm font-medium text-[#231f20] dark:text-[#ffffff]">
                             {item.title}
                           </span>
-                          <span className="text-xs text-[#78716c] dark:text-[#8c857d]">
+                          <span className="text-xs text-[#666666] dark:text-[#a3a3a3]">
                             · {item.category}
                           </span>
                           {item.matchedKeyword && (
-                            <span className="text-[11px] text-[#57534e] dark:text-[#b5afa6]">
+                            <span className="text-[11px] text-[#666666] dark:text-[#d4d4d4]">
                               · Matches: {item.matchedKeyword}
                             </span>
                           )}
                         </div>
-                        <p className="text-xs text-[#57534e] dark:text-[#b5afa6] line-clamp-1 pl-6">
+                        <p className="text-xs text-[#666666] dark:text-[#d4d4d4] line-clamp-1 pl-6">
                           {item.summary}
                         </p>
                       </div>
 
-                      <div className="flex items-center gap-1 text-xs font-medium text-[#57534e] dark:text-[#b5afa6] shrink-0 self-center">
+                      <div className="flex items-center gap-1 text-xs font-medium text-[#666666] dark:text-[#d4d4d4] shrink-0 self-center">
                         <span className="hidden sm:inline">Open</span>
                         <ArrowRight className="w-4 h-4" strokeWidth={1.75} />
                       </div>
@@ -280,16 +280,16 @@ export const TopToolSearchBar: React.FC<TopToolSearchBarProps> = ({
             </ul>
           ) : (
             <div className="p-6 text-center space-y-2">
-              <p className="text-sm font-medium text-[#1c1917] dark:text-[#f5f3ef]">
+              <p className="text-sm font-medium text-[#231f20] dark:text-[#ffffff]">
                 No calculator or guide matched “{query}”
               </p>
-              <p className="text-xs text-[#57534e] dark:text-[#b5afa6]">
+              <p className="text-xs text-[#666666] dark:text-[#d4d4d4]">
                 Try searching for Newborn, Water Fast, GLP-1, BMR, TDEE, Keto, Gastric Bypass, or Subway.
               </p>
               <button
                 type="button"
                 onClick={() => setQuery('')}
-                className="mt-2 inline-flex items-center gap-2 px-3 py-2 rounded-lg text-xs font-medium bg-[#1c1917] text-[#faf9f7] dark:bg-[#f5f3ef] dark:text-[#1c1917] hover:opacity-90 transition-opacity duration-150 cursor-pointer"
+                className="mt-2 inline-flex items-center gap-2 px-3 py-2 rounded-lg text-xs font-medium bg-[#231f20] text-[#ffffff] dark:bg-[#ffffff] dark:text-[#231f20] hover:opacity-90 transition-opacity duration-150 cursor-pointer"
               >
                 Show all {ALL_SEARCHABLE_TOOLS.length} calculators and guides
               </button>
@@ -297,7 +297,7 @@ export const TopToolSearchBar: React.FC<TopToolSearchBarProps> = ({
           )}
 
           {/* Footer Keyboard Hint */}
-          <div className="px-4 py-2 bg-[#faf9f7] dark:bg-[#141210] border-t border-[#edeae3] dark:border-[#2a2623] flex items-center justify-between text-xs text-[#78716c] dark:text-[#8c857d]">
+          <div className="px-4 py-2 bg-[#ffffff] dark:bg-[#000000] border-t border-[#eeeeee] dark:border-[#262626] flex items-center justify-between text-xs text-[#666666] dark:text-[#a3a3a3]">
             <span className="flex items-center gap-2">
               <CornerDownLeft className="w-4 h-4" strokeWidth={1.75} />
               <span>Press Enter to jump directly to the selected calculator or guide</span>
@@ -305,7 +305,7 @@ export const TopToolSearchBar: React.FC<TopToolSearchBarProps> = ({
             <button
               type="button"
               onClick={() => setIsOpen(false)}
-              className="font-medium text-[#57534e] dark:text-[#b5afa6] hover:text-[#1c1917] dark:hover:text-[#f5f3ef] cursor-pointer"
+              className="font-medium text-[#666666] dark:text-[#d4d4d4] hover:text-[#231f20] dark:hover:text-[#ffffff] cursor-pointer"
             >
               Close (Esc)
             </button>

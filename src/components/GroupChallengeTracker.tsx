@@ -51,12 +51,12 @@ export const GroupChallengeTracker: React.FC<GroupChallengeTrackerProps> = ({
     if (!name.trim() || !s || !c) return;
 
     const colors = [
-      'bg-[#c2410c]',
+      'bg-[#02838d]',
       'bg-stone-600',
-      'bg-orange-500',
+      'bg-teal-500',
       'bg-stone-500',
-      'bg-[#9a3412]',
-      'bg-orange-400',
+      'bg-[#08565c]',
+      'bg-teal-400',
       'bg-stone-400',
     ];
     const avatarColor = colors[participants.length % colors.length];
@@ -79,8 +79,8 @@ export const GroupChallengeTracker: React.FC<GroupChallengeTrackerProps> = ({
       {/* Top Banner */}
       <div className="bg-stone-900 rounded-2xl p-6 sm:p-8 text-white shadow-lg relative overflow-hidden">
         <div className="max-w-2xl">
-          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 text-xs font-medium text-orange-200 mb-3">
-            <Trophy className="w-3.5 h-3.5 text-orange-300" /> Fair Competition Leaderboard
+          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 text-xs font-medium text-teal-200 mb-3">
+            <Trophy className="w-3.5 h-3.5 text-teal-300" /> Fair Competition Leaderboard
           </span>
           <h1 className="text-2xl sm:text-3xl font-semibold tracking-tight">
             Group Weight Loss Challenge
@@ -99,7 +99,7 @@ export const GroupChallengeTracker: React.FC<GroupChallengeTrackerProps> = ({
           <div className="flex items-center justify-between border-b border-slate-100 pb-3">
             <div>
               <h2 className="text-lg font-semibold text-slate-900 flex items-center gap-2">
-                <Trophy className="w-5 h-5 text-[#c2410c]" />
+                <Trophy className="w-5 h-5 text-[#02838d]" />
                 Current Standings ({leaderboard.length})
               </h2>
               <span className="text-xs text-slate-500">
@@ -132,7 +132,7 @@ export const GroupChallengeTracker: React.FC<GroupChallengeTrackerProps> = ({
                     key={item.id}
                     className={`p-4 rounded-xl border transition-colors ${
                       isWinner
-                        ? 'bg-orange-50/60 border-orange-200 shadow-xs'
+                        ? 'bg-teal-50/60 border-teal-200 shadow-xs'
                         : rank === 2
                         ? 'bg-slate-50/90 border-slate-300'
                         : rank === 3
@@ -143,7 +143,7 @@ export const GroupChallengeTracker: React.FC<GroupChallengeTrackerProps> = ({
                     <div className="flex items-center justify-between gap-3">
                       <div className="flex items-center gap-3">
                         {/* Rank Badge */}
-                        <div className={`flex items-center justify-center w-8 h-8 rounded-full font-medium text-sm shrink-0 ${rank === 1 ? 'bg-[#c2410c] text-white' : rank <= 3 ? 'bg-orange-100 text-orange-800' : 'bg-slate-100 text-slate-500'}`}>
+                        <div className={`flex items-center justify-center w-8 h-8 rounded-full font-medium text-sm shrink-0 ${rank === 1 ? 'bg-[#02838d] text-white' : rank <= 3 ? 'bg-teal-100 text-teal-800' : 'bg-slate-100 text-slate-500'}`}>
                           {rank <= 3 ? rank : `#${rank}`}
                         </div>
 
@@ -158,7 +158,7 @@ export const GroupChallengeTracker: React.FC<GroupChallengeTrackerProps> = ({
                             <h3 className="font-bold text-slate-900 text-sm flex items-center gap-1.5">
                               {item.name}
                               {isWinner && (
-                                <span className="text-[10px] bg-orange-100 text-orange-800 font-medium px-2 py-0.5 rounded-full">
+                                <span className="text-[10px] bg-teal-100 text-teal-800 font-medium px-2 py-0.5 rounded-full">
                                   Leader
                                 </span>
                               )}
@@ -176,7 +176,7 @@ export const GroupChallengeTracker: React.FC<GroupChallengeTrackerProps> = ({
                           <span
                             className={`text-lg font-medium block leading-tight ${
                               item.percentLost > 0
-                                ? 'text-[#c2410c]'
+                                ? 'text-[#02838d]'
                                 : item.percentLost < 0
                                 ? 'text-rose-600'
                                 : 'text-slate-600'
@@ -204,7 +204,7 @@ export const GroupChallengeTracker: React.FC<GroupChallengeTrackerProps> = ({
                     <div className="mt-3 w-full bg-slate-200/60 rounded-full h-2 overflow-hidden">
                       <div
                         className={`h-full rounded-full transition-[width] duration-500 ${
-                          isWinner ? 'bg-[#c2410c]' : 'bg-[#c2410c]'
+                          isWinner ? 'bg-[#02838d]' : 'bg-[#02838d]'
                         }`}
                         style={{ width: `${Math.min(100, Math.max(0, item.percentLost * 5))}%` }}
                       />
@@ -220,7 +220,7 @@ export const GroupChallengeTracker: React.FC<GroupChallengeTrackerProps> = ({
         <div className="lg:col-span-4 space-y-5">
           <div className="bg-white rounded-2xl p-6 border border-slate-200 shadow-xs space-y-4">
             <h3 className="font-semibold text-slate-900 text-base flex items-center gap-2">
-              <Plus className="w-4 h-4 text-[#c2410c]" />
+              <Plus className="w-4 h-4 text-[#02838d]" />
               Add Participant
             </h3>
 
@@ -271,7 +271,7 @@ export const GroupChallengeTracker: React.FC<GroupChallengeTrackerProps> = ({
 
               <button
                 type="submit"
-                className="w-full py-2.5 rounded-xl bg-[#c2410c] hover:bg-[#9a3412] text-white font-semibold text-xs transition-colors flex items-center justify-center gap-1.5 shadow-xs"
+                className="w-full py-2.5 rounded-xl bg-[#02838d] hover:bg-[#08565c] text-white font-semibold text-xs transition-colors flex items-center justify-center gap-1.5 shadow-xs"
               >
                 <Plus className="w-4 h-4" />
                 Add to Leaderboard
@@ -282,7 +282,7 @@ export const GroupChallengeTracker: React.FC<GroupChallengeTrackerProps> = ({
           {/* Fairness Math Box */}
           <div className="bg-slate-50 rounded-2xl p-5 border border-slate-200 text-xs text-slate-600 space-y-2">
             <span className="font-medium text-slate-900 block flex items-center gap-1.5">
-              <Scale className="w-4 h-4 text-[#c2410c]" />
+              <Scale className="w-4 h-4 text-[#02838d]" />
               The Math of Contest Fairness:
             </span>
             <p>

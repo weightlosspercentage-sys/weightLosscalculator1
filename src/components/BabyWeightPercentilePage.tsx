@@ -121,7 +121,7 @@ export const BabyWeightPercentilePage: React.FC<BabyWeightPercentilePageProps> =
               onClick={() => setUnitSystem('imperial')}
               className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition-all cursor-pointer ${
                 unitSystem === 'imperial'
-                  ? 'bg-white dark:bg-slate-900 text-[#c2410c] dark:text-orange-300 shadow-2xs'
+                  ? 'bg-white dark:bg-slate-900 text-[#02838d] dark:text-teal-300 shadow-2xs'
                   : 'text-slate-600 dark:text-slate-300'
               }`}
             >
@@ -132,7 +132,7 @@ export const BabyWeightPercentilePage: React.FC<BabyWeightPercentilePageProps> =
               onClick={() => setUnitSystem('metric')}
               className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition-all cursor-pointer ${
                 unitSystem === 'metric'
-                  ? 'bg-white dark:bg-slate-900 text-[#c2410c] dark:text-orange-300 shadow-2xs'
+                  ? 'bg-white dark:bg-slate-900 text-[#02838d] dark:text-teal-300 shadow-2xs'
                   : 'text-slate-600 dark:text-slate-300'
               }`}
             >
@@ -153,7 +153,7 @@ export const BabyWeightPercentilePage: React.FC<BabyWeightPercentilePageProps> =
                   onClick={() => setSex('female')}
                   className={`px-4 py-2 rounded-lg text-xs font-semibold transition-all cursor-pointer ${
                     sex === 'female'
-                      ? 'bg-[#c2410c] text-white shadow-xs'
+                      ? 'bg-[#02838d] text-white shadow-xs'
                       : 'text-slate-600 dark:text-slate-300'
                   }`}
                 >
@@ -164,7 +164,7 @@ export const BabyWeightPercentilePage: React.FC<BabyWeightPercentilePageProps> =
                   onClick={() => setSex('male')}
                   className={`px-4 py-2 rounded-lg text-xs font-semibold transition-all cursor-pointer ${
                     sex === 'male'
-                      ? 'bg-[#c2410c] text-white shadow-xs'
+                      ? 'bg-[#02838d] text-white shadow-xs'
                       : 'text-slate-600 dark:text-slate-300'
                   }`}
                 >
@@ -191,7 +191,7 @@ export const BabyWeightPercentilePage: React.FC<BabyWeightPercentilePageProps> =
                 step="0.5"
                 value={ageMonths}
                 onChange={(e) => setAgeMonths(e.target.value)}
-                className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white font-semibold text-base focus:outline-none focus:ring-2 focus:ring-[#c2410c]"
+                className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white font-semibold text-base focus:outline-none focus:ring-2 focus:ring-[#02838d]"
               />
               <span className="block text-xs text-slate-500 dark:text-slate-400 mt-1">
                 Use completed months. Birth is 0 months.
@@ -214,7 +214,7 @@ export const BabyWeightPercentilePage: React.FC<BabyWeightPercentilePageProps> =
                   step="0.01"
                   value={weightKg}
                   onChange={(e) => setWeightKg(e.target.value)}
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white font-semibold text-base focus:outline-none focus:ring-2 focus:ring-[#c2410c]"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white font-semibold text-base focus:outline-none focus:ring-2 focus:ring-[#02838d]"
                 />
                 <span className="block text-xs text-slate-500 dark:text-slate-400 mt-1">
                   Weight: <strong>{formatLbs(activeWeightKg)}</strong> ({formatLbsOz(activeWeightKg)})
@@ -237,7 +237,7 @@ export const BabyWeightPercentilePage: React.FC<BabyWeightPercentilePageProps> =
                     step="1"
                     value={weightLbs}
                     onChange={(e) => setWeightLbs(e.target.value)}
-                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white font-semibold text-base focus:outline-none focus:ring-2 focus:ring-[#c2410c]"
+                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white font-semibold text-base focus:outline-none focus:ring-2 focus:ring-[#02838d]"
                   />
                 </div>
                 <div>
@@ -255,7 +255,7 @@ export const BabyWeightPercentilePage: React.FC<BabyWeightPercentilePageProps> =
                     step="1"
                     value={weightOz}
                     onChange={(e) => setWeightOz(e.target.value)}
-                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white font-semibold text-base focus:outline-none focus:ring-2 focus:ring-[#c2410c]"
+                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white font-semibold text-base focus:outline-none focus:ring-2 focus:ring-[#02838d]"
                   />
                 </div>
                 <span className="block text-xs text-slate-500 dark:text-slate-400 mt-1 col-span-2">
@@ -266,11 +266,11 @@ export const BabyWeightPercentilePage: React.FC<BabyWeightPercentilePageProps> =
           </div>
 
           <div className="lg:col-span-7 space-y-4">
-            <div className="p-5 rounded-2xl bg-orange-50/80 dark:bg-orange-950/40 border border-orange-200 dark:border-orange-800 space-y-1.5">
-              <span className="text-xs font-semibold text-[#c2410c] dark:text-orange-300">
+            <div className="p-5 rounded-2xl bg-teal-50/80 dark:bg-teal-950/40 border border-teal-200 dark:border-teal-800 space-y-1.5">
+              <span className="text-xs font-semibold text-[#02838d] dark:text-teal-300">
                 Weight Percentile for Age
               </span>
-              <div className="text-4xl sm:text-5xl font-semibold text-[#c2410c] dark:text-orange-300 tabular-nums">
+              <div className="text-4xl sm:text-5xl font-semibold text-[#02838d] dark:text-teal-300 tabular-nums">
                 {percentileRounded}
                 <span className="text-2xl sm:text-3xl">th percentile</span>
               </div>
@@ -351,7 +351,7 @@ export const BabyWeightPercentilePage: React.FC<BabyWeightPercentilePageProps> =
             <a
               href="/calculators/newborn-weight-loss/"
               onClick={(e) => handleLinkClick(e, '/calculators/newborn-weight-loss/')}
-              className="text-[#c2410c] dark:text-orange-400 font-semibold hover:underline"
+              className="text-[#02838d] dark:text-teal-400 font-semibold hover:underline"
             >
               newborn weight loss calculator
             </a>{' '}
@@ -359,7 +359,7 @@ export const BabyWeightPercentilePage: React.FC<BabyWeightPercentilePageProps> =
             <a
               href="/calculators/baby-weight-loss/"
               onClick={(e) => handleLinkClick(e, '/calculators/baby-weight-loss/')}
-              className="text-[#c2410c] dark:text-orange-400 font-semibold hover:underline"
+              className="text-[#02838d] dark:text-teal-400 font-semibold hover:underline"
             >
               baby weight loss calculator
             </a>{' '}
@@ -367,7 +367,7 @@ export const BabyWeightPercentilePage: React.FC<BabyWeightPercentilePageProps> =
             <a
               href="/calculators/infant-weight-loss/"
               onClick={(e) => handleLinkClick(e, '/calculators/infant-weight-loss/')}
-              className="text-[#c2410c] dark:text-orange-400 font-semibold hover:underline"
+              className="text-[#02838d] dark:text-teal-400 font-semibold hover:underline"
             >
               infant weight loss calculator
             </a>{' '}
@@ -411,7 +411,7 @@ export const BabyWeightPercentilePage: React.FC<BabyWeightPercentilePageProps> =
       <section className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5">
         <div className="border-b border-slate-100 dark:border-slate-800 pb-4">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-[#c2410c] text-white flex items-center justify-center font-semibold shrink-0">
+            <div className="w-10 h-10 rounded-xl bg-[#02838d] text-white flex items-center justify-center font-semibold shrink-0">
               <Table className="w-5 h-5" />
             </div>
             <div>
@@ -488,7 +488,7 @@ export const BabyWeightPercentilePage: React.FC<BabyWeightPercentilePageProps> =
       {/* FAQ */}
       <section className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5">
         <div className="flex items-center gap-3 border-b border-slate-100 dark:border-slate-800 pb-4">
-          <div className="w-10 h-10 rounded-xl bg-[#c2410c] text-white flex items-center justify-center font-semibold shrink-0">
+          <div className="w-10 h-10 rounded-xl bg-[#02838d] text-white flex items-center justify-center font-semibold shrink-0">
             <HelpCircle className="w-5 h-5" />
           </div>
           <div>
@@ -516,7 +516,7 @@ export const BabyWeightPercentilePage: React.FC<BabyWeightPercentilePageProps> =
                   className="w-full p-4 sm:p-5 text-left flex items-start justify-between gap-3 hover:bg-slate-100/70 dark:hover:bg-slate-800 transition-colors cursor-pointer"
                 >
                   <div>
-                    <span className="text-[11px] font-semibold text-[#c2410c] dark:text-orange-400 block">
+                    <span className="text-[11px] font-semibold text-[#02838d] dark:text-teal-400 block">
                       {item.topic}
                     </span>
                     <h3 className="text-sm sm:text-base font-semibold text-slate-900 dark:text-white mt-0.5">
@@ -541,7 +541,7 @@ export const BabyWeightPercentilePage: React.FC<BabyWeightPercentilePageProps> =
       {/* Source and disclaimer */}
       <section className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
         <div className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-xl bg-[#c2410c] text-white flex items-center justify-center font-semibold shrink-0">
+          <div className="w-10 h-10 rounded-xl bg-[#02838d] text-white flex items-center justify-center font-semibold shrink-0">
             <Calculator className="w-5 h-5" />
           </div>
           <h2 className="text-lg sm:text-2xl font-semibold text-slate-900 dark:text-white">Source</h2>
@@ -553,7 +553,7 @@ export const BabyWeightPercentilePage: React.FC<BabyWeightPercentilePageProps> =
             href="https://www.cdc.gov/growthcharts/"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-[#c2410c] dark:text-orange-400 font-semibold hover:underline"
+            className="text-[#02838d] dark:text-teal-400 font-semibold hover:underline"
           >
             CDC growth charts
           </a>{' '}
@@ -572,7 +572,7 @@ export const BabyWeightPercentilePage: React.FC<BabyWeightPercentilePageProps> =
           <a
             href="/calculators/newborn-weight-loss/"
             onClick={(e) => handleLinkClick(e, '/calculators/newborn-weight-loss/')}
-            className="inline-flex items-center gap-1 text-[#c2410c] dark:text-orange-400 hover:underline"
+            className="inline-flex items-center gap-1 text-[#02838d] dark:text-teal-400 hover:underline"
           >
             <span>Newborn Weight Loss Calculator</span>
             <ArrowRight className="w-3.5 h-3.5" />
@@ -580,7 +580,7 @@ export const BabyWeightPercentilePage: React.FC<BabyWeightPercentilePageProps> =
           <a
             href="/calculators/baby-weight-loss/"
             onClick={(e) => handleLinkClick(e, '/calculators/baby-weight-loss/')}
-            className="inline-flex items-center gap-1 text-[#c2410c] dark:text-orange-400 hover:underline"
+            className="inline-flex items-center gap-1 text-[#02838d] dark:text-teal-400 hover:underline"
           >
             <span>Baby Weight Loss Calculator</span>
             <ArrowRight className="w-3.5 h-3.5" />
@@ -588,7 +588,7 @@ export const BabyWeightPercentilePage: React.FC<BabyWeightPercentilePageProps> =
           <a
             href="/calculators/infant-weight-loss/"
             onClick={(e) => handleLinkClick(e, '/calculators/infant-weight-loss/')}
-            className="inline-flex items-center gap-1 text-[#c2410c] dark:text-orange-400 hover:underline"
+            className="inline-flex items-center gap-1 text-[#02838d] dark:text-teal-400 hover:underline"
           >
             <span>Infant Weight Loss Calculator</span>
             <ArrowRight className="w-3.5 h-3.5" />
@@ -596,7 +596,7 @@ export const BabyWeightPercentilePage: React.FC<BabyWeightPercentilePageProps> =
           <a
             href="/calculators/bmi/"
             onClick={(e) => handleLinkClick(e, '/calculators/bmi/')}
-            className="inline-flex items-center gap-1 text-[#c2410c] dark:text-orange-400 hover:underline"
+            className="inline-flex items-center gap-1 text-[#02838d] dark:text-teal-400 hover:underline"
           >
             <span>BMI Calculator</span>
             <ArrowRight className="w-3.5 h-3.5" />

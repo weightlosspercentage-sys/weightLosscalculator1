@@ -4,16 +4,27 @@
 
 @layer base {
   :root {
-    --surface-canvas: #faf9f7;
-    --surface-card: #ffffff;
-    --surface-subtle: #f3f1ed;
-    --border-default: #e5e1d8;
-    --border-subtle: #edeae3;
-    --ink-primary: #1c1917;
-    --ink-secondary: #57534e;
-    --ink-muted: #78716c;
-    --accent-terracotta: #c2410c;
-    --accent-terracotta-hover: #9a3412;
+    /* Brand palette (2026-12-05): teal primary, black surfaces, white canvas. */
+    --color-primary: #02838d;
+    --color-secondary: #08565c;
+    --color-bg: #ffffff;
+    --color-bg-secondary: #000000;
+    --color-text: #231f20;
+    --color-text-secondary: #666666;
+    /* Text on black surfaces: white 21:1, muted #d4d4d4 14.2:1. */
+    --color-on-dark: #ffffff;
+    --color-on-dark-secondary: #d4d4d4;
+    /* Legacy token names, remapped to the new palette. */
+    --surface-canvas: #ffffff;
+    --surface-card: #000000;
+    --surface-subtle: #f5f5f5;
+    --border-default: #e5e5e5;
+    --border-subtle: #eeeeee;
+    --ink-primary: #231f20;
+    --ink-secondary: #666666;
+    --ink-muted: #666666;
+    --accent-terracotta: #02838d;
+    --accent-terracotta-hover: #08565c;
   }
 
   html {
@@ -26,16 +37,17 @@
 
   html.dark {
     color-scheme: dark;
-    --surface-canvas: #141210;
-    --surface-card: #1c1917;
-    --surface-subtle: #25221f;
-    --border-default: #332f2b;
-    --border-subtle: #2a2623;
-    --ink-primary: #f5f3ef;
-    --ink-secondary: #b5afa6;
-    --ink-muted: #8c857d;
-    --accent-terracotta: #ea580c;
-    --accent-terracotta-hover: #c2410c;
+    --surface-canvas: #000000;
+    --surface-card: #231f20;
+    --surface-subtle: #262626;
+    --border-default: #333333;
+    --border-subtle: #262626;
+    --ink-primary: #ffffff;
+    --ink-secondary: #d4d4d4;
+    --ink-muted: #a3a3a3;
+    /* Dark-mode accent is the lighter teal: #02838d on near-black is only 4.1:1, #2dd4bf is 10:1. */
+    --accent-terracotta: #2dd4bf;
+    --accent-terracotta-hover: #02838d;
   }
 
   body {
@@ -71,4 +83,85 @@
 .cv-auto {
   content-visibility: auto;
   contain-intrinsic-size: 1px 520px;
+}
+
+/* Black card sections (palette role: --color-bg-secondary #000000 for cards/surfaces).
+   Unlayered on purpose: unlayered author CSS beats Tailwind's layered utilities,
+   so text inside a black card is light by construction, whatever utility classes
+   the markup carries. Exceptions below preserve teal accents, links, muted
+   hierarchy, form controls and semantic (status) colours. Attribute selectors use
+   exact-token matching ([class~=...]) so dark:-only classes are not restyled in
+   light mode (dark:text-teal-400 is a different token from text-teal-400). */
+.wlp-dark-section {
+  background-color: #000000;
+  color: #ffffff;
+}
+.wlp-dark-section :is(h1, h2, h3, h4, h5, h6, p, li, span, strong, em, small, td, th, div, label) {
+  color: #ffffff;
+}
+/* Muted text on black keeps its hierarchy at #d4d4d4 (14.2:1) instead of pure white. */
+.wlp-dark-section :is(
+  [class~="text-slate-400"], [class~="text-slate-500"], [class~="text-slate-600"],
+  [class~="text-stone-400"], [class~="text-stone-500"], [class~="text-stone-600"],
+  [class~="text-[#666666]"]
+) {
+  color: #d4d4d4;
+}
+/* Primary text classes that would render dark on black. */
+.wlp-dark-section :is(
+  [class~="text-slate-700"], [class~="text-slate-800"], [class~="text-slate-900"],
+  [class~="text-stone-700"], [class~="text-stone-800"], [class~="text-stone-900"],
+  [class~="text-[#231f20]"], [class~="text-[#000000]"]
+) {
+  color: #ffffff;
+}
+/* Teal accents and links stay teal on black (#02838d on #000000 is 4.6:1). */
+.wlp-dark-section a,
+.wlp-dark-section a *,
+.wlp-dark-section [class~="text-[#02838d]"],
+.wlp-dark-section [class~="text-teal-500"],
+.wlp-dark-section [class~="text-teal-600"],
+.wlp-dark-section [class~="text-teal-700"],
+.wlp-dark-section [class~="text-teal-800"],
+.wlp-dark-section [class~="text-teal-900"] {
+  color: #02838d;
+}
+/* Semantic status colours use their light (400) shade on black so they stay
+   legible: emerald-400 8.5:1, rose-400 6.5:1, amber-400 10:1. */
+.wlp-dark-section :is(
+  [class~="text-emerald-600"], [class~="text-emerald-700"], [class~="text-emerald-800"],
+  [class~="text-emerald-900"], [class~="text-emerald-950"]
+) {
+  color: #34d399;
+}
+.wlp-dark-section :is(
+  [class~="text-rose-700"], [class~="text-rose-800"], [class~="text-rose-900"],
+  [class~="text-[#b91c1c]"]
+) {
+  color: #fb7185;
+}
+.wlp-dark-section :is(
+  [class~="text-amber-700"], [class~="text-amber-800"], [class~="text-amber-900"],
+  [class~="text-amber-950"]
+) {
+  color: #fbbf24;
+}
+/* Light inset panels inside a black card blend into the card (their borders keep
+   the separation); buttons/tabs are excluded so the active tab stays a light pill. */
+.wlp-dark-section :is(.bg-white, .bg-slate-50, .bg-slate-100):not(button) {
+  background-color: #000000;
+}
+.wlp-dark-section :is([class*="bg-slate-50/"], [class*="bg-slate-100/"]):not(button) {
+  background-color: #000000;
+}
+.wlp-dark-section thead {
+  background-color: #000000;
+}
+/* Form controls inside a black card: white text, light placeholder. */
+.wlp-dark-section :is(input, select, textarea) {
+  color: #ffffff;
+}
+.wlp-dark-section input::placeholder,
+.wlp-dark-section textarea::placeholder {
+  color: #a3a3a3;
 }

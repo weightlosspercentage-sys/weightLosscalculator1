@@ -446,7 +446,7 @@ for (const loc of locMatches) {
 
   if (routePath.endsWith('/blog/fat-loss-vs-weight-loss/')) {
     preRenderedSectionHtml = `
-        <article id="blog-article-fat-loss-vs-weight-loss" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
+        <article id="blog-article-fat-loss-vs-weight-loss" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-bg-secondary); color: var(--cp-on-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
           <h2>Fat Loss vs Weight Loss: Why Scale Weight and Body Fat Percentage Are Two Different Numbers</h2>
           <p>Weight loss is a reduction in total body mass measured on a scale, whereas fat loss is a specific reduction in adipose fat tissue relative to lean mass.</p>
           <h3>1. What Scale Weight Includes: Water, Glycogen, Muscle, and Fat</h3>
@@ -462,7 +462,7 @@ for (const loc of locMatches) {
         </article>`;
   } else if (routePath.endsWith('/blog/weight-tracking-guide/')) {
     preRenderedSectionHtml = `
-        <article id="blog-article-weight-tracking-guide" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
+        <article id="blog-article-weight-tracking-guide" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-bg-secondary); color: var(--cp-on-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
           <h2>Weight Tracking Guide: How to Weigh Yourself Correctly and Read the Weekly Trend</h2>
           <p>Accurate weight tracking requires weighing yourself under identical morning conditions, logging the daily reading, and comparing 7-day weekly averages rather than single-day numbers.</p>
           <h3>1. Standardized Morning Weigh-In Protocol: Same Time, Same Conditions</h3>
@@ -476,7 +476,7 @@ for (const loc of locMatches) {
         </article>`;
   } else if (isRootHome || routePath.endsWith('/calculators/weight-loss/')) {
     preRenderedSectionHtml = `
-        <section id="percentage" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
+        <section id="percentage" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-bg-secondary); color: var(--cp-on-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
           <h2>Weight Loss Percentage Calculator</h2>
           <p>Weight loss percentage is a metric that expresses weight lost as a proportion of starting weight. The formula divides weight lost by starting weight and multiplies by 100. A 200-pound person who loses 15 pounds has lost 7.5 percent. Doctors and clinical researchers use this metric because it normalises progress across body sizes.</p>
           <h3>How the calculation works</h3>
@@ -538,7 +538,7 @@ for (const loc of locMatches) {
       '<h1 class="cp-h1">How Much Weight Have I Lost?</h1>'
     );
     preRenderedSectionHtml = `
-        <article id="blog-article-how-much-weight-have-i-lost" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
+        <article id="blog-article-how-much-weight-have-i-lost" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-bg-secondary); color: var(--cp-on-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
           <h2>How Much Weight Have I Lost?</h2>
           <p>How much weight you have lost is one number: the percentage of your starting weight that is gone. Enter your starting weight and current weight in <a href="/">the weight loss percentage calculator</a> to see your total weight loss as both a percentage and a pound or kilogram total.</p>
           <p>When you ask how much weight have I lost, how much weight did I lose, or how much have I lost in weight, two numbers answer the question together. First, total pounds or kilograms lost measures the raw mass removed from the scale. Second, weight loss percentage expresses that loss as a share of your starting body weight. Whether you need a free how much weight have I lost calculator or a how many lbs have I lost calculator, the formula below computes both figures.</p>
@@ -616,7 +616,7 @@ for (const loc of locMatches) {
         </article>`;
   } else if (isRootHome || routePath.endsWith('/calculators/weight-loss/')) {
     preRenderedSectionHtml = `
-        <section id="percentage" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
+        <section id="percentage" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-bg-secondary); color: var(--cp-on-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
           <h2>Weight Loss Percentage Calculator</h2>
           <p>Weight loss percentage is a metric that expresses weight lost as a proportion of starting weight. The formula divides weight lost by starting weight and multiplies by 100. A 200-pound person who loses 15 pounds has lost 7.5 percent. Doctors and clinical researchers use this metric because it normalises progress across body sizes.</p>
           <h3>How the calculation works</h3>
@@ -670,7 +670,7 @@ for (const loc of locMatches) {
         </section>`;
   } else if (routePath.endsWith('/calculators/newborn-weight-loss/') || routePath.endsWith('/calculators/infant-weight-loss/')) {
     preRenderedSectionHtml = `
-        <section id="newborn" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
+        <section id="newborn" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-bg-secondary); color: var(--cp-on-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
           <h2>Newborn Weight Loss Calculator</h2>
           <p>A newborn weight loss calculator is a functional tool that measures an infant's weight change as a percentage of birth weight in the first days of life. It accepts two inputs: birth weight and current weight. It returns one value: the percentage lost.</p>
           <p>Reviewed by Dr. Rekha Kumar, M.D., M.S. Verified against AAP and WHO guidelines. Last updated December 2026.</p>
@@ -823,7 +823,7 @@ for (const loc of locMatches) {
         </section>`;
   } else if (routePath.endsWith('/calculators/baby-weight-loss/')) {
     preRenderedSectionHtml = `
-        <section id="baby" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
+        <section id="baby" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-bg-secondary); color: var(--cp-on-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
           <h2>Baby Weight Loss Percentage Calculator</h2>
           <p>A baby weight loss percentage calculator is a functional tool that converts weight change into a percentage of birth weight. The metric is ((birth weight minus current weight) divided by birth weight) times 100. It standardizes tracking from birth through the first month.</p>
           <h3>What the tool computes</h3>
@@ -873,7 +873,7 @@ for (const loc of locMatches) {
         </section>`;
   } else if (routePath.endsWith('/calculators/bmr/')) {
     preRenderedSectionHtml = `
-        <section id="bmr" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
+        <section id="bmr" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-bg-secondary); color: var(--cp-on-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
           <h2>BMR Calculator: Basal Metabolic Rate &amp; Resting Calories</h2>
           <p>A basal metabolic rate calculator estimates the minimum calories your body needs at complete rest. BMR is the energy cost of breathing, circulation, cellular maintenance and temperature regulation. This tool computes it with the Mifflin-St Jeor equation, the most widely validated published formula.</p>
           <h3>What this calculator computes</h3>
@@ -955,7 +955,7 @@ for (const loc of locMatches) {
         </section>`;
   } else if (routePath.endsWith('/restaurants/subway/')) {
     preRenderedSectionHtml = `
-        <section id="subway" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
+        <section id="subway" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-bg-secondary); color: var(--cp-on-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
           <h2>Subway Nutrition Calculator &amp; Calorie Counter (2026 Menu)</h2>
           <p>A Subway calorie calculator is a sandwich-builder tool that sums the calories, protein, carbohydrates, fat and sodium of one custom Subway sandwich. It takes the 6-inch or Footlong base, the bread, the protein, the cheese, the vegetables and the sauce, and returns the meal totals.</p>
           <h3>Build the sandwich, read the totals</h3>
@@ -1003,7 +1003,7 @@ for (const loc of locMatches) {
         </section>`;
   } else if (routePath.endsWith('/calculators/biggest-loser/')) {
     preRenderedSectionHtml = `
-        <section id="biggest-loser" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
+        <section id="biggest-loser" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-bg-secondary); color: var(--cp-on-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
           <h2>Biggest Loser Weight Loss Calculator</h2>
           <p>The Biggest Loser weight loss calculator computes your loss as a percentage of starting weight with the same ranking formula the show used. Enter starting weight and current weight. The tool returns one percentage. A 300-lb contestant who loses 30 lbs ties a 150-lb contestant who loses 15 lbs at 10.0%.</p>
           <h3>How the Biggest Loser formula works</h3>
@@ -1051,7 +1051,7 @@ for (const loc of locMatches) {
         </section>`;
   } else if (routePath.endsWith('/calculators/baby-weight-percentile/')) {
     preRenderedSectionHtml = `
-        <section id="baby-weight-percentile" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
+        <section id="baby-weight-percentile" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-bg-secondary); color: var(--cp-on-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
           <h2>Baby Weight Percentile Calculator: WHO &amp; CDC Growth Chart (0-60 Months)</h2>
           <p>A baby weight percentile calculator is a growth chart tool that converts a baby&apos;s weight and age into a percentile for that age and sex. It uses the WHO Child Growth Standards from birth to 24 months and the CDC 2000 Growth Charts from 24 to 60 months. Enter the baby&apos;s sex, age in months, and weight to see the percentile, the z-score, and the 3rd, 50th, and 97th percentile weights for that age and sex.</p>
           <h3>What a baby weight percentile means</h3>
@@ -1094,7 +1094,7 @@ for (const loc of locMatches) {
         </section>`;
   } else if (routePath.endsWith('/calculators/bmi/')) {
     preRenderedSectionHtml = `
-        <section id="bmi-calculator-page" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
+        <section id="bmi-calculator-page" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-bg-secondary); color: var(--cp-on-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
           <h2>BMI calculator: metric (kg/cm), imperial (lb/in), and reverse BMI</h2>
           <p>Body Mass Index (BMI) divides body weight in kilograms by height in metres squared (<code>BMI = kg ÷ m²</code>, or <code>703 × lb ÷ in²</code>) to classify adult weight into four World Health Organization screening categories.</p>
           <table>
@@ -1135,7 +1135,7 @@ for (const loc of locMatches) {
         </section>`;
   } else if (routePath.endsWith('/calculators/bmi-chart/')) {
     preRenderedSectionHtml = `
-        <section id="bmi-chart-page" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
+        <section id="bmi-chart-page" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-bg-secondary); color: var(--cp-on-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
           <h2>BMI chart for women and men by height and weight</h2>
           <p>A BMI chart maps adult height against body weight so you can look up your World Health Organization BMI category without manual math. Both adult women and adult men aged 20 and older use the same cutoffs: Underweight below 18.5, Normal 18.5 to 24.9, Overweight 25.0 to 29.9, and Obese 30.0 and above.</p>
           <table>
@@ -1155,7 +1155,7 @@ for (const loc of locMatches) {
         </section>`;
   } else if (routePath.endsWith('/calculators/ideal-weight/')) {
     preRenderedSectionHtml = `
-        <section id="ideal-weight-page" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
+        <section id="ideal-weight-page" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-bg-secondary); color: var(--cp-on-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
           <h2>Ideal weight by height: healthy range and reference table</h2>
           <p>An ideal weight by height calculator computes the healthy adult weight range matching a normal BMI of 18.5 to 24.9 for your exact stature in inches or centimetres, using minimum weight = 18.5 × height(m)² and maximum weight = 24.9 × height(m)².</p>
           <table>
@@ -1173,7 +1173,7 @@ for (const loc of locMatches) {
         </section>`;
   } else if (routePath.endsWith('/calculators/tdee/')) {
     preRenderedSectionHtml = `
-        <section id="tdee" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
+        <section id="tdee" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-bg-secondary); color: var(--cp-on-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
           <h2>TDEE calculator: total daily energy expenditure</h2>
           <p>Total Daily Energy Expenditure (TDEE) measures the total calories your body burns in 24 hours. TDEE equals your resting Basal Metabolic Rate (BMR) from the Mifflin-St Jeor equation multiplied by your physical activity factor (1.2 to 1.9).</p>
           <table>
@@ -1192,7 +1192,7 @@ for (const loc of locMatches) {
         </section>`;
   } else if (routePath.endsWith('/calculators/calorie-deficit/')) {
     preRenderedSectionHtml = `
-        <section id="calorie-deficit" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
+        <section id="calorie-deficit" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-bg-secondary); color: var(--cp-on-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
           <h2>Calorie deficit calculator and 12-week weight loss projection</h2>
           <p>A calorie deficit occurs when daily calorie intake stays below your Total Daily Energy Expenditure (TDEE). Because one pound of adipose fat stores roughly 3,500 kcal, a daily deficit of 500 kcal yields approximately 1 lb (0.45 kg) of weight loss per week.</p>
           <table>
@@ -1210,7 +1210,7 @@ for (const loc of locMatches) {
         </section>`;
   } else if (routePath.endsWith('/calculators/bariatric-surgery-weight-loss/')) {
     preRenderedSectionHtml = `
-        <section id="bariatric-calculator" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
+        <section id="bariatric-calculator" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-bg-secondary); color: var(--cp-on-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
           <h2>Bariatric surgery weight loss calculator: gastric sleeve and gastric bypass projections</h2>
           <p>This bariatric surgery weight loss calculator projects month-by-month post-op weight loss after gastric sleeve and gastric bypass surgery across months 1, 3, 6, 12, and 18. Bariatric surgical programs report two standardized metrics: Percentage of Excess Weight Loss (<code>%EWL = Weight Lost ÷ (Starting Weight − Ideal Weight) × 100</code>) and Percentage of Total Body Weight Loss (<code>%TBWL</code>).</p>
           <h3>Gastric sleeve vs gastric bypass post-op weight loss benchmarks</h3>

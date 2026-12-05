@@ -37,13 +37,13 @@ export function calculateBmi(weightKg: number, heightMeters: number): number {
 }
 
 export function getBmiCategory(bmi: number): { label: string; color: string; desc: string } {
-  if (bmi <= 0) return { label: 'Unknown', color: 'text-[#78716c]', desc: 'No data' };
-  if (bmi < 18.5) return { label: 'Underweight', color: 'text-[#57534e]', desc: 'Below recommended healthy range' };
-  if (bmi < 25.0) return { label: 'Normal weight', color: 'text-[#1c1917] dark:text-[#f5f3ef]', desc: 'Within standard reference range' };
-  if (bmi < 30.0) return { label: 'Overweight', color: 'text-[#57534e]', desc: 'Above standard reference range' };
-  if (bmi < 35.0) return { label: 'Obese (Class I)', color: 'text-[#44403c]', desc: 'Moderate health risk' };
-  if (bmi < 40.0) return { label: 'Obese (Class II)', color: 'text-[#44403c]', desc: 'Elevated health risk' };
-  return { label: 'Obese (Class III)', color: 'text-[#1c1917] dark:text-[#f5f3ef]', desc: 'High health risk' };
+  if (bmi <= 0) return { label: 'Unknown', color: 'text-[#666666]', desc: 'No data' };
+  if (bmi < 18.5) return { label: 'Underweight', color: 'text-[#666666]', desc: 'Below recommended healthy range' };
+  if (bmi < 25.0) return { label: 'Normal weight', color: 'text-[#231f20] dark:text-[#ffffff]', desc: 'Within standard reference range' };
+  if (bmi < 30.0) return { label: 'Overweight', color: 'text-[#666666]', desc: 'Above standard reference range' };
+  if (bmi < 35.0) return { label: 'Obese (Class I)', color: 'text-[#231f20]', desc: 'Moderate health risk' };
+  if (bmi < 40.0) return { label: 'Obese (Class II)', color: 'text-[#231f20]', desc: 'Elevated health risk' };
+  return { label: 'Obese (Class III)', color: 'text-[#231f20] dark:text-[#ffffff]', desc: 'High health risk' };
 }
 
 export function getHeightInMeters(height: HeightData): number {

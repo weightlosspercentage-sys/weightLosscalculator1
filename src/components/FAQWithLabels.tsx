@@ -15,14 +15,14 @@ export const FAQWithLabels: React.FC<FAQWithLabelsProps> = ({ locale = 'en' }) =
   const localizedFaqs = locale === 'en' ? FAQ_DATA : t.faqs && t.faqs.length > 0 ? t.faqs : FAQ_DATA;
 
   return (
-    <section id="faq-section" className="w-full bg-white dark:bg-[#1c1917] rounded-2xl p-4 sm:p-8 border border-[#e5e1d8] dark:border-[#332f2b] space-y-6 scroll-mt-20 transition-colors duration-200">
-      <div className="flex items-start gap-3 border-b border-[#edeae3] dark:border-[#2a2623] pb-4">
-        <HelpCircle className="w-4 h-4 mt-1.5 text-[#57534e] dark:text-[#b5afa6] shrink-0" strokeWidth={1.75} />
+    <section id="faq-section" className="w-full bg-white dark:bg-[#231f20] rounded-2xl p-4 sm:p-8 border border-[#e5e5e5] dark:border-[#333333] space-y-6 scroll-mt-20 transition-colors duration-200">
+      <div className="flex items-start gap-3 border-b border-[#eeeeee] dark:border-[#262626] pb-4">
+        <HelpCircle className="w-4 h-4 mt-1.5 text-[#666666] dark:text-[#d4d4d4] shrink-0" strokeWidth={1.75} />
         <div>
-          <h2 className="text-lg sm:text-2xl font-semibold text-[#1c1917] dark:text-[#f5f3ef] tracking-tight">
+          <h2 className="text-lg sm:text-2xl font-semibold text-[#231f20] dark:text-[#ffffff] tracking-tight">
             {t.faqTitle}
           </h2>
-          <p className="text-xs sm:text-sm text-[#57534e] dark:text-[#b5afa6] mt-1">
+          <p className="text-xs sm:text-sm text-[#666666] dark:text-[#d4d4d4] mt-1">
             {t.faqSubtitle}
           </p>
         </div>
@@ -34,25 +34,25 @@ export const FAQWithLabels: React.FC<FAQWithLabelsProps> = ({ locale = 'en' }) =
           return (
             <div
               key={index}
-              className="border border-[#e5e1d8] dark:border-[#332f2b] rounded-xl overflow-hidden transition-colors duration-150 bg-white dark:bg-[#1c1917]"
+              className="border border-[#e5e5e5] dark:border-[#333333] rounded-xl overflow-hidden transition-colors duration-150 bg-white dark:bg-[#231f20]"
             >
               <button
                 type="button"
                 onClick={() => setOpenIndex(isOpen ? null : index)}
-                className="w-full min-h-[56px] p-4 text-left flex items-start justify-between gap-4 hover:bg-[#faf9f7] dark:hover:bg-[#25221f] transition-colors duration-150 cursor-pointer"
+                className="w-full min-h-[56px] p-4 text-left flex items-start justify-between gap-4 hover:bg-[#ffffff] dark:hover:bg-[#231f20] transition-colors duration-150 cursor-pointer"
                 aria-expanded={isOpen}
               >
                 <div className="space-y-1">
-                  <span className="text-xs font-normal text-[#78716c] dark:text-[#8c857d] block">
+                  <span className="text-xs font-normal text-[#666666] dark:text-[#a3a3a3] block">
                     {item.topic}
                   </span>
-                  <h3 className="text-sm sm:text-base font-medium text-[#1c1917] dark:text-[#f5f3ef] leading-snug">
+                  <h3 className="text-sm sm:text-base font-medium text-[#231f20] dark:text-[#ffffff] leading-snug">
                     {item.question}
                   </h3>
                 </div>
-                <div className="w-8 h-8 rounded-lg flex items-center justify-center text-[#78716c] dark:text-[#8c857d] shrink-0">
+                <div className="w-8 h-8 rounded-lg flex items-center justify-center text-[#666666] dark:text-[#a3a3a3] shrink-0">
                   {isOpen ? (
-                    <ChevronUp className="w-4 h-4 text-[#1c1917] dark:text-[#f5f3ef]" strokeWidth={1.75} />
+                    <ChevronUp className="w-4 h-4 text-[#231f20] dark:text-[#ffffff]" strokeWidth={1.75} />
                   ) : (
                     <ChevronDown className="w-4 h-4" strokeWidth={1.75} />
                   )}
@@ -60,7 +60,7 @@ export const FAQWithLabels: React.FC<FAQWithLabelsProps> = ({ locale = 'en' }) =
               </button>
 
               {isOpen && (
-                <div className="px-4 pb-4 pt-0 text-xs sm:text-sm text-[#57534e] dark:text-[#b5afa6] leading-relaxed border-t border-[#edeae3] dark:border-[#2a2623] bg-[#faf9f7] dark:bg-[#141210]">
+                <div className="px-4 pb-4 pt-0 text-xs sm:text-sm text-[#666666] dark:text-[#d4d4d4] leading-relaxed border-t border-[#eeeeee] dark:border-[#262626] bg-[#ffffff] dark:bg-[#000000]">
                   <p className="pt-3">{item.answer}</p>
                 </div>
               )}

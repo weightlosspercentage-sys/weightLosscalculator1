@@ -34,7 +34,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             onClick={() => setActiveTab('calculator')}
             className="flex items-center gap-3 cursor-pointer group"
           >
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-emerald-600 to-teal-500 flex items-center justify-center text-white shadow-sm shadow-emerald-200 group-hover:scale-105 transition-transform">
+            <div className="w-10 h-10 rounded-xl bg-[#02838d] flex items-center justify-center text-white shadow-sm shadow-teal-200 group-hover:scale-105 transition-transform">
               <TrendingDown className="w-5 h-5" />
             </div>
             <div>

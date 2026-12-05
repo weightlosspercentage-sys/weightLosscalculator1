@@ -24,7 +24,7 @@ function getAdultBmiCategoryInfo(bmi: number): {
     return {
       category: 'Underweight',
       rangeText: 'Below 18.5',
-      badgeClass: 'bg-sky-100 text-sky-800 dark:bg-sky-950/80 dark:text-sky-300 border-sky-300 dark:border-sky-800',
+      badgeClass: 'bg-teal-100 text-teal-800 dark:bg-teal-950/80 dark:text-teal-300 border-teal-300 dark:border-teal-800',
       interpretation:
         'A BMI below 18.5 is classified as Underweight for adults. A healthcare provider can evaluate calorie intake, nutrient absorption, and lean muscle mass.'
     };
@@ -199,10 +199,10 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
       {/* Topical Cluster Switcher Bar */}
       <nav
         aria-label="BMI and Ideal Weight Calculators Navigation"
-        className="flex flex-wrap items-center justify-between gap-2 bg-white dark:bg-slate-900 p-3 sm:p-4 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-xs"
+        className="flex flex-wrap items-center justify-between gap-2 bg-black dark:bg-black wlp-dark-section p-3 sm:p-4 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-xs"
       >
         <div className="flex items-center gap-2 text-xs font-semibold text-slate-500 dark:text-slate-400">
-          <Scale className="w-4 h-4 text-[#7334fd] dark:text-indigo-400" />
+          <Scale className="w-4 h-4 text-[#02838d] dark:text-teal-400" />
           <span>BMI &amp; Healthy Weight Suite:</span>
         </div>
         <div className="flex flex-wrap items-center gap-2 text-xs font-bold">
@@ -212,8 +212,8 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
             aria-current={activeRoute === '/calculators/bmi/' ? 'page' : undefined}
             className={`px-3 py-1.5 rounded-xl border transition-all ${
               activeRoute === '/calculators/bmi/'
-                ? 'bg-[#7334fd] text-white border-[#7334fd] shadow-2xs'
-                : 'bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-slate-700 hover:border-[#7334fd]'
+                ? 'bg-[#02838d] text-white border-[#02838d] shadow-2xs'
+                : 'bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-slate-700 hover:border-[#02838d]'
             }`}
           >
             BMI Calculator
@@ -224,8 +224,8 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
             aria-current={activeRoute === '/calculators/bmi-chart/' ? 'page' : undefined}
             className={`px-3 py-1.5 rounded-xl border transition-all ${
               activeRoute === '/calculators/bmi-chart/'
-                ? 'bg-[#7334fd] text-white border-[#7334fd] shadow-2xs'
-                : 'bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-slate-700 hover:border-[#7334fd]'
+                ? 'bg-[#02838d] text-white border-[#02838d] shadow-2xs'
+                : 'bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-slate-700 hover:border-[#02838d]'
             }`}
           >
             BMI Chart (Women &amp; Men)
@@ -236,8 +236,8 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
             aria-current={activeRoute === '/calculators/ideal-weight/' ? 'page' : undefined}
             className={`px-3 py-1.5 rounded-xl border transition-all ${
               activeRoute === '/calculators/ideal-weight/'
-                ? 'bg-[#7334fd] text-white border-[#7334fd] shadow-2xs'
-                : 'bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-slate-700 hover:border-[#7334fd]'
+                ? 'bg-[#02838d] text-white border-[#02838d] shadow-2xs'
+                : 'bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-slate-700 hover:border-[#02838d]'
             }`}
           >
             Ideal Weight by Height
@@ -251,7 +251,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
       {activeRoute === '/calculators/bmi/' && (
         <div id="bmi-calculator-page" className="space-y-8">
           {/* Interactive BMI & Reverse BMI Calculator Card */}
-          <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-8 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6">
+          <div className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-5 sm:p-8 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6">
             <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 dark:border-slate-800 pb-4">
               <div className="flex flex-wrap gap-2">
                 <button
@@ -259,8 +259,8 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                   onClick={() => setCalcMode('standard')}
                   className={`px-3.5 py-2 rounded-xl text-xs font-semibold transition-all cursor-pointer ${
                     calcMode === 'standard'
-                      ? 'bg-[#7334fd] text-white shadow-xs'
-                      : 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-200'
+                      ? 'bg-[#02838d] text-white shadow-xs'
+                      : 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-[#231f20]'
                   }`}
                 >
                   Standard BMI Calculator
@@ -270,8 +270,8 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                   onClick={() => setCalcMode('reverse-weight')}
                   className={`px-3.5 py-2 rounded-xl text-xs font-semibold transition-all cursor-pointer ${
                     calcMode === 'reverse-weight'
-                      ? 'bg-[#ca3500] text-white shadow-xs'
-                      : 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-200'
+                      ? 'bg-[#02838d] text-white shadow-xs'
+                      : 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-[#231f20]'
                   }`}
                 >
                   Reverse BMI: Find Weight (BMI + Height)
@@ -281,8 +281,8 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                   onClick={() => setCalcMode('reverse-height')}
                   className={`px-3.5 py-2 rounded-xl text-xs font-semibold transition-all cursor-pointer ${
                     calcMode === 'reverse-height'
-                      ? 'bg-[#4950fc] text-white shadow-xs'
-                      : 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-200'
+                      ? 'bg-[#02838d] text-white shadow-xs'
+                      : 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-[#231f20]'
                   }`}
                 >
                   Reverse BMI: Find Height (BMI + Weight)
@@ -295,7 +295,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                   onClick={() => setUnitSystem('metric')}
                   className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer ${
                     unitSystem === 'metric'
-                      ? 'bg-white dark:bg-slate-900 text-[#7334fd] dark:text-indigo-300 shadow-2xs'
+                      ? 'bg-white dark:bg-slate-900 text-[#02838d] dark:text-teal-300 shadow-2xs'
                       : 'text-slate-600 dark:text-slate-300'
                   }`}
                 >
@@ -306,7 +306,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                   onClick={() => setUnitSystem('imperial')}
                   className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer ${
                     unitSystem === 'imperial'
-                      ? 'bg-white dark:bg-slate-900 text-[#7334fd] dark:text-indigo-300 shadow-2xs'
+                      ? 'bg-white dark:bg-slate-900 text-[#02838d] dark:text-teal-300 shadow-2xs'
                       : 'text-slate-600 dark:text-slate-300'
                   }`}
                 >
@@ -335,7 +335,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                         step="0.5"
                         value={heightCm}
                         onChange={(e) => setHeightCm(e.target.value)}
-                        className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white font-bold text-base focus:outline-none focus:ring-2 focus:ring-[#7334fd]"
+                        className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white font-bold text-base focus:outline-none focus:ring-2 focus:ring-[#02838d]"
                       />
                     ) : (
                       <div className="space-y-1">
@@ -347,7 +347,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                           step="0.5"
                           value={heightInches}
                           onChange={(e) => setHeightInches(e.target.value)}
-                          className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white font-bold text-base focus:outline-none focus:ring-2 focus:ring-[#7334fd]"
+                          className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white font-bold text-base focus:outline-none focus:ring-2 focus:ring-[#02838d]"
                         />
                         <span className="block text-[11px] text-slate-500 dark:text-slate-400">
                           {formatFeetInches(parseFloat(heightInches) || 67)} ({((parseFloat(heightInches) || 67) * CM_PER_INCH).toFixed(1)} cm)
@@ -374,7 +374,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                         step="0.1"
                         value={weightKg}
                         onChange={(e) => setWeightKg(e.target.value)}
-                        className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white font-bold text-base focus:outline-none focus:ring-2 focus:ring-[#7334fd]"
+                        className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white font-bold text-base focus:outline-none focus:ring-2 focus:ring-[#02838d]"
                       />
                     ) : (
                       <input
@@ -385,7 +385,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                         step="0.5"
                         value={weightLbs}
                         onChange={(e) => setWeightLbs(e.target.value)}
-                        className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white font-bold text-base focus:outline-none focus:ring-2 focus:ring-[#7334fd]"
+                        className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white font-bold text-base focus:outline-none focus:ring-2 focus:ring-[#02838d]"
                       />
                     )}
                   </div>
@@ -407,7 +407,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                       step="0.1"
                       value={targetBmi}
                       onChange={(e) => setTargetBmi(e.target.value)}
-                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white font-bold text-base focus:outline-none focus:ring-2 focus:ring-[#7334fd]"
+                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white font-bold text-base focus:outline-none focus:ring-2 focus:ring-[#02838d]"
                     />
                   </div>
                 )}
@@ -426,7 +426,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                     max="110"
                     value={age}
                     onChange={(e) => setAge(e.target.value)}
-                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white font-bold text-base focus:outline-none focus:ring-2 focus:ring-[#7334fd]"
+                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white font-bold text-base focus:outline-none focus:ring-2 focus:ring-[#02838d]"
                   />
                 </div>
 
@@ -440,7 +440,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                       onClick={() => setGender('female')}
                       className={`py-2.5 px-3 rounded-xl text-xs font-bold border transition-all cursor-pointer ${
                         gender === 'female'
-                          ? 'bg-indigo-50 dark:bg-indigo-950/80 border-[#7334fd] text-[#7334fd] dark:text-indigo-300'
+                          ? 'bg-teal-50 dark:bg-teal-950/80 border-[#02838d] text-[#02838d] dark:text-teal-300'
                           : 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300'
                       }`}
                     >
@@ -451,7 +451,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                       onClick={() => setGender('male')}
                       className={`py-2.5 px-3 rounded-xl text-xs font-bold border transition-all cursor-pointer ${
                         gender === 'male'
-                          ? 'bg-indigo-50 dark:bg-indigo-950/80 border-[#7334fd] text-[#7334fd] dark:text-indigo-300'
+                          ? 'bg-teal-50 dark:bg-teal-950/80 border-[#02838d] text-[#02838d] dark:text-teal-300'
                           : 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300'
                       }`}
                     >
@@ -473,7 +473,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                         {bmiCat.category} ({bmiCat.rangeText})
                       </span>
                     </div>
-                    <div className="text-4xl sm:text-5xl font-semibold text-[#7334fd] dark:text-indigo-400 tabular-nums">
+                    <div className="text-4xl sm:text-5xl font-semibold text-[#02838d] dark:text-teal-400 tabular-nums">
                       {bmiRounded.toFixed(1)}{' '}
                       <span className="text-sm font-bold text-slate-500 dark:text-slate-400">kg/m²</span>
                     </div>
@@ -509,7 +509,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                         {getAdultBmiCategoryInfo(revBmiVal).category}
                       </span>
                     </div>
-                    <div className="text-3xl sm:text-4xl font-semibold text-[#ca3500] dark:text-orange-400 tabular-nums">
+                    <div className="text-3xl sm:text-4xl font-semibold text-[#02838d] dark:text-teal-400 tabular-nums">
                       {unitSystem === 'metric'
                         ? `${revWeightKgFromHeight.toFixed(1)} kg (${revWeightLbsFromHeight.toFixed(1)} lbs)`
                         : `${revWeightLbsFromHeight.toFixed(1)} lbs (${revWeightKgFromHeight.toFixed(1)} kg)`}
@@ -539,7 +539,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                         {getAdultBmiCategoryInfo(revBmiVal).category}
                       </span>
                     </div>
-                    <div className="text-3xl sm:text-4xl font-semibold text-[#4950fc] dark:text-sky-400 tabular-nums">
+                    <div className="text-3xl sm:text-4xl font-semibold text-[#02838d] dark:text-teal-400 tabular-nums">
                       {unitSystem === 'metric'
                         ? `${revHeightCmFromWeight.toFixed(1)} cm (${revHeightInchesFromWeight.toFixed(1)} in)`
                         : `${revHeightInchesFromWeight.toFixed(1)} in / ${formatFeetInches(revHeightInchesFromWeight)} (${revHeightCmFromWeight.toFixed(1)} cm)`}
@@ -557,7 +557,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                 {/* Adult BMI Category Scale Bar */}
                 <div className="pt-2 space-y-1.5">
                   <div className="grid grid-cols-4 gap-1 text-[10px] font-bold text-center">
-                    <div className="p-1.5 rounded-lg bg-sky-100 text-sky-900 dark:bg-sky-950 dark:text-sky-200">
+                    <div className="p-1.5 rounded-lg bg-teal-100 text-teal-900 dark:bg-teal-950 dark:text-teal-200">
                       Underweight
                       <span className="block font-normal">&lt; 18.5</span>
                     </div>
@@ -580,7 +580,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
           </div>
 
           {/* Local CSS/SVG Featured Image Concept with Caption */}
-          <figure className="bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-8 border border-slate-200 dark:border-slate-800 shadow-xs space-y-3">
+          <figure className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-5 sm:p-8 border border-slate-200 dark:border-slate-800 shadow-xs space-y-3">
             <div className="w-full overflow-x-auto">
               <svg
                 viewBox="0 0 800 210"
@@ -636,7 +636,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
           </figure>
 
           {/* Guide Section: What BMI Is, The BMI Formula, and How to Lower Your BMI */}
-          <section className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6">
+          <section className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6">
             <div className="border-b border-slate-100 dark:border-slate-800 pb-4">
               <h2 className="text-xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
                 Complete Guide to Body Mass Index: What BMI Is, the BMI Formula, and How to Lower Your BMI
@@ -649,7 +649,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
               <div className="space-y-2.5">
                 <h3 className="text-base font-semibold text-slate-900 dark:text-white flex items-center gap-2">
-                  <Scale className="w-4 h-4 text-[#7334fd] dark:text-indigo-400 shrink-0" />
+                  <Scale className="w-4 h-4 text-[#02838d] dark:text-teal-400 shrink-0" />
                   What BMI Is
                 </h3>
                 <p>
@@ -660,7 +660,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                   <a
                     href="/calculators/bmi-chart/"
                     onClick={(e) => handleLinkClick(e, '/calculators/bmi-chart/')}
-                    className="text-[#7334fd] dark:text-indigo-400 font-bold hover:underline"
+                    className="text-[#02838d] dark:text-teal-400 font-bold hover:underline"
                   >
                     BMI chart for women and men
                   </a>{' '}
@@ -668,7 +668,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                   <a
                     href="/calculators/ideal-weight/"
                     onClick={(e) => handleLinkClick(e, '/calculators/ideal-weight/')}
-                    className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline"
+                    className="text-[#02838d] dark:text-teal-400 font-bold hover:underline"
                   >
                     ideal weight by height calculator
                   </a>.
@@ -677,7 +677,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
 
               <div className="space-y-2.5">
                 <h3 className="text-base font-semibold text-slate-900 dark:text-white flex items-center gap-2">
-                  <Calculator className="w-4 h-4 text-[#ca3500] dark:text-orange-400 shrink-0" />
+                  <Calculator className="w-4 h-4 text-[#02838d] dark:text-teal-400 shrink-0" />
                   The BMI Formula
                 </h3>
                 <p>
@@ -692,7 +692,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                   <a
                     href="/calculators/newborn-weight-loss/"
                     onClick={(e) => handleLinkClick(e, '/calculators/newborn-weight-loss/')}
-                    className="text-[#4950fc] dark:text-sky-400 font-bold hover:underline"
+                    className="text-[#02838d] dark:text-teal-400 font-bold hover:underline"
                   >
                     newborn weight loss calculator
                   </a>{' '}
@@ -700,7 +700,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                   <a
                     href="/calculators/baby-weight-loss/"
                     onClick={(e) => handleLinkClick(e, '/calculators/baby-weight-loss/')}
-                    className="text-[#4950fc] dark:text-sky-400 font-bold hover:underline"
+                    className="text-[#02838d] dark:text-teal-400 font-bold hover:underline"
                   >
                     baby weight loss calculator
                   </a>.
@@ -735,7 +735,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
 
 
           {/* Gender-Specific Sections: BMI for Women & BMI for Men */}
-          <section className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6">
+          <section className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6">
             <div className="border-b border-slate-100 dark:border-slate-800 pb-4">
               <h2 className="text-xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
                 BMI for women and BMI for men
@@ -760,7 +760,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                   <a
                     href="/calculators/bmi-chart/"
                     onClick={(e) => handleLinkClick(e, '/calculators/bmi-chart/')}
-                    className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline"
+                    className="text-[#02838d] dark:text-teal-400 font-bold hover:underline"
                   >
                     women&apos;s and men&apos;s BMI chart
                   </a>.
@@ -781,7 +781,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                   <a
                     href="/calculators/ideal-weight/"
                     onClick={(e) => handleLinkClick(e, '/calculators/ideal-weight/')}
-                    className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline"
+                    className="text-[#02838d] dark:text-teal-400 font-bold hover:underline"
                   >
                     ideal weight by height page
                   </a>.
@@ -791,7 +791,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
           </section>
 
           {/* Country-Specific BMI Notes: US, UK, Canada, Australia, New Zealand */}
-          <section className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5">
+          <section className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5">
             <div className="border-b border-slate-100 dark:border-slate-800 pb-4">
               <h2 className="text-xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
                 Country-specific BMI guidance (US, UK, Canada, Australia, and New Zealand)
@@ -827,9 +827,9 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
           </section>
 
           {/* BMI Calculator FAQ Section */}
-          <section className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5">
+          <section className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5">
             <div className="flex items-center gap-3 border-b border-slate-100 dark:border-slate-800 pb-4">
-              <div className="w-10 h-10 rounded-xl bg-[#7334fd] text-white flex items-center justify-center font-bold shrink-0">
+              <div className="w-10 h-10 rounded-xl bg-[#02838d] text-white flex items-center justify-center font-bold shrink-0">
                 <HelpCircle className="w-5 h-5" />
               </div>
               <div>
@@ -854,10 +854,10 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                       type="button"
                       onClick={() => setOpenFaq(isOpen ? null : idx)}
                       aria-expanded={isOpen}
-                      className="w-full p-4 sm:p-5 text-left flex items-start justify-between gap-3 hover:bg-slate-100/70 dark:hover:bg-slate-800 transition-colors cursor-pointer"
+                      className="w-full p-4 sm:p-5 text-left flex items-start justify-between gap-3 hover:bg-[#231f20] dark:hover:bg-slate-800 transition-colors cursor-pointer"
                     >
                       <div>
-                        <span className="text-[11px] font-bold text-[#7334fd] dark:text-indigo-400 block">
+                        <span className="text-[11px] font-bold text-[#02838d] dark:text-teal-400 block">
                           {item.topic}
                         </span>
                         <h3 className="text-sm sm:text-base font-bold text-slate-900 dark:text-white mt-0.5">
@@ -887,7 +887,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
       {activeRoute === '/calculators/bmi-chart/' && (
         <div id="bmi-chart-page" className="space-y-8">
           {/* Featured Image Concept as Local CSS/SVG Visual with Caption */}
-          <figure className="bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-8 border border-slate-200 dark:border-slate-800 shadow-xs space-y-3">
+          <figure className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-5 sm:p-8 border border-slate-200 dark:border-slate-800 shadow-xs space-y-3">
             <div className="w-full overflow-x-auto">
               <svg
                 viewBox="0 0 800 220"
@@ -953,7 +953,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
           </figure>
 
           {/* 1. BMI Categories Table + Overweight Chart & Obesity Chart */}
-          <section className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6">
+          <section className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6">
             <div className="border-b border-slate-100 dark:border-slate-800 pb-4">
               <h2 className="text-xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
                 BMI Categories Table, Overweight Chart, and Obesity Chart
@@ -963,7 +963,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                 <a
                   href="/calculators/bmi/"
                   onClick={(e) => handleLinkClick(e, '/calculators/bmi/')}
-                  className="text-[#7334fd] dark:text-indigo-400 font-bold hover:underline"
+                  className="text-[#02838d] dark:text-teal-400 font-bold hover:underline"
                 >
                   online BMI calculator
                 </a>{' '}
@@ -971,7 +971,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                 <a
                   href="/calculators/ideal-weight/"
                   onClick={(e) => handleLinkClick(e, '/calculators/ideal-weight/')}
-                  className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline"
+                  className="text-[#02838d] dark:text-teal-400 font-bold hover:underline"
                 >
                   ideal weight by height page
                 </a>.
@@ -989,7 +989,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                 </thead>
                 <tbody className="divide-y divide-slate-100 dark:divide-slate-800 text-slate-700 dark:text-slate-200">
                   <tr>
-                    <td className="p-3.5 font-bold text-sky-700 dark:text-sky-400">Underweight</td>
+                    <td className="p-3.5 font-bold text-teal-700 dark:text-teal-400">Underweight</td>
                     <td className="p-3.5 font-mono font-bold">Below 18.5</td>
                     <td className="p-3.5">Body weight is below the normal range for stature.</td>
                   </tr>
@@ -1017,7 +1017,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
             {/* Women's BMI Chart, Men's BMI Chart, Overweight & Obesity Thresholds by Height */}
             <div className="space-y-3 pt-2">
               <h3 className="text-base sm:text-xl font-semibold text-slate-900 dark:text-white flex items-center gap-2">
-                <Table className="w-5 h-5 text-[#7334fd] dark:text-indigo-400 shrink-0" />
+                <Table className="w-5 h-5 text-[#02838d] dark:text-teal-400 shrink-0" />
                 Women’s BMI Chart and Men’s BMI Chart: Category Weight Cutoffs by Height
               </h3>
               <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
@@ -1029,7 +1029,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                   <thead className="bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-100 font-bold">
                     <tr>
                       <th className="p-3">Height (ft/in &amp; cm)</th>
-                      <th className="p-3 text-sky-700 dark:text-sky-300">Underweight (&lt; 18.5)</th>
+                      <th className="p-3 text-teal-700 dark:text-teal-300">Underweight (&lt; 18.5)</th>
                       <th className="p-3 text-emerald-700 dark:text-emerald-300">Normal (18.5 to 24.9)</th>
                       <th className="p-3 text-amber-700 dark:text-amber-300">Overweight Chart (25 to 29.9)</th>
                       <th className="p-3 text-rose-700 dark:text-rose-300">Obesity Chart (30.0+)</th>
@@ -1046,7 +1046,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                       const w299Kg = 29.9 * m2;
                       const w300Kg = 30.0 * m2;
                       return (
-                        <tr key={inches} className="hover:bg-slate-50/70 dark:hover:bg-slate-800/40">
+                        <tr key={inches} className="hover:bg-[#231f20] dark:hover:bg-slate-800/40">
                           <td className="p-3 font-bold text-slate-900 dark:text-white">
                             {formatFeetInches(inches)} ({inches}" / {cm.toFixed(1)} cm)
                           </td>
@@ -1072,7 +1072,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
           </section>
 
           {/* 2. Height-and-Weight BMI Table (Formula-Computed Matrix) */}
-          <section className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5">
+          <section className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5">
             <div className="border-b border-slate-100 dark:border-slate-800 pb-4">
               <h2 className="text-xl sm:text-2xl font-semibold text-slate-900 dark:text-white">
                 Height-and-Weight BMI Table (Computed from BMI = kg ÷ m²)
@@ -1111,7 +1111,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                           const cellBmi = kg / (m * m);
                           const cellColor =
                             cellBmi < 18.5
-                              ? 'bg-sky-50 text-sky-800 dark:bg-sky-950/60 dark:text-sky-300'
+                              ? 'bg-teal-50 text-teal-800 dark:bg-teal-950/60 dark:text-teal-300'
                               : cellBmi < 25
                               ? 'bg-emerald-50 text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300 font-bold'
                               : cellBmi < 30
@@ -1132,7 +1132,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
           </section>
 
           {/* 3. BMI Chart by Age: Women by Age, Men, Teens, and Kids */}
-          <section className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5">
+          <section className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5">
             <div className="border-b border-slate-100 dark:border-slate-800 pb-4">
               <h2 className="text-xl sm:text-2xl font-semibold text-slate-900 dark:text-white">
                 BMI Chart by Age: Women by Age, Men, Teens, and Kids
@@ -1155,7 +1155,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                   <a
                     href="/calculators/bmi/"
                     onClick={(e) => handleLinkClick(e, '/calculators/bmi/')}
-                    className="text-[#7334fd] dark:text-indigo-400 font-bold hover:underline"
+                    className="text-[#02838d] dark:text-teal-400 font-bold hover:underline"
                   >
                     BMI calculator
                   </a>{' '}
@@ -1163,7 +1163,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                   <a
                     href="/calculators/ideal-weight/"
                     onClick={(e) => handleLinkClick(e, '/calculators/ideal-weight/')}
-                    className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline"
+                    className="text-[#02838d] dark:text-teal-400 font-bold hover:underline"
                   >
                     ideal weight by height calculator
                   </a>{' '}
@@ -1183,7 +1183,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                   <a
                     href="/calculators/newborn-weight-loss/"
                     onClick={(e) => handleLinkClick(e, '/calculators/newborn-weight-loss/')}
-                    className="text-[#4950fc] dark:text-sky-400 font-bold hover:underline"
+                    className="text-[#02838d] dark:text-teal-400 font-bold hover:underline"
                   >
                     newborn weight loss calculator
                   </a>{' '}
@@ -1191,7 +1191,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                   <a
                     href="/calculators/baby-weight-loss/"
                     onClick={(e) => handleLinkClick(e, '/calculators/baby-weight-loss/')}
-                    className="text-[#4950fc] dark:text-sky-400 font-bold hover:underline"
+                    className="text-[#02838d] dark:text-teal-400 font-bold hover:underline"
                   >
                     baby weight loss calculator
                   </a>.
@@ -1208,7 +1208,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
       {activeRoute === '/calculators/ideal-weight/' && (
         <div id="ideal-weight-page" className="space-y-8">
           {/* Interactive Ideal Weight by Height Calculator */}
-          <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-8 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6">
+          <div className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-5 sm:p-8 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6">
             <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 dark:border-slate-800 pb-4">
               <div>
                 <h2 className="text-lg sm:text-2xl font-semibold text-slate-900 dark:text-white">
@@ -1225,7 +1225,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                   onClick={() => setIdealUnit('imperial')}
                   className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer ${
                     idealUnit === 'imperial'
-                      ? 'bg-white dark:bg-slate-900 text-[#7334fd] dark:text-indigo-300 shadow-2xs'
+                      ? 'bg-white dark:bg-slate-900 text-[#02838d] dark:text-teal-300 shadow-2xs'
                       : 'text-slate-600 dark:text-slate-300'
                   }`}
                 >
@@ -1236,7 +1236,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                   onClick={() => setIdealUnit('metric')}
                   className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer ${
                     idealUnit === 'metric'
-                      ? 'bg-white dark:bg-slate-900 text-[#7334fd] dark:text-indigo-300 shadow-2xs'
+                      ? 'bg-white dark:bg-slate-900 text-[#02838d] dark:text-teal-300 shadow-2xs'
                       : 'text-slate-600 dark:text-slate-300'
                   }`}
                 >
@@ -1263,7 +1263,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                       step="0.5"
                       value={idealHeightInches}
                       onChange={(e) => setIdealHeightInches(e.target.value)}
-                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white font-bold text-base focus:outline-none focus:ring-2 focus:ring-[#7334fd]"
+                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white font-bold text-base focus:outline-none focus:ring-2 focus:ring-[#02838d]"
                     />
                     <span className="block text-xs text-slate-500 dark:text-slate-400 mt-1">
                       Stature: <strong>{formatFeetInches(parseFloat(idealHeightInches) || 67)}</strong> (
@@ -1286,7 +1286,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                       step="0.5"
                       value={idealHeightCm}
                       onChange={(e) => setIdealHeightCm(e.target.value)}
-                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white font-bold text-base focus:outline-none focus:ring-2 focus:ring-[#7334fd]"
+                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white font-bold text-base focus:outline-none focus:ring-2 focus:ring-[#02838d]"
                     />
                     <span className="block text-xs text-slate-500 dark:text-slate-400 mt-1">
                       Stature: <strong>{((parseFloat(idealHeightCm) || 170) / CM_PER_INCH).toFixed(1)} inches</strong> (
@@ -1300,7 +1300,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                   <a
                     href="/calculators/bmi/"
                     onClick={(e) => handleLinkClick(e, '/calculators/bmi/')}
-                    className="text-[#7334fd] dark:text-indigo-400 font-bold hover:underline"
+                    className="text-[#02838d] dark:text-teal-400 font-bold hover:underline"
                   >
                     BMI calculator
                   </a>{' '}
@@ -1308,7 +1308,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                   <a
                     href="/calculators/bmi-chart/"
                     onClick={(e) => handleLinkClick(e, '/calculators/bmi-chart/')}
-                    className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline"
+                    className="text-[#02838d] dark:text-teal-400 font-bold hover:underline"
                   >
                     BMI chart
                   </a>.
@@ -1332,11 +1332,11 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                   </div>
                 </div>
 
-                <div className="p-5 rounded-2xl bg-indigo-50/80 dark:bg-indigo-950/50 border border-indigo-200 dark:border-indigo-800 space-y-1.5">
-                  <span className="text-xs font-semibold text-[#7334fd] dark:text-indigo-300">
+                <div className="p-5 rounded-2xl bg-teal-50/80 dark:bg-teal-950/50 border border-teal-200 dark:border-teal-800 space-y-1.5">
+                  <span className="text-xs font-semibold text-[#02838d] dark:text-teal-300">
                     Suggested Midpoint Weight (BMI 21.7)
                   </span>
-                  <div className="text-2xl sm:text-3xl font-semibold text-[#7334fd] dark:text-indigo-300 tabular-nums">
+                  <div className="text-2xl sm:text-3xl font-semibold text-[#02838d] dark:text-teal-300 tabular-nums">
                     {idealUnit === 'imperial' ? `${idealMidLbs.toFixed(1)} lbs` : `${idealMidKg.toFixed(1)} kg`}
                   </div>
                   <div className="text-xs font-semibold text-slate-600 dark:text-slate-300">
@@ -1350,7 +1350,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
           </div>
 
           {/* Local CSS/SVG Featured Image Concept with Caption */}
-          <figure className="bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-8 border border-slate-200 dark:border-slate-800 shadow-xs space-y-3">
+          <figure className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-5 sm:p-8 border border-slate-200 dark:border-slate-800 shadow-xs space-y-3">
             <div className="w-full overflow-x-auto">
               <svg
                 viewBox="0 0 800 190"
@@ -1401,7 +1401,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
           </figure>
 
           {/* Weight Table by Height */}
-          <section className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5">
+          <section className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5">
             <div className="border-b border-slate-100 dark:border-slate-800 pb-4">
               <h2 className="text-xl sm:text-3xl font-semibold text-slate-900 dark:text-white">
                 Weight Table by Height: Healthy Weight Range and Suggested Weight
@@ -1411,7 +1411,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                 <a
                   href="/calculators/bmi/"
                   onClick={(e) => handleLinkClick(e, '/calculators/bmi/')}
-                  className="text-[#7334fd] dark:text-indigo-400 font-bold hover:underline"
+                  className="text-[#02838d] dark:text-teal-400 font-bold hover:underline"
                 >
                   BMI calculator
                 </a>{' '}
@@ -1419,14 +1419,14 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                 <a
                   href="/calculators/bmi-chart/"
                   onClick={(e) => handleLinkClick(e, '/calculators/bmi-chart/')}
-                  className="text-[#ca3500] dark:text-orange-400 font-bold hover:underline"
+                  className="text-[#02838d] dark:text-teal-400 font-bold hover:underline"
                 >
                   BMI chart for women and men
                 </a>. For newborn and infant weight checks after birth, use our{' '}
                 <a
                   href="/calculators/newborn-weight-loss/"
                   onClick={(e) => handleLinkClick(e, '/calculators/newborn-weight-loss/')}
-                  className="text-[#4950fc] dark:text-sky-400 font-bold hover:underline"
+                  className="text-[#02838d] dark:text-teal-400 font-bold hover:underline"
                 >
                   newborn weight loss calculator
                 </a>{' '}
@@ -1434,7 +1434,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                 <a
                   href="/calculators/baby-weight-loss/"
                   onClick={(e) => handleLinkClick(e, '/calculators/baby-weight-loss/')}
-                  className="text-[#4950fc] dark:text-sky-400 font-bold hover:underline"
+                  className="text-[#02838d] dark:text-teal-400 font-bold hover:underline"
                 >
                   baby weight loss calculator
                 </a>.
@@ -1449,7 +1449,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                     <th className="p-3">Height (cm / in)</th>
                     <th className="p-3 text-emerald-700 dark:text-emerald-300">Healthy Weight Range (lbs)</th>
                     <th className="p-3 text-emerald-700 dark:text-emerald-300">Healthy Weight Range (kg)</th>
-                    <th className="p-3 text-[#7334fd] dark:text-indigo-300">Suggested Weight (BMI 21.7)</th>
+                    <th className="p-3 text-[#02838d] dark:text-teal-300">Suggested Weight (BMI 21.7)</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-slate-100 dark:divide-slate-800 text-slate-700 dark:text-slate-200">
@@ -1464,7 +1464,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                     const maxLbs = maxKg * LBS_PER_KG;
                     const midLbs = midKg * LBS_PER_KG;
                     return (
-                      <tr key={inches} className="hover:bg-slate-50/70 dark:hover:bg-slate-800/40">
+                      <tr key={inches} className="hover:bg-[#231f20] dark:hover:bg-slate-800/40">
                         <td className="p-3 font-bold text-slate-900 dark:text-white">{formatFeetInches(inches)}</td>
                         <td className="p-3">
                           {cm.toFixed(1)} cm ({inches} in)
@@ -1475,7 +1475,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
                         <td className="p-3 font-semibold text-emerald-700 dark:text-emerald-400">
                           {minKg.toFixed(1)} to {maxKg.toFixed(1)} kg
                         </td>
-                        <td className="p-3 font-bold text-[#7334fd] dark:text-indigo-300">
+                        <td className="p-3 font-bold text-[#02838d] dark:text-teal-300">
                           {midLbs.toFixed(1)} lbs ({midKg.toFixed(1)} kg)
                         </td>
                       </tr>
@@ -1495,7 +1495,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
           <a
             href="/calculators/bmi/"
             onClick={(e) => handleLinkClick(e, '/calculators/bmi/')}
-            className="inline-flex items-center gap-1 text-[#7334fd] dark:text-indigo-400 hover:underline"
+            className="inline-flex items-center gap-1 text-[#02838d] dark:text-teal-400 hover:underline"
           >
             <span>BMI Calculator</span>
             <ArrowRight className="w-3.5 h-3.5" />
@@ -1503,7 +1503,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
           <a
             href="/calculators/bmi-chart/"
             onClick={(e) => handleLinkClick(e, '/calculators/bmi-chart/')}
-            className="inline-flex items-center gap-1 text-[#ca3500] dark:text-orange-400 hover:underline"
+            className="inline-flex items-center gap-1 text-[#02838d] dark:text-teal-400 hover:underline"
           >
             <span>BMI Chart for Women &amp; Men</span>
             <ArrowRight className="w-3.5 h-3.5" />
@@ -1519,7 +1519,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
           <a
             href="/calculators/newborn-weight-loss/"
             onClick={(e) => handleLinkClick(e, '/calculators/newborn-weight-loss/')}
-            className="inline-flex items-center gap-1 text-[#4950fc] dark:text-sky-400 hover:underline"
+            className="inline-flex items-center gap-1 text-[#02838d] dark:text-teal-400 hover:underline"
           >
             <span>Newborn Weight Loss Calculator</span>
             <ArrowRight className="w-3.5 h-3.5" />
@@ -1527,7 +1527,7 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
           <a
             href="/calculators/baby-weight-loss/"
             onClick={(e) => handleLinkClick(e, '/calculators/baby-weight-loss/')}
-            className="inline-flex items-center gap-1 text-[#4950fc] dark:text-sky-400 hover:underline"
+            className="inline-flex items-center gap-1 text-[#02838d] dark:text-teal-400 hover:underline"
           >
             <span>Baby Weight Loss Calculator</span>
             <ArrowRight className="w-3.5 h-3.5" />
