@@ -2016,7 +2016,7 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
             <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 space-y-1">
               <h4 className="font-bold text-slate-900 dark:text-white">How do I turn BMR and TDEE into a weight loss goal?</h4>
               <p>
-                Compute your BMR first, multiply by your activity factor on the TDEE calculator to get maintenance calories, then subtract 250 to 500 kcal per day on the calorie deficit calculator and track progress on the weight loss calculator.
+                Compute your BMR first, multiply by your activity factor on the TDEE calculator to get maintenance calories, then subtract 250 to 500 kcal per day on the calorie deficit calculator and track milestones on the weight loss calculator and weight loss percentage calculator.
               </p>
             </div>
           </div>

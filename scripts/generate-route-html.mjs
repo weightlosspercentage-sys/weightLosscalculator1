@@ -94,6 +94,27 @@ function escapeHtml(str) {
     .replace(/"/g, '&quot;');
 }
 
+// JSON-LD helpers: '<' is escaped so no string inside the JSON can close
+// the script tag. The replacer function avoids '$' patterns in JSON being
+// interpreted by String.replace.
+function schemaScriptTag(id, obj) {
+  const json = JSON.stringify(obj, null, 2)
+    .replace(/</g, '\\u003c')
+    .split('\n')
+    .map((line) => `    ${line}`)
+    .join('\n');
+  return `    <script id="${id}" type="application/ld+json">\n${json}\n    </script>`;
+}
+
+function replaceSchemaScript(html, id, obj) {
+  const re = new RegExp(`<script\\s+id="${id}"[^>]*>[\\s\\S]*?<\\/script>`);
+  return html.replace(re, () => schemaScriptTag(id, obj));
+}
+
+function stripSchemaScript(html, id) {
+  return html.replace(new RegExp(`\\s*<script\\s+id="${id}"[^>]*>[\\s\\S]*?<\\/script>`), '');
+}
+
 let generatedCount = 0;
 const skippedRedirects = [];
 
@@ -240,6 +261,113 @@ for (const loc of locMatches) {
   if (!isRootHome) {
     routeHtml = routeHtml.replace(/\s*<script\s+id="schema-org"[^>]*>[\s\S]*?<\/script>/, '');
   }
+
+  // H2. Per-route JSON-LD schema (Dec 2026 schema fix):
+  // - WebApplication: this page's title, canonical URL, description and
+  //   language. The template hardcodes the generic homepage values on
+  //   every route, so they are rewritten here per route.
+  // - FAQPage: exactly the FAQs visible on this page (the page-specific
+  //   block, else the locale's generic accordion set from meta.faqs).
+  //   Removed entirely on info/reviewer pages, which show no FAQs.
+  // - BreadcrumbList + HowTo: moved into the static HTML. They were
+  //   previously only injected by JavaScript at runtime, so the served
+  //   source Google reads first had neither.
+  // Organization stays homepage-only (Fix 7 above).
+  const webAppSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: h1Title,
+    url: canonicalUrl,
+    inLanguage: htmlLang,
+    description: pageDesc,
+    applicationCategory: 'HealthApplication',
+    operatingSystem: 'All',
+    browserRequirements: 'Requires JavaScript. Operates offline.',
+    offers: {
+      '@type': 'Offer',
+      price: '0',
+      priceCurrency: 'USD'
+    },
+    reviewedBy: {
+      '@type': 'Person',
+      name: 'Dr. Rekha Kumar, M.D., M.S.',
+      jobTitle: 'Lead Medical Reviewer & Obesity Medicine Specialist',
+      url: 'https://www.weightlosspercentage.com/authors/dr-rekha-kumar/',
+      sameAs: ['https://www.linkedin.com/in/rekha-kumar-m-d-m-s-70b481237/'],
+      affiliation: {
+        '@type': 'Organization',
+        name: 'Weill Cornell Medicine'
+      }
+    },
+    creator: {
+      '@type': 'Organization',
+      name: 'Weight Loss Percentage',
+      url: 'https://www.weightlosspercentage.com/',
+      sameAs: ['https://www.linkedin.com/in/wordpress-seo-specialist-abhi/']
+    }
+  };
+  routeHtml = replaceSchemaScript(routeHtml, 'schema-webapp', webAppSchema);
+
+  const routeFaqs = Array.isArray(meta.faqs) ? meta.faqs : [];
+  if (routeFaqs.length > 0) {
+    const faqSchema = {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      inLanguage: htmlLang,
+      mainEntity: routeFaqs.map((faq) => ({
+        '@type': 'Question',
+        name: faq.question,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: faq.answer
+        }
+      }))
+    };
+    routeHtml = replaceSchemaScript(routeHtml, 'schema-faq', faqSchema);
+  } else {
+    routeHtml = stripSchemaScript(routeHtml, 'schema-faq');
+  }
+
+  const breadcrumbItems = [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: 'Weight Loss Percentage',
+      item: 'https://www.weightlosspercentage.com/'
+    }
+  ];
+  if (!isRootHome) {
+    breadcrumbItems.push({
+      '@type': 'ListItem',
+      position: 2,
+      name: h1Title,
+      item: canonicalUrl
+    });
+  }
+  const breadcrumbSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: breadcrumbItems
+  };
+
+  let extraSchema = schemaScriptTag('schema-breadcrumb', breadcrumbSchema);
+  if (meta.howTo && Array.isArray(meta.howTo.steps) && meta.howTo.steps.length > 0) {
+    const howToSchema = {
+      '@context': 'https://schema.org',
+      '@type': 'HowTo',
+      name: meta.howTo.title,
+      inLanguage: htmlLang,
+      totalTime: 'PT10S',
+      step: meta.howTo.steps.map((step, idx) => ({
+        '@type': 'HowToStep',
+        position: idx + 1,
+        name: step.name,
+        text: step.text
+      }))
+    };
+    extraSchema += `\n${schemaScriptTag('schema-howto', howToSchema)}`;
+  }
+  routeHtml = routeHtml.replace(/<\/head>/, `${extraSchema}\n  </head>`);
 
   // I. Replace static H1 with route-specific page title (homepage keeps "Weight Loss Percentage Calculator"; locale routes exclude " | Region" suffix)
   routeHtml = routeHtml.replace(

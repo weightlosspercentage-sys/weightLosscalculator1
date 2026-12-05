@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
 import { LOCALE_TRANSLATIONS } from '../data/localeStrings';
 import { EXTENDED_LOCALE_PARITY } from '../data/multilingualParity';
+import { resolvePageFaqs } from '../data/pageFaqs';
 
 interface StructuredDataProps {
   locale?: string;
@@ -18,12 +19,16 @@ export const StructuredData: React.FC<StructuredDataProps> = ({
   useEffect(() => {
     const t = LOCALE_TRANSLATIONS[locale] || LOCALE_TRANSLATIONS.en;
     const p = EXTENDED_LOCALE_PARITY[locale] || EXTENDED_LOCALE_PARITY.en;
-    const localizedFaqs = t.faqs && t.faqs.length > 0 ? t.faqs : LOCALE_TRANSLATIONS.en.faqs;
 
     const effectivePath = canonicalPath || t.canonicalPath;
     const effectiveTitle = customTitle || t.heroTitle;
     const effectiveDesc = customDescription || t.metaDescription;
     const fullUrl = `https://www.weightlosspercentage.com${effectivePath}`;
+
+    // Visible FAQs for this page: the page-specific block when one exists,
+    // otherwise the locale's generic accordion set (see src/data/pageFaqs.ts).
+    // [] on info/reviewer pages, which show no FAQs at all.
+    const localizedFaqs = resolvePageFaqs(effectivePath, locale);
 
     // 1. WebApplication Schema with Medical Reviewer, Author Attribution & inLanguage
     const webAppSchema = {
@@ -84,17 +89,17 @@ export const StructuredData: React.FC<StructuredDataProps> = ({
       ]
     };
 
-    // 3. BreadcrumbList Schema (dynamically includes active calculator subroute when not on root)
-    const breadcrumbItems = [
+    // 3. BreadcrumbList Schema: Home -> this page (single item on the homepage).
+    const breadcrumbItems: { '@type': string; position: number; name: string; item: string }[] = [
       {
         '@type': 'ListItem',
         position: 1,
-        name: t.heroTitle,
-        item: `https://www.weightlosspercentage.com${t.canonicalPath}`
+        name: 'Weight Loss Percentage',
+        item: 'https://www.weightlosspercentage.com/'
       }
     ];
 
-    if (effectivePath !== t.canonicalPath && effectivePath !== '/') {
+    if (effectivePath !== '/') {
       breadcrumbItems.push({
         '@type': 'ListItem',
         position: 2,
@@ -103,33 +108,31 @@ export const StructuredData: React.FC<StructuredDataProps> = ({
       });
     }
 
-    breadcrumbItems.push({
-      '@type': 'ListItem',
-      position: breadcrumbItems.length + 1,
-      name: 'Dr. Rekha Kumar, M.D., M.S. (Medical Reviewer)',
-      item: 'https://www.weightlosspercentage.com/authors/dr-rekha-kumar/'
-    });
-
     const breadcrumbSchema = {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: breadcrumbItems
     };
 
-    // 4. FAQPage Schema (dynamically localized per Triple-to-Triple parity)
-    const faqSchema = {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: t.htmlLang,
-      mainEntity: localizedFaqs.map((faq) => ({
-        '@type': 'Question',
-        name: faq.question,
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: faq.answer
-        }
-      }))
-    };
+    // 4. FAQPage Schema — only the FAQs visible on this page (page-specific
+    // block, else the locale's generic accordion set). Omitted entirely on
+    // info/reviewer pages, which show no FAQs.
+    const faqSchema =
+      localizedFaqs.length > 0
+        ? {
+            '@context': 'https://schema.org',
+            '@type': 'FAQPage',
+            inLanguage: t.htmlLang,
+            mainEntity: localizedFaqs.map((faq) => ({
+              '@type': 'Question',
+              name: faq.question,
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: faq.answer
+              }
+            }))
+          }
+        : null;
 
     // 5. HowTo Schema (localized 3-step formula guide for Google rich results)
     const howToSchema = {
@@ -160,7 +163,13 @@ export const StructuredData: React.FC<StructuredDataProps> = ({
     injectScript('schema-webapp', webAppSchema);
     injectScript('schema-org', orgSchema);
     injectScript('schema-breadcrumb', breadcrumbSchema);
-    injectScript('schema-faq', faqSchema);
+    if (faqSchema) {
+      injectScript('schema-faq', faqSchema);
+    } else {
+      // No visible FAQs on this page: drop a stale FAQ script left over
+      // from client-side navigation instead of claiming invisible FAQs.
+      document.getElementById('schema-faq')?.remove();
+    }
     injectScript('schema-howto', howToSchema);
   }, [locale, canonicalPath, customTitle, customDescription]);
 
