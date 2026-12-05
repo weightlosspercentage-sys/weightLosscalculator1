@@ -4,6 +4,8 @@ import { resolveSearchIntentFromPath } from '../src/utils/seoIntentRouter';
 import { LOCALE_TRANSLATIONS } from '../src/data/localeStrings';
 import { EXTENDED_LOCALE_PARITY } from '../src/data/multilingualParity';
 import { resolvePageFaqs } from '../src/data/pageFaqs';
+import { resolvePageModifiedDate } from '../src/data/pageDates';
+import { PUBLISHER_ORG } from '../src/data/siteSchema';
 
 const SITEMAP_PATH = path.resolve('public/sitemap.xml');
 const xml = fs.readFileSync(SITEMAP_PATH, 'utf8');
@@ -33,7 +35,13 @@ for (const loc of locs) {
     howTo: {
       title: parity.howToTitle,
       steps: parity.howToSteps
-    }
+    },
+    // JSON-LD WebPage dates: the date the page itself visibly shows
+    // ("Last updated ..."), or null when the page shows no date — never
+    // invented (see src/data/pageFaqs.ts for the same rule on FAQs).
+    // publisherOrg is the shared publisher Organization (src/data/siteSchema.ts).
+    dateModified: resolvePageModifiedDate(res.canonicalPath),
+    publisherOrg: PUBLISHER_ORG
   };
 }
 

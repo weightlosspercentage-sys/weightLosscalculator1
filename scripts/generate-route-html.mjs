@@ -260,6 +260,29 @@ for (const loc of locMatches) {
   // H. Fix 7: Organization JSON-LD on homepage ONLY; strip from sub-routes
   if (!isRootHome) {
     routeHtml = routeHtml.replace(/\s*<script\s+id="schema-org"[^>]*>[\s\S]*?<\/script>/, '');
+  } else {
+    // H2a. Give the homepage's standalone Organization block the same @id
+    // the WebSite block's publisher uses, so both describe one organisation.
+    const orgMatch = routeHtml.match(/<script\s+id="schema-org"[^>]*>([\s\S]*?)<\/script>/);
+    if (orgMatch) {
+      try {
+        const orgObj = JSON.parse(orgMatch[1]);
+        if (!orgObj['@id']) {
+          const ordered = {
+            '@context': orgObj['@context'],
+            '@type': orgObj['@type'],
+            '@id': 'https://www.weightlosspercentage.com/#organization',
+            name: orgObj.name,
+            url: orgObj.url,
+            logo: orgObj.logo,
+            sameAs: orgObj.sameAs
+          };
+          routeHtml = replaceSchemaScript(routeHtml, 'schema-org', ordered);
+        }
+      } catch {
+        // Leave the block as-is rather than risk breaking the homepage.
+      }
+    }
   }
 
   // H2. Per-route JSON-LD schema (Dec 2026 schema fix):
@@ -350,7 +373,50 @@ for (const loc of locMatches) {
     itemListElement: breadcrumbItems
   };
 
+  // H2b. WebPage + WebSite (WPcalc pattern): every route gets a WebPage
+  // block (own name/URL/language, publisher Organization by @id reference,
+  // dateModified only when the page visibly shows a last-update date —
+  // meta.dateModified is null elsewhere, and datePublished is never
+  // included because no publish date is verifiable per page) and a WebSite
+  // block carrying the publisher Organization. The org object comes from
+  // meta.publisherOrg, the single source of truth in src/data/siteSchema.ts.
+  const publisherOrg = meta.publisherOrg || {
+    '@type': 'Organization',
+    '@id': 'https://www.weightlosspercentage.com/#organization',
+    name: 'Weight Loss Percentage',
+    url: 'https://www.weightlosspercentage.com/',
+    logo: 'https://www.weightlosspercentage.com/favicon.svg',
+    sameAs: [
+      'https://www.instagram.com/weightlosspercentage',
+      'https://x.com/weightlossperce',
+      'https://www.facebook.com/weightlossnewborn/',
+      'https://www.youtube.com/@WeightLossPercentage'
+    ]
+  };
+  const webPageSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: h1Title,
+    url: canonicalUrl,
+    inLanguage: htmlLang,
+    description: pageDesc,
+    isPartOf: { '@id': 'https://www.weightlosspercentage.com/#website' },
+    publisher: { '@id': 'https://www.weightlosspercentage.com/#organization' },
+    ...(meta.dateModified ? { dateModified: meta.dateModified } : {})
+  };
+  const webSiteSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    '@id': 'https://www.weightlosspercentage.com/#website',
+    name: 'Weight Loss Percentage',
+    url: 'https://www.weightlosspercentage.com/',
+    inLanguage: htmlLang,
+    publisher: publisherOrg
+  };
+
   let extraSchema = schemaScriptTag('schema-breadcrumb', breadcrumbSchema);
+  extraSchema += `\n${schemaScriptTag('schema-webpage', webPageSchema)}`;
+  extraSchema += `\n${schemaScriptTag('schema-website', webSiteSchema)}`;
   if (meta.howTo && Array.isArray(meta.howTo.steps) && meta.howTo.steps.length > 0) {
     const howToSchema = {
       '@context': 'https://schema.org',

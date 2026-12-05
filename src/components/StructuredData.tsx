@@ -2,6 +2,8 @@ import React, { useEffect } from 'react';
 import { LOCALE_TRANSLATIONS } from '../data/localeStrings';
 import { EXTENDED_LOCALE_PARITY } from '../data/multilingualParity';
 import { resolvePageFaqs } from '../data/pageFaqs';
+import { resolvePageModifiedDate } from '../data/pageDates';
+import { buildWebPageSchema, buildWebSiteSchema } from '../data/siteSchema';
 
 interface StructuredDataProps {
   locale?: string;
@@ -65,10 +67,12 @@ export const StructuredData: React.FC<StructuredDataProps> = ({
       browserRequirements: 'Requires JavaScript. Operates offline.'
     };
 
-    // 2. Organization & Medical Reviewer Person Schema
+    // 2. Organization & Medical Reviewer Person Schema (same @id as the
+    // publisher in the WebSite block, so both describe one organisation)
     const orgSchema = {
       '@context': 'https://schema.org',
       '@type': 'Organization',
+      '@id': 'https://www.weightlosspercentage.com/#organization',
       name: 'Weight Loss Percentage',
       url: 'https://www.weightlosspercentage.com/',
       logo: 'https://www.weightlosspercentage.com/favicon.svg',
@@ -160,8 +164,22 @@ export const StructuredData: React.FC<StructuredDataProps> = ({
       script.textContent = JSON.stringify(data);
     };
 
+    // 6. WebPage + WebSite (WPcalc pattern) — same builders and dates as
+    // the static generator, so the rendered DOM matches the served source.
+    // dateModified only when the page visibly shows a last-update date.
+    const webPageSchema = buildWebPageSchema({
+      name: effectiveTitle,
+      url: fullUrl,
+      htmlLang: t.htmlLang,
+      description: effectiveDesc,
+      dateModified: resolvePageModifiedDate(effectivePath)
+    });
+    const webSiteSchema = buildWebSiteSchema(t.htmlLang);
+
     injectScript('schema-webapp', webAppSchema);
     injectScript('schema-org', orgSchema);
+    injectScript('schema-webpage', webPageSchema);
+    injectScript('schema-website', webSiteSchema);
     injectScript('schema-breadcrumb', breadcrumbSchema);
     if (faqSchema) {
       injectScript('schema-faq', faqSchema);
