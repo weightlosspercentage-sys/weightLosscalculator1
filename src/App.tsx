@@ -3,6 +3,8 @@ import { HeroToolBox, ToolMode } from './components/HeroToolBox';
 import { StructuredData } from './components/StructuredData';
 import type { SitePageKey } from './components/SiteInfoPages';
 import { TopToolSearchBar } from './components/TopToolSearchBar';
+import { AdSlot } from './components/AdSlot';
+import { AD_SLOT_HERO_BELOW } from './config/adsense';
 
 // Lazy-load below-the-fold content sections & secondary routes to minimize initial TBT and improve interaction readiness
 const SiloContentSections = lazy(() =>
@@ -903,6 +905,9 @@ export const App: React.FC = () => {
                 />
               )}
             </section>
+
+            {/* Policy-Safe Display Ad Unit 1: Directly below the hero calculator results block (24px+ margin) */}
+            <AdSlot slot={AD_SLOT_HERO_BELOW} variant="display" />
 
             {/* Below-the-Fold Deferred Content with Content-Visibility Optimization */}
             <Suspense fallback={<div className="min-h-[600px] cv-auto" />}>
