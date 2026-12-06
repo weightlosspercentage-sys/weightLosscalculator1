@@ -5,8 +5,6 @@ import { ToolMode } from './HeroToolBox';
 import { ClinicalFocus } from '../utils/seoIntentRouter';
 import { LOCALE_TRANSLATIONS } from '../data/localeStrings';
 import { EXTENDED_LOCALE_PARITY } from '../data/multilingualParity';
-import { AdSlot } from './AdSlot';
-import { AD_SLOT_IN_ARTICLE } from '../config/adsense';
 import {
   ChevronRight,
   Calculator,
@@ -1658,9 +1656,6 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
           <a href="/" className="text-[#02838d] dark:text-teal-400 hover:underline">Weight loss percentage calculator</a>
         </div>
       </section>
-
-      {/* Mid-Page In-Article Advertisement Unit (24px spacing from surrounding content cards) */}
-      <AdSlot slot={AD_SLOT_IN_ARTICLE} variant="in-article" />
 
       {/* ================= SILO 13: CALCULATE BIRTH ================= */}
       <section id="calculate-birth" className="bg-black dark:bg-black wlp-dark-section rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6 scroll-mt-20 transition-colors">
