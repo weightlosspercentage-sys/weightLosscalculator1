@@ -16,9 +16,6 @@
     <link rel="alternate" hreflang="x-default" href="https://www.weightlosspercentage.com/" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#ffffff" />
-    <meta name="google-adsense-account" content="ca-pub-7203223934454111" />
-    <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com" />
-    <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin />
 
     <!-- Inline Critical Path CSS for Instant First Contentful Paint (FCP) & Zero CLS -->
     <style id="critical-path-css">
@@ -137,7 +134,7 @@
       }
     </style>
 
-    <!-- Non-Blocking Lazy Loader for Google AdSense (Defers network/CPU until user interaction or idle after FCP) -->
+    <!-- Theme restore (dark mode) -->
     <script>
       (function() {
         try {
@@ -146,40 +143,6 @@
             document.documentElement.classList.add('dark');
           }
         } catch (e) {}
-
-        var adScriptLoaded = false;
-        window.__loadAdSenseLazy = function() {
-          if (adScriptLoaded) return;
-          var host = (window.location && window.location.hostname || '').toLowerCase();
-          var isProd = host.endsWith('weightlosspercentage.com') || host.endsWith('pages.dev');
-          if (!isProd) return;
-          adScriptLoaded = true;
-          var s = document.createElement('script');
-          s.async = true;
-          s.crossOrigin = 'anonymous';
-          s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7203223934454111';
-          document.head.appendChild(s);
-        };
-
-        var triggerEvents = ['scroll', 'pointerdown', 'touchstart', 'keydown'];
-        var onFirstInteraction = function() {
-          window.__loadAdSenseLazy();
-          for (var i = 0; i < triggerEvents.length; i++) {
-            window.removeEventListener(triggerEvents[i], onFirstInteraction, { passive: true });
-          }
-        };
-        for (var j = 0; j < triggerEvents.length; j++) {
-          window.addEventListener(triggerEvents[j], onFirstInteraction, { passive: true });
-        }
-        window.addEventListener('load', function() {
-          if ('requestIdleCallback' in window) {
-            window.requestIdleCallback(function() {
-              setTimeout(window.__loadAdSenseLazy, 1800);
-            }, { timeout: 3500 });
-          } else {
-            setTimeout(window.__loadAdSenseLazy, 2500);
-          }
-        }, { once: true });
       })();
     </script>
 
