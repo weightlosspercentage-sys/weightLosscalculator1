@@ -878,6 +878,18 @@ export const BmiTopicalPages: React.FC<BmiTopicalPagesProps> = ({ activeRoute, o
               })}
             </div>
           </section>
+
+          <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            A BMI value does not state how much weight changed, and the{' '}
+            <a
+              href="/"
+              onClick={(e) => handleLinkClick(e, '/')}
+              className="text-[#02838d] dark:text-teal-400 font-bold hover:underline"
+            >
+              weight-loss percentage calculator
+            </a>{' '}
+            measures that change.
+          </p>
         </div>
       )}
 

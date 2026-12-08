@@ -371,7 +371,7 @@ export const BabyWeightPercentilePage: React.FC<BabyWeightPercentilePageProps> =
             >
               infant weight loss calculator
             </a>{' '}
-            covers the same check for older infants.
+            continues the same percentage check beyond the newborn window.
           </p>
         </div>
       </section>

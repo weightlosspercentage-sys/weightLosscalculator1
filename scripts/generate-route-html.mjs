@@ -453,12 +453,13 @@ for (const loc of locMatches) {
           <p>Scale weight measures the combined mass of every tissue and fluid inside your body at the moment you step on the platform, including adipose fat tissue, skeletal muscle mass, bone mineral content, body water, stored carbohydrate glycogen, and digestive contents. Because skeletal muscle and liver tissue store carbohydrate glycogen alongside bound water, total scale weight can drop or rise noticeably over a short period purely from carbohydrate and water shifts. Losing scale weight rapidly when starting a calorie deficit reflects glycogen and water release alongside early fat loss, not pure adipose tissue loss.</p>
           <h3>2. What Body Fat Percentage Measures and How a Fat Loss Percentage Calculator Works</h3>
           <p>Body fat percentage is the proportion of your total body weight that consists of adipose fat mass, calculated as (Fat Mass divided by Total Body Weight) multiplied by 100. A fat loss percentage calculator pairs total weight loss percentage, ((Starting Weight - Current Weight) ÷ Starting Weight) × 100, with fat mass tracking, Fat Mass = Total Weight × (Body Fat % ÷ 100), so you can see how much of your total weight change comes from fat tissue versus lean muscle and water.</p>
+          <p>A worked example separates the two numbers. A person who weighs 200 lb with 25% body fat carries 50 lb of fat mass (200 × 25 ÷ 100). At 180 lb with 20% body fat, fat mass is 36 lb (180 × 20 ÷ 100). Total weight loss is 20 lb, and (20 ÷ 200) × 100 = 10%. Fat loss is 14 lb of that 20 lb, so most of the loss came from fat.</p>
           <h3>3. Direct Comparison: Fat Loss vs Weight Loss</h3>
           <p>Weight loss sums fat, muscle, water, and glycogen and moves up or down noticeably from day to day due to hydration, sodium, and meal volume. Fat loss measures subcutaneous and visceral adipose tissue reduction and changes gradually over time in proportion to your sustained calorie deficit.</p>
           <h3>4. How to Track Both Numbers: Scale Weight, Waist Measurement, and Body Fat</h3>
           <p>Pair weekly scale weight averages with waist circumference at the navel, circumference or caliper body fat estimates on a consistent schedule under identical morning conditions, and resistance training strength performance to confirm lean muscle retention.</p>
           <h3>5. When Each Number Matters Most and How to Keep Loss Mostly Fat</h3>
-          <p>Total weight loss percentage is the primary clinical benchmark in medical studies because a 5% to 10% reduction in total body weight reliably supports healthier blood pressure, blood glucose, and joint load. Body fat percentage matters most when strength training, approaching a healthy weight range, or preserving resting metabolic rate through a moderate daily calorie deficit and adequate dietary protein.</p>
+          <p>Total weight loss percentage is the primary clinical benchmark in medical studies because a 5% to 10% reduction in total body weight reliably supports healthier blood pressure, blood glucose, and joint load. Body fat percentage matters most when strength training, approaching a healthy weight range, or preserving resting metabolic rate through a moderate daily calorie deficit and adequate dietary protein. The <a href="/calculators/weight-loss/">percentage calculator</a> measures total weight change, while fat loss isolates the fat component.</p>
         </article>`;
   } else if (routePath.endsWith('/blog/weight-tracking-guide/')) {
     preRenderedSectionHtml = `
@@ -486,6 +487,7 @@ for (const loc of locMatches) {
           <p>A worked example makes the arithmetic concrete. Starting weight is 200 lbs and current weight is 185 lbs. Weight lost equals 200 − 185 = 15 lbs. Then (15 ÷ 200) × 100 = 7.5% total weight loss, which crosses the 5% clinical health milestone.</p>
           <p>A worked example in kilograms uses the same arithmetic. Starting weight is 90 kg and current weight is 82 kg. Weight lost equals 90 − 82 = 8 kg. Then (8 ÷ 90) × 100 = 8.89% total weight loss.</p>
           <p>Safe pace sets the timeline. Clinical guidelines recommend 1 to 2 pounds per week, or 4 to 8 pounds per month. The <a href="/calculators/how-much-weight-can-i-lose-in-a-month/">monthly pace calculator</a> turns a daily calorie deficit into a monthly loss, and the <a href="/blog/how-to-calculate-weight-loss-percentage/">guide to calculating weight loss percentage</a> walks through the formula step by step.</p>
+          <p>Past loss uses the same formula in reverse, and the <a href="/blog/how-much-weight-have-i-lost/">how-much-weight-have-I-lost guide</a> applies it to a start weight and a current weight. Fat loss differs from weight loss because water and muscle also move the scale, and the <a href="/blog/fat-loss-vs-weight-loss/">fat-loss guide</a> separates the two. The <a href="/blog/weight-loss-percentage-by-starting-weight/">range guides</a> show the percentage for common start-to-goal pairs, from 130–170 lbs up to 300–400 lbs.</p>
           <h3>Quick reference table</h3>
           <p>The table shows what 5%, 10%, 15% and 20% weight loss equals for common starting weights.</p>
           <table>
@@ -504,7 +506,7 @@ for (const loc of locMatches) {
           <p>One metric anchors the suite. Each tool below measures a different variable of the same process: energy balance.</p>
           <p>Newborn tracking starts at birth. Parents tracking the first week of life use the <a href="/calculators/newborn-weight-loss/">newborn weight loss calculator</a>, which compares each day's weight against the normal early-loss range of the first week of life. Tracking continues after week one. For weeks two to four, the <a href="/calculators/baby-weight-loss/">baby weight loss percentage calculator</a> continues the same percentage tracking week by week against expected regain patterns.</p>
           <p>Metabolism tools set the calorie context. Before setting a target, the <a href="/calculators/bmr/">BMR calculator</a> estimates the calorie floor the body needs at complete rest. The <a href="/calculators/tdee/">TDEE calculator</a> extends that resting estimate with activity level, giving the full daily budget the deficit works against. The <a href="/calculators/calorie-deficit/">calorie deficit calculator</a> then sizes the gap between intake and budget that produces fat loss.</p>
-          <p>Food and composition tools fill in the details. The <a href="/restaurants/subway/">Subway calorie calculator</a> shows how a restaurant meal fits inside the daily budget. The <a href="/calculators/bmi/">BMI calculator</a> classifies body mass against WHO categories. The <a href="/calculators/body-fat-percentage/">body fat percentage calculator</a> estimates composition with the US Navy method. The protein calculator sets daily protein targets that preserve muscle during a deficit. The <a href="/calculators/water-intake/">water intake calculator</a> personalises hydration. The macro calculator splits calories into protein, fat and carbohydrate targets.</p>
+          <p>Food and composition tools fill in the details. The <a href="/restaurants/subway/">Subway calorie calculator</a> shows how a restaurant meal fits inside the daily budget. The <a href="/calculators/bmi/">BMI calculator</a> classifies body mass against WHO categories. The <a href="/calculators/body-fat-percentage/">body fat percentage calculator</a> estimates composition with the US Navy method. The <a href="/calculators/water-intake/">water intake calculator</a> personalises hydration. The macro calculator splits calories into protein, fat and carbohydrate targets.</p>
           <p>Stage-specific tools cover special cases. The <a href="/calculators/postpartum-weight-loss/">postpartum weight loss calculator</a> plans safe breastfeeding weight loss. The <a href="/calculators/bariatric-surgery-weight-loss/">bariatric surgery calculator</a> tracks excess weight loss percentage after VSG or bypass procedures. The <a href="/calculators/weight-loss/">weight loss calculator</a> projects the timeline to reach a goal weight. The <a href="/calculators/biggest-loser/">Biggest Loser weight loss calculator</a> applies the same percentage formula to the competition format, where ranking depends on percentage rather than pounds.</p>
           <p>Regional versions adapt the same calculator to local guidelines. The <a href="/au/calculators/weight-loss/">Australian weight loss percentage calculator</a> and the <a href="/uk/calculators/weight-loss/">UK weight loss percentage calculator</a> apply the same formula with regional defaults.</p>
           <p>Medication-based weight loss has its own tool. The <a href="/calculators/glp1-weight-loss/">GLP-1 weight loss calculator</a> tracks results for semaglutide, tirzepatide and Mounjaro, including the FDA titration schedule.</p>
@@ -532,6 +534,170 @@ for (const loc of locMatches) {
           <p>Clinical evidence suggests a safe and sustainable rate of fat loss is 1 to 2 pounds per week (0.5% to 1.0% of total body weight). Rapid weight reduction can cause metabolic adaptation, lean muscle loss and nutritional deficiencies.</p>
           <p>BMR, TDEE and calorie deficit models estimate energy expenditure from baseline physiological variables. Actual metabolic rates vary with lean body mass distribution, hormonal health, activity levels and individual adaptation. Adjust caloric targets gradually and prioritise nutrient-dense whole foods.</p>
         </section>`;
+  } else if (routePath.endsWith('/blog/how-to-calculate-weight-loss-percentage/')) {
+    routeHtml = routeHtml.replace(
+      /<h1 class="cp-h1">[^<]*<\/h1>/,
+      '<h1 class="cp-h1">How to Calculate Weight Loss Percentage</h1>'
+    );
+    preRenderedSectionHtml = `
+        <article id="blog-article-how-to-calculate-weight-loss-percentage" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-bg-secondary); color: var(--cp-on-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
+          <h2>How to Calculate Weight Loss Percentage</h2>
+          <p>Weight loss percentage is the share of your starting weight that is gone. The formula divides weight lost by starting weight and multiplies by 100: ((Starting Weight − Current Weight) ÷ Starting Weight) × 100.</p>
+          <p>The formula has three values. The input values are starting weight and current weight. The output value is weight loss percentage. The formula works in pounds and in kilograms, as long as both weights use the same unit.</p>
+          <h3>Three steps</h3>
+          <p>Firstly, subtract current weight from starting weight to find total weight lost. Secondly, divide weight lost by starting weight. Finally, multiply by 100 to state the result as a percentage, rounded to one decimal place.</p>
+          <h3>Worked examples in pounds and kilograms</h3>
+          <table>
+            <thead>
+              <tr><th>Example</th><th>Starting Weight</th><th>Current Weight</th><th>Weight Lost</th><th>Calculation</th><th>Percentage Lost</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Example 1 (Pounds)</td><td>200 lb</td><td>185 lb</td><td>15 lb</td><td>(200 − 185) ÷ 200 × 100</td><td>7.5%</td></tr>
+              <tr><td>Example 2 (Kilograms, 8.89%)</td><td>90 kg</td><td>82 kg</td><td>8 kg</td><td>(90 − 82) ÷ 90 × 100</td><td>8.89%</td></tr>
+              <tr><td>Example 3 (Pounds)</td><td>200 lb</td><td>180 lb</td><td>20 lb</td><td>(200 − 180) ÷ 200 × 100</td><td>10.0%</td></tr>
+            </tbody>
+          </table>
+          <p>Going from 200 lb to 185 lb removes 15 lb, and (15 ÷ 200) × 100 = 7.5%. Going from 90 kg to 82 kg removes 8 kg, and (8 ÷ 90) × 100 = 8.89%. Going from 200 lb to 180 lb removes 20 lb, and (20 ÷ 200) × 100 = 10%.</p>
+          <p><strong>The denominator rule: always divide by starting weight, never current weight.</strong> Dividing by current weight inflates the result. Dropping from 200 lb to 180 lb is a 20 lb loss: dividing 20 by the starting weight of 200 gives the true 10.0% loss, whereas dividing 20 by the current weight of 180 gives a false 11.1%.</p>
+          <h3>What the percentage means</h3>
+          <p>A 5% loss is the first clinical milestone where blood pressure, blood sugar, and cholesterol improve measurably (Look AHEAD 2011, Diabetes Care; CDC). Check your starting weight on <a href="/blog/weight-loss-percentage-chart/">the weight loss percentage chart</a> or read <a href="/blog/5-percent-weight-loss/">what a 5% weight loss means</a>.</p>
+          <p>The <a href="/">calculator</a> applies this formula to any starting weight and current weight. Past loss uses the same formula in reverse: the <a href="/blog/how-much-weight-have-i-lost/">how-much-weight-have-I-lost guide</a> applies it to a start weight and a current weight. A safe monthly pace turns a target percentage into a per-month plan, which the <a href="/calculators/how-much-weight-can-i-lose-in-a-month/">monthly weight-loss calculator</a> projects from any starting weight. Fat loss differs from weight loss because water and muscle also move the scale, and the <a href="/blog/fat-loss-vs-weight-loss/">fat-loss guide</a> separates the two.</p>
+        </article>`;
+  } else if (routePath.endsWith('/blog/healthy-weight-loss-per-month/')) {
+    routeHtml = routeHtml.replace(
+      /<h1 class="cp-h1">[^<]*<\/h1>/,
+      '<h1 class="cp-h1">How Much Weight Can You Lose in a Month? Healthy Pace Guide</h1>'
+    );
+    preRenderedSectionHtml = `
+        <article id="blog-article-healthy-weight-loss-per-month" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-bg-secondary); color: var(--cp-on-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
+          <h2>How Much Weight Can You Lose in a Month? Healthy Pace Guide</h2>
+          <p>A healthy monthly weight loss pace for adults is 4 to 8 pounds per month, matching the CDC guideline of 1 to 2 pounds per week. A 500 kcal daily deficit loses about 1 pound per week.</p>
+          <p>The deficit sets the pace. One pound of fat equals approximately 3,500 kcal, so a daily deficit adds up to a weekly loss, and the weekly loss adds up to a monthly loss.</p>
+          <table>
+            <thead>
+              <tr><th>Daily Deficit</th><th>Weekly Deficit</th><th>Weekly Loss</th><th>Monthly Loss (4 Weeks)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>500 kcal / day</td><td>3,500 kcal / week</td><td>~1.0 lb / week</td><td>~4 lb / month</td></tr>
+              <tr><td>750 kcal / day</td><td>5,250 kcal / week</td><td>~1.5 lb / week</td><td>~6 lb / month</td></tr>
+              <tr><td>1,000 kcal / day</td><td>7,000 kcal / week</td><td>~2.0 lb / week</td><td>~8 lb / month</td></tr>
+            </tbody>
+          </table>
+          <p>First, the first month is often higher because glycogen depletion releases bound water. Second, the pace slows as you get lighter because a smaller body burns fewer calories. Third, a bigger starting weight loses more pounds at the same deficit.</p>
+          <p>A safe monthly pace turns a target percentage into a per-month plan, which the <a href="/calculators/how-much-weight-can-i-lose-in-a-month/">monthly weight-loss calculator</a> projects from any starting weight. Find your resting baseline with <a href="/calculators/bmr/">the BMR calculator</a>, size the gap with <a href="/calculators/calorie-deficit/">the calorie deficit calculator</a>, and work the percentage with <a href="/blog/how-to-calculate-weight-loss-percentage/">the guide to calculating weight loss percentage</a>. The <a href="/">percentage calculator</a> gives the total change behind the monthly pace.</p>
+        </article>`;
+  } else if (routePath.endsWith('/blog/weight-loss-percentage-chart/')) {
+    routeHtml = routeHtml.replace(
+      /<h1 class="cp-h1">[^<]*<\/h1>/,
+      '<h1 class="cp-h1">Weight Loss Percentage Chart</h1>'
+    );
+    preRenderedSectionHtml = `
+        <article id="blog-article-weight-loss-percentage-chart" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-bg-secondary); color: var(--cp-on-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
+          <h2>Weight Loss Percentage Chart</h2>
+          <p>A weight loss percentage chart maps 5% and 10% milestones to pounds lost at each starting weight. Each row comes from the same percentage calculation: ((Starting Weight − Current Weight) ÷ Starting Weight) × 100.</p>
+          <table>
+            <thead>
+              <tr><th>Starting Weight</th><th>5% Weight Loss</th><th>10% Weight Loss</th><th>5% Target Weight</th><th>10% Target Weight</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>150 lbs</td><td>7.5 lbs</td><td>15 lbs</td><td>142.5 lbs</td><td>135 lbs</td></tr>
+              <tr><td>180 lbs</td><td>9 lbs</td><td>18 lbs</td><td>171 lbs</td><td>162 lbs</td></tr>
+              <tr><td>200 lbs</td><td>10 lbs</td><td>20 lbs</td><td>190 lbs</td><td>180 lbs</td></tr>
+              <tr><td>250 lbs</td><td>12.5 lbs</td><td>25 lbs</td><td>237.5 lbs</td><td>225 lbs</td></tr>
+              <tr><td>300 lbs</td><td>15 lbs</td><td>30 lbs</td><td>285 lbs</td><td>270 lbs</td></tr>
+            </tbody>
+          </table>
+          <p>At 200 lbs, 5% is 10 lbs (200 lbs to 190 lbs) and 10% is 20 lbs (200 lbs to 180 lbs). At 300 lbs, 5% is 15 lbs and 10% is 30 lbs. A 5% loss is the first clinical milestone where blood pressure, blood sugar, and cholesterol improve measurably (Look AHEAD 2011, Diabetes Care; CDC).</p>
+          <p>Each row of the chart comes from the same percentage calculation the <a href="/">calculator</a> performs. The <a href="/blog/weight-loss-percentage-by-starting-weight/">range guides</a> show the percentage for common start-to-goal pairs, from 130–170 lbs up to 300–400 lbs. Work the formula step by step in <a href="/blog/how-to-calculate-weight-loss-percentage/">the guide to calculating weight loss percentage</a>.</p>
+        </article>`;
+  } else if (routePath.endsWith('/blog/weight-loss-percentage-at-130-to-170-lbs/')) {
+    routeHtml = routeHtml.replace(
+      /<h1 class="cp-h1">[^<]*<\/h1>/,
+      '<h1 class="cp-h1">Weight Loss Percentage at 130 to 170 lbs</h1>'
+    );
+    preRenderedSectionHtml = `
+        <article id="blog-article-weight-loss-percentage-at-130-to-170-lbs" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-bg-secondary); color: var(--cp-on-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
+          <h2>Weight Loss Percentage at 130 to 170 lbs</h2>
+          <p>Weight loss percentage at 130 to 170 lbs turns pounds lost into a share of starting weight. The formula divides weight lost by starting weight and multiplies by 100: ((Starting Weight − Current Weight) ÷ Starting Weight) × 100.</p>
+          <table>
+            <thead>
+              <tr><th>Starting Weight</th><th>5% Weight Loss</th><th>10% Weight Loss</th><th>20% Weight Loss</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>130 lbs</td><td>6.5 lbs (123.5 lbs)</td><td>13 lbs (117 lbs)</td><td>26 lbs (104 lbs)</td></tr>
+              <tr><td>150 lbs</td><td>7.5 lbs (142.5 lbs)</td><td>15 lbs (135 lbs)</td><td>30 lbs (120 lbs)</td></tr>
+              <tr><td>170 lbs</td><td>8.5 lbs (161.5 lbs)</td><td>17 lbs (153 lbs)</td><td>34 lbs (136 lbs)</td></tr>
+            </tbody>
+          </table>
+          <p>A 4% loss from 71 kg removes 2.84 kg: 71 kg × 0.04 = 2.84 kg, leaving 68.16 kg. 71 kg equals 156.5 lbs, so the pair sits inside the 130–170 lb range.</p>
+          <p>The <a href="/blog/weight-loss-percentage-at-170-to-230-lbs/">170–230 lb range</a> covers the next band up, the <a href="/blog/weight-loss-percentage-at-230-to-300-lbs/">230–300 lb range</a> covers heavier starts, and the <a href="/blog/weight-loss-percentage-at-300-to-400-lbs/">300–400 lb range</a> covers the heaviest starts. The <a href="/blog/weight-loss-percentage-chart/">weight loss percentage chart</a> maps the same milestones across all starting weights. The <a href="/">weight loss percentage calculator</a> covers any pair outside the 130–170 lb range shown here.</p>
+        </article>`;
+  } else if (routePath.endsWith('/blog/weight-loss-percentage-at-170-to-230-lbs/')) {
+    routeHtml = routeHtml.replace(
+      /<h1 class="cp-h1">[^<]*<\/h1>/,
+      '<h1 class="cp-h1">Weight Loss Percentage at 170 to 230 lbs</h1>'
+    );
+    preRenderedSectionHtml = `
+        <article id="blog-article-weight-loss-percentage-at-170-to-230-lbs" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-bg-secondary); color: var(--cp-on-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
+          <h2>Weight Loss Percentage at 170 to 230 lbs</h2>
+          <p>Weight loss percentage at 170 to 230 lbs turns pounds lost into a share of starting weight. The formula divides weight lost by starting weight and multiplies by 100: ((Starting Weight − Current Weight) ÷ Starting Weight) × 100.</p>
+          <table>
+            <thead>
+              <tr><th>Starting Weight</th><th>5% Weight Loss</th><th>10% Weight Loss</th><th>20% Weight Loss</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>170 lbs</td><td>8.5 lbs (161.5 lbs)</td><td>17 lbs (153 lbs)</td><td>34 lbs (136 lbs)</td></tr>
+              <tr><td>200 lbs</td><td>10 lbs (190 lbs)</td><td>20 lbs (180 lbs)</td><td>40 lbs (160 lbs)</td></tr>
+              <tr><td>230 lbs</td><td>11.5 lbs (218.5 lbs)</td><td>23 lbs (207 lbs)</td><td>46 lbs (184 lbs)</td></tr>
+            </tbody>
+          </table>
+          <p>Going from 180 lbs to 140 lbs removes 40 lbs, and (40 ÷ 180) × 100 = 22.2%. Going from 190 lbs to 140 lbs removes 50 lbs, and (50 ÷ 190) × 100 = 26.3%. Going from 210 lbs to 180 lbs removes 30 lbs, and (30 ÷ 210) × 100 = 14.3%. Going from 210 lbs to 190 lbs removes 20 lbs, and (20 ÷ 210) × 100 = 9.5%.</p>
+          <p>The <a href="/blog/weight-loss-percentage-at-130-to-170-lbs/">130–170 lb range</a> covers lighter starts, the <a href="/blog/weight-loss-percentage-at-230-to-300-lbs/">230–300 lb range</a> covers heavier starts, and the <a href="/blog/weight-loss-percentage-at-300-to-400-lbs/">300–400 lb range</a> covers the heaviest starts. The <a href="/blog/weight-loss-percentage-chart/">weight loss percentage chart</a> maps the same milestones across all starting weights. The <a href="/">weight loss percentage calculator</a> covers any pair outside the 170–230 lb range shown here.</p>
+        </article>`;
+  } else if (routePath.endsWith('/blog/weight-loss-percentage-at-230-to-300-lbs/')) {
+    routeHtml = routeHtml.replace(
+      /<h1 class="cp-h1">[^<]*<\/h1>/,
+      '<h1 class="cp-h1">Weight Loss Percentage at 230 to 300 lbs</h1>'
+    );
+    preRenderedSectionHtml = `
+        <article id="blog-article-weight-loss-percentage-at-230-to-300-lbs" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-bg-secondary); color: var(--cp-on-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
+          <h2>Weight Loss Percentage at 230 to 300 lbs</h2>
+          <p>Weight loss percentage at 230 to 300 lbs turns pounds lost into a share of starting weight. The formula divides weight lost by starting weight and multiplies by 100: ((Starting Weight − Current Weight) ÷ Starting Weight) × 100.</p>
+          <table>
+            <thead>
+              <tr><th>Starting Weight</th><th>5% Weight Loss</th><th>10% Weight Loss</th><th>20% Weight Loss</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>230 lbs</td><td>11.5 lbs (218.5 lbs)</td><td>23 lbs (207 lbs)</td><td>46 lbs (184 lbs)</td></tr>
+              <tr><td>250 lbs</td><td>12.5 lbs (237.5 lbs)</td><td>25 lbs (225 lbs)</td><td>50 lbs (200 lbs)</td></tr>
+              <tr><td>300 lbs</td><td>15 lbs (285 lbs)</td><td>30 lbs (270 lbs)</td><td>60 lbs (240 lbs)</td></tr>
+            </tbody>
+          </table>
+          <p>Going from 280 lbs to 200 lbs removes 80 lbs, and (80 ÷ 280) × 100 = 28.6%. Going from 250 lbs to 200 lbs removes 50 lbs, and (50 ÷ 250) × 100 = 20%. Going from 270 lbs to 199 lbs removes 71 lbs, and (71 ÷ 270) × 100 = 26.3%. Going from 240 lbs to 140 lbs removes 100 lbs, and (100 ÷ 240) × 100 = 41.7%. Losing 20% of body weight from 260 lbs removes 52 lbs, leaving 208 lbs.</p>
+          <p>The <a href="/blog/weight-loss-percentage-at-130-to-170-lbs/">130–170 lb range</a> covers lighter starts, the <a href="/blog/weight-loss-percentage-at-170-to-230-lbs/">170–230 lb range</a> covers the band below, and the <a href="/blog/weight-loss-percentage-at-300-to-400-lbs/">300–400 lb range</a> covers the heaviest starts. The <a href="/blog/weight-loss-percentage-chart/">weight loss percentage chart</a> maps the same milestones across all starting weights. The <a href="/">weight loss percentage calculator</a> covers any pair outside the 230–300 lb range shown here.</p>
+        </article>`;
+  } else if (routePath.endsWith('/blog/weight-loss-percentage-at-300-to-400-lbs/')) {
+    routeHtml = routeHtml.replace(
+      /<h1 class="cp-h1">[^<]*<\/h1>/,
+      '<h1 class="cp-h1">Weight Loss Percentage at 300 to 400 lbs</h1>'
+    );
+    preRenderedSectionHtml = `
+        <article id="blog-article-weight-loss-percentage-at-300-to-400-lbs" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-bg-secondary); color: var(--cp-on-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
+          <h2>Weight Loss Percentage at 300 to 400 lbs</h2>
+          <p>Weight loss percentage at 300 to 400 lbs turns pounds lost into a share of starting weight. The formula divides weight lost by starting weight and multiplies by 100: ((Starting Weight − Current Weight) ÷ Starting Weight) × 100.</p>
+          <table>
+            <thead>
+              <tr><th>Starting Weight</th><th>5% Weight Loss</th><th>10% Weight Loss</th><th>20% Weight Loss</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>300 lbs</td><td>15 lbs (285 lbs)</td><td>30 lbs (270 lbs)</td><td>60 lbs (240 lbs)</td></tr>
+              <tr><td>350 lbs</td><td>17.5 lbs (332.5 lbs)</td><td>35 lbs (315 lbs)</td><td>70 lbs (280 lbs)</td></tr>
+              <tr><td>400 lbs</td><td>20 lbs (380 lbs)</td><td>40 lbs (360 lbs)</td><td>80 lbs (320 lbs)</td></tr>
+            </tbody>
+          </table>
+          <p>Going from 300 lbs to 180 lbs removes 120 lbs, and (120 ÷ 300) × 100 = 40%. Going from 340 lbs to 240 lbs removes 100 lbs, and (100 ÷ 340) × 100 = 29.4%. Going from 335 lbs to 290 lbs removes 45 lbs, and (45 ÷ 335) × 100 = 13.4%.</p>
+          <p>The <a href="/blog/weight-loss-percentage-at-130-to-170-lbs/">130–170 lb range</a> covers lighter starts, the <a href="/blog/weight-loss-percentage-at-170-to-230-lbs/">170–230 lb range</a> covers the band below, and the <a href="/blog/weight-loss-percentage-at-230-to-300-lbs/">230–300 lb range</a> covers the band just below this one. The <a href="/blog/weight-loss-percentage-chart/">weight loss percentage chart</a> maps the same milestones across all starting weights. The <a href="/">weight loss percentage calculator</a> covers any pair outside the 300–400 lb range shown here.</p>
+        </article>`;
   } else if (routePath.endsWith('/blog/how-much-weight-have-i-lost/')) {
     routeHtml = routeHtml.replace(
       /<h1 class="cp-h1">[^<]*<\/h1>/,
@@ -563,9 +729,10 @@ for (const loc of locMatches) {
               <tr><td>Example 1 (Pounds)</td><td>200 lb</td><td>180 lb</td><td>20 lb</td><td>(200 − 180) ÷ 200 × 100</td><td>10.0%</td></tr>
               <tr><td>Example 2 (Kilograms)</td><td>90 kg</td><td>81 kg</td><td>9 kg</td><td>(90 − 81) ÷ 90 × 100</td><td>10.0%</td></tr>
               <tr><td>Example 3 (Decimal Pounds)</td><td>185 lb</td><td>172.5 lb</td><td>12.5 lb</td><td>(185 − 172.5) ÷ 185 × 100</td><td>6.8%</td></tr>
+              <tr><td>Example 4 (Kilograms, 8.89%)</td><td>90 kg</td><td>82 kg</td><td>8 kg</td><td>(90 − 82) ÷ 90 × 100</td><td>8.89%</td></tr>
             </tbody>
           </table>
-          <p>Going from 200 lb to 180 lb removes 20 lb, and (20 ÷ 200) × 100 = 10%. Going from 90 kg to 81 kg removes 9 kg, and (9 ÷ 90) × 100 = 10%. Going from 185 lb to 172.5 lb removes 12.5 lb, and (12.5 ÷ 185) × 100 = 6.8%. For spreadsheet formulas, see <a href="/blog/how-to-calculate-weight-loss-percentage/">the guide to calculating weight loss percentage</a>.</p>
+          <p>Going from 200 lb to 180 lb removes 20 lb, and (20 ÷ 200) × 100 = 10%. Going from 90 kg to 81 kg removes 9 kg, and (9 ÷ 90) × 100 = 10%. Going from 185 lb to 172.5 lb removes 12.5 lb, and (12.5 ÷ 185) × 100 = 6.8%. Going from 90 kg to 82 kg removes 8 kg, and (8 ÷ 90) × 100 = 8.89%. For spreadsheet formulas, see <a href="/blog/how-to-calculate-weight-loss-percentage/">the guide to calculating weight loss percentage</a>.</p>
           <h3>2. What Your Weight Loss Percentage Means (Reference Table)</h3>
           <p>Weight loss percentage normalizes progress across body sizes. Raw pounds hide that context: losing 10 lb at 180 lb is 5.6% of starting weight (10 ÷ 180 × 100 = 5.6%), whereas losing 10 lb at 300 lb is 3.3% (10 ÷ 300 × 100 = 3.3%). Both people lost 10 lb, but the 180 lb person crossed the 5% clinical milestone while the 300 lb person is two-thirds of the way there.</p>
           <table>
@@ -592,7 +759,7 @@ for (const loc of locMatches) {
               <tr><td>1,000 kcal / day</td><td>7,000 kcal / week</td><td>~2.0 lb / week</td><td>~8 lb / month</td></tr>
             </tbody>
           </table>
-          <p>First, the first month is often higher because glycogen depletion releases bound water, which is why people using a how to lose 15 pounds in a month calculator, a how much weight can you lose in a month calculator, or a how much weight can i lose in a month calculator often see a larger drop in month one that includes water weight. Second, the pace slows as you get lighter because a smaller body burns fewer calories. Third, a bigger starting weight loses more pounds at the same deficit. See <a href="/blog/healthy-weight-loss-per-month/">the healthy monthly pace guide</a> and find your resting baseline with <a href="/calculators/bmr/">the BMR calculator</a>.</p>
+          <p>First, the first month is often higher because glycogen depletion releases bound water, which is why people using a how to lose 15 pounds in a month calculator, a how much weight can you lose in a month calculator, or a how much weight can i lose in a month calculator often see a larger drop in month one that includes water weight. Second, the pace slows as you get lighter because a smaller body burns fewer calories. Third, a bigger starting weight loses more pounds at the same deficit. See <a href="/blog/healthy-weight-loss-per-month/">the healthy monthly pace guide</a> and find your resting baseline with <a href="/calculators/bmr/">the BMR calculator</a>. Project the timeline with <a href="/calculators/how-much-weight-can-i-lose-in-a-month/">the monthly pace calculator</a>.</p>
           <h3>4. How to Track It Without Fooling Yourself</h3>
           <ol>
             <li><strong>First, weigh at the same time of day:</strong> Step on the scale each morning after using the restroom and before eating or drinking.</li>
@@ -614,60 +781,6 @@ for (const loc of locMatches) {
           <h4>Is 5% weight loss good?</h4>
           <p>Yes. Losing 5% of your starting body weight is the first clinical milestone recognized by the CDC and the Look AHEAD study (2011, Diabetes Care), where blood pressure, blood sugar, and cholesterol improve measurably.</p>
         </article>`;
-  } else if (isRootHome || routePath.endsWith('/calculators/weight-loss/')) {
-    preRenderedSectionHtml = `
-        <section id="percentage" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-bg-secondary); color: var(--cp-on-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
-          <h2>Weight Loss Percentage Calculator</h2>
-          <p>Weight loss percentage is a metric that expresses weight lost as a proportion of starting weight. The formula divides weight lost by starting weight and multiplies by 100. A 200-pound person who loses 15 pounds has lost 7.5 percent. Doctors and clinical researchers use this metric because it normalises progress across body sizes.</p>
-          <h3>How the calculation works</h3>
-          <p>The formula is one subtraction, one division and one multiplication.</p>
-          <p><code>Weight Loss % = ((Starting Weight − Current Weight) ÷ Starting Weight) × 100</code></p>
-          <p>The calculator takes two inputs: starting weight and current weight. It returns one number: the percentage. Firstly, it subtracts current weight from starting weight to find total pounds lost. Secondly, it divides that loss by the starting weight. Finally, it multiplies by 100 to express the result as a percentage.</p>
-          <p>A worked example makes the arithmetic concrete. Starting weight is 200 lbs and current weight is 185 lbs. Weight lost equals 200 − 185 = 15 lbs. Then (15 ÷ 200) × 100 = 7.5% total weight loss, which crosses the 5% clinical health milestone.</p>
-          <h3>Quick reference table</h3>
-          <p>The table shows what 5%, 10%, 15% and 20% weight loss equals for common starting weights.</p>
-          <table>
-            <thead>
-              <tr><th>Starting Weight</th><th>5% Weight Loss</th><th>10% Weight Loss</th><th>15% Weight Loss</th><th>20% Weight Loss</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>150 lbs</td><td>7.5 lbs (142.5 lbs)</td><td>15 lbs (135 lbs)</td><td>22.5 lbs (127.5 lbs)</td><td>30 lbs (120 lbs)</td></tr>
-              <tr><td>180 lbs</td><td>9 lbs (171 lbs)</td><td>18 lbs (162 lbs)</td><td>27 lbs (153 lbs)</td><td>36 lbs (144 lbs)</td></tr>
-              <tr><td>200 lbs</td><td>10 lbs (190 lbs)</td><td>20 lbs (180 lbs)</td><td>30 lbs (170 lbs)</td><td>40 lbs (160 lbs)</td></tr>
-              <tr><td>250 lbs</td><td>12.5 lbs (237.5 lbs)</td><td>25 lbs (225 lbs)</td><td>37.5 lbs (212.5 lbs)</td><td>50 lbs (200 lbs)</td></tr>
-              <tr><td>300 lbs</td><td>15 lbs (285 lbs)</td><td>30 lbs (270 lbs)</td><td>45 lbs (255 lbs)</td><td>60 lbs (240 lbs)</td></tr>
-            </tbody>
-          </table>
-          <h3>The calculator suite</h3>
-          <p>One metric anchors the suite. Each tool below measures a different variable of the same process: energy balance.</p>
-          <p>Newborn tracking starts at birth. Parents tracking the first week of life use the <a href="/calculators/newborn-weight-loss/">newborn weight loss calculator</a>, which compares each day's weight against the normal early-loss range of the first week of life. Tracking continues after week one. For weeks two to four, the <a href="/calculators/baby-weight-loss/">baby weight loss percentage calculator</a> continues the same percentage tracking week by week against expected regain patterns.</p>
-          <p>Metabolism tools set the calorie context. Before setting a target, the <a href="/calculators/bmr/">BMR calculator</a> estimates the calorie floor the body needs at complete rest. The <a href="/calculators/tdee/">TDEE calculator</a> extends that resting estimate with activity level, giving the full daily budget the deficit works against. The <a href="/calculators/calorie-deficit/">calorie deficit calculator</a> then sizes the gap between intake and budget that produces fat loss.</p>
-          <p>Food and composition tools fill in the details. The <a href="/restaurants/subway/">Subway calorie calculator</a> shows how a restaurant meal fits inside the daily budget. The <a href="/calculators/bmi/">BMI calculator</a> classifies body mass against WHO categories. The <a href="/calculators/body-fat-percentage/">body fat percentage calculator</a> estimates composition with the US Navy method. The protein calculator sets daily protein targets that preserve muscle during a deficit. The <a href="/calculators/water-intake/">water intake calculator</a> personalises hydration. The macro calculator splits calories into protein, fat and carbohydrate targets.</p>
-          <p>Stage-specific tools cover special cases. The <a href="/calculators/postpartum-weight-loss/">postpartum weight loss calculator</a> plans safe breastfeeding weight loss. The <a href="/calculators/bariatric-surgery-weight-loss/">bariatric surgery calculator</a> tracks excess weight loss percentage after VSG or bypass procedures. The <a href="/calculators/weight-loss/">weight loss calculator</a> projects the timeline to reach a goal weight. The <a href="/calculators/biggest-loser/">Biggest Loser weight loss calculator</a> applies the same percentage formula to the competition format, where ranking depends on percentage rather than pounds.</p>
-          <h3>Percentage versus pounds: which to trust</h3>
-          <table>
-            <thead>
-              <tr><th>Criterion</th><th>Percentage</th><th>Raw pounds</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>Comparability across body sizes</td><td>High. One scale for every frame</td><td>Low. Ten pounds means different things at 150 and 300</td></tr>
-              <tr><td>Clinical thresholds</td><td>Built in. The 5% and 10% milestones are percentage-based</td><td>None. Pounds carry no threshold</td></tr>
-              <tr><td>Goal setting</td><td>Scales to the individual frame automatically</td><td>Needs manual adjustment per person</td></tr>
-              <tr><td>Limitation</td><td>Does not separate fat loss from muscle or water loss</td><td>Same limitation, plus no comparability</td></tr>
-            </tbody>
-          </table>
-          <p>An editorial note on method. Percentage is the better headline metric for almost every purpose. Pounds still matter in the kitchen, where portions are weighed in ounces and grams. Track the percentage for decisions. Track the pounds for cooking. The percentage tells you whether you are succeeding. The scale tells you what to eat.</p>
-          <h3>Evidence and references</h3>
-          <ul>
-            <li>MedlinePlus (NIH): Health topics</li>
-            <li>NIH NIDDK: Weight management</li>
-            <li><a href="/methodology/">Editorial and Methodology Policy</a>: our accuracy standards</li>
-          </ul>
-          <h3>Medical disclaimer</h3>
-          <p>This tool is for educational and informational purposes only and does not replace professional medical advice. Consult a registered dietitian or healthcare professional before starting restrictive dieting or intensive training.</p>
-          <p>Clinical evidence suggests a safe and sustainable rate of fat loss is 1 to 2 pounds per week (0.5% to 1.0% of total body weight). Rapid weight reduction can cause metabolic adaptation, lean muscle loss and nutritional deficiencies.</p>
-          <p>BMR, TDEE and calorie deficit models estimate energy expenditure from baseline physiological variables. Actual metabolic rates vary with lean body mass distribution, hormonal health, activity levels and individual adaptation. Adjust caloric targets gradually and prioritise nutrient-dense whole foods.</p>
-        </section>`;
   } else if (routePath.endsWith('/calculators/newborn-weight-loss/') || routePath.endsWith('/calculators/infant-weight-loss/')) {
     preRenderedSectionHtml = `
         <section id="newborn" style="margin-top: 1.5rem; padding: 1.5rem; background: var(--cp-bg-secondary); color: var(--cp-on-surface); border: 1px solid var(--cp-border); border-radius: 1.25rem;">
@@ -684,7 +797,7 @@ for (const loc of locMatches) {
           <p>Worked example in pounds and ounces. A baby born at 7 lb 8 oz now weighs 7 lb 0 oz. Convert both weights to total ounces first: 7 lb 8 oz equals 120 oz, and 7 lb 0 oz equals 112 oz. Subtract: 120 oz − 112 oz = 8 oz lost. Divide by birth weight and multiply by 100: 8 ÷ 120 × 100 = 6.7%. A 6.7% reading sits inside the normal range.</p>
           <h3>How to use the calculator</h3>
           <p>Firstly, enter the birth weight and pick its unit: grams, kilograms, or pounds and ounces. Secondly, enter the current weight in the same unit and the baby's age in hours. Finally, read the percentage lost, the grams lost, and the band the result falls in: below 7%, 7% to 10%, or above 10%.</p>
-          <p>The calculator runs in your browser. Nothing you enter is saved or sent.</p>
+          <p>The calculator runs in your browser. Nothing you enter here is sent to a server.</p>
           <h3>Newborn Weight Loss Chart: Worked Examples</h3>
           <p>The table shows the result for common birth weights in kilograms and in pounds and ounces. The 10% loss line is 90% of birth weight: a baby who reaches that weight has lost exactly 10%.</p>
           <table>
@@ -741,7 +854,7 @@ for (const loc of locMatches) {
               <tr><td>Days 10 to 14 (milestone)</td><td>Regained birth weight</td><td>Regained birth weight</td><td>Failure to regain birth weight by day 14</td></tr>
             </tbody>
           </table>
-          <p>Birth weight returns by day 10 to 14 for most infants. After that milestone, parents can follow weekly change through the first month with the <a href="/calculators/baby-weight-loss/">baby weight loss calculator</a>, which applies the same percentage method to the regain curve. After the first month, the percentage from birth weight stops being the right measure. The <a href="/calculators/baby-weight-percentile/">baby weight percentile calculator</a> places the same weight on the WHO and CDC growth chart for the baby's age and sex, so parents can track growth month by month instead of against birth weight. After day 14, track weekly change with the <a href="/calculators/infant-weight-loss/">infant weight loss tracker</a>, which covers birth to 14 days and the weeks after.</p>
+          <p>Birth weight returns by day 10 to 14 for most infants. After that milestone, parents can follow weekly change through the first month with the <a href="/calculators/baby-weight-loss/">baby weight loss calculator</a>, which applies the same percentage method to the regain curve. After the first month, the percentage from birth weight stops being the right measure. The <a href="/calculators/baby-weight-percentile/">baby weight percentile calculator</a> places the same weight on the WHO and CDC growth chart for the baby's age and sex, so parents can track growth month by month instead of against birth weight. After day 14, track weekly change with the <a href="/calculators/infant-weight-loss/">infant weight loss tracker</a>, which continues the same percentage check beyond the first two weeks.</p>
           <h3>Impact of Delivery Method (Vaginal vs. C-Section IV Fluids)</h3>
           <p>Mothers who undergo Cesarean delivery or receive high volumes of intrapartum IV fluids during labor often pass extra fluid to the newborn prior to birth. This temporary fluid expansion can raise initial weight loss readings by 2 to 4 percentage points during the first 48 hours as the infant excretes the excess fluid through diuresis. Pediatricians factor intrapartum IV fluid volume into their assessment of C-section newborn weight trajectories.</p>
           <h3>When to Call Your Pediatrician</h3>
@@ -1058,7 +1171,7 @@ for (const loc of locMatches) {
           <p>A baby weight percentile is a ranking that places one baby&apos;s weight against the weights of babies the same age and sex on a standard growth chart. A percentile of 50 means the baby weighs the same as the median baby of that age and sex. A percentile of 25 means the baby weighs more than about 25 out of 100 babies the same age and sex. A percentile of 75 means the baby weighs more than about 75 out of 100.</p>
           <p>The percentile answers one question: where does this baby&apos;s weight sit on the growth chart for this age and sex. It does not grade the baby. It does not diagnose a problem. It gives parents and pediatricians a common reference point for tracking growth over time.</p>
           <p>Pediatricians track the percentile across visits. A baby who stays near the same percentile line grows steadily. A baby who crosses two percentile lines in either direction earns a closer look at feeding, illness, and growth.</p>
-          <p>In the first days after birth, weight moves fast. The <a href="/calculators/newborn-weight-loss/">newborn weight loss calculator</a> checks the first-days drop against the normal range. After the first month, the <a href="/calculators/baby-weight-loss/">baby weight loss calculator</a> tracks the percentage change from birth weight. The <a href="/calculators/infant-weight-loss/">infant weight loss calculator</a> covers the same check for older infants.</p>
+          <p>In the first days after birth, weight moves fast. The <a href="/calculators/newborn-weight-loss/">newborn weight loss calculator</a> checks the first-days drop against the normal range. After the first month, the <a href="/calculators/baby-weight-loss/">baby weight loss calculator</a> tracks the percentage change from birth weight. The <a href="/calculators/infant-weight-loss/">infant weight loss calculator</a> continues the same percentage check beyond the newborn window.</p>
           <h3>How the percentile is calculated</h3>
           <p>The calculator uses the LMS method. WHO and the CDC publish three numbers for every month of age and each sex: L for skew, M for the median weight, and S for spread. The calculator looks up the three numbers for the baby&apos;s age and sex, converts the weight into a z-score, and converts the z-score into a percentile.</p>
           <p>Firstly, enter the baby&apos;s sex, age in months, and weight. Secondly, the calculator finds the L, M, and S values for that age and sex. Finally, it computes the z-score and reads the percentile from the standard normal distribution.</p>

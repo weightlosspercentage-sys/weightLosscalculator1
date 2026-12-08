@@ -226,6 +226,21 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
             </a>{' '}
             walks through the formula step by step.
           </p>
+          <p>
+            Past loss uses the same formula in reverse, and the{' '}
+            <a href="/blog/how-much-weight-have-i-lost/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
+              how-much-weight-have-I-lost guide
+            </a>{' '}
+            applies it to a start weight and a current weight. Fat loss differs from weight loss because water and muscle also move the scale, and the{' '}
+            <a href="/blog/fat-loss-vs-weight-loss/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
+              fat-loss guide
+            </a>{' '}
+            separates the two. The{' '}
+            <a href="/blog/weight-loss-percentage-by-starting-weight/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
+              range guides
+            </a>{' '}
+            show the percentage for common start-to-goal pairs, from 130–170 lbs up to 300–400 lbs.
+          </p>
         </div>
 
         <div className="space-y-3 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
@@ -334,7 +349,7 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
             <a href="/calculators/body-fat-percentage/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               body fat percentage calculator
             </a>{' '}
-            estimates composition with the US Navy method. The protein calculator sets daily protein targets that preserve muscle during a deficit. The{' '}
+            estimates composition with the US Navy method. The{' '}
             <a href="/calculators/water-intake/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               water intake calculator
             </a>{' '}
@@ -489,7 +504,7 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
             Firstly, enter the birth weight and pick its unit: grams, kilograms, or pounds and ounces. Secondly, enter the current weight in the same unit and the baby&apos;s age in hours. Finally, read the percentage lost, the grams lost, and the band the result falls in: below 7%, 7% to 10%, or above 10%.
           </p>
           <p>
-            The calculator runs in your browser. Nothing you enter is saved or sent.
+            The calculator runs in your browser. Nothing you enter here is sent to a server.
           </p>
           <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
             Newborn Weight Loss Chart: Worked Examples
@@ -725,7 +740,7 @@ export const SiloContentSections: React.FC<SiloContentSectionsProps> = ({
             <a href="/calculators/infant-weight-loss/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               infant weight loss tracker
             </a>
-            , which covers birth to 14 days and the weeks after. Mothers can track their own recovery with the{' '}
+            , which continues the same percentage check beyond the first two weeks. Mothers can track their own recovery with the{' '}
             <a href="/calculators/postpartum-weight-loss/" className="text-[#02838d] dark:text-teal-400 font-bold hover:underline">
               postpartum recovery calculator
             </a>

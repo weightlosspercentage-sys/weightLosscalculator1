@@ -911,6 +911,20 @@ export const App: React.FC = () => {
                   <BlogArticleContent slug="fat-loss-vs-weight-loss" />
                 ) : routeIntent.canonicalPath.endsWith('/blog/weight-tracking-guide/') ? (
                   <BlogArticleContent slug="weight-tracking-guide" />
+                ) : routeIntent.canonicalPath.endsWith('/blog/how-to-calculate-weight-loss-percentage/') ? (
+                  <BlogArticleContent slug="how-to-calculate-weight-loss-percentage" />
+                ) : routeIntent.canonicalPath.endsWith('/blog/healthy-weight-loss-per-month/') ? (
+                  <BlogArticleContent slug="healthy-weight-loss-per-month" />
+                ) : routeIntent.canonicalPath.endsWith('/blog/weight-loss-percentage-chart/') ? (
+                  <BlogArticleContent slug="weight-loss-percentage-chart" />
+                ) : routeIntent.canonicalPath.endsWith('/blog/weight-loss-percentage-at-130-to-170-lbs/') ? (
+                  <BlogArticleContent slug="weight-loss-percentage-at-130-to-170-lbs" />
+                ) : routeIntent.canonicalPath.endsWith('/blog/weight-loss-percentage-at-170-to-230-lbs/') ? (
+                  <BlogArticleContent slug="weight-loss-percentage-at-170-to-230-lbs" />
+                ) : routeIntent.canonicalPath.endsWith('/blog/weight-loss-percentage-at-230-to-300-lbs/') ? (
+                  <BlogArticleContent slug="weight-loss-percentage-at-230-to-300-lbs" />
+                ) : routeIntent.canonicalPath.endsWith('/blog/weight-loss-percentage-at-300-to-400-lbs/') ? (
+                  <BlogArticleContent slug="weight-loss-percentage-at-300-to-400-lbs" />
                 ) : routeIntent.canonicalPath.endsWith('/blog/how-much-weight-have-i-lost/') ? (
                   <BlogArticleContent slug="how-much-weight-have-i-lost" />
                 ) : (

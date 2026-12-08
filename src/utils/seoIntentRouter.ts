@@ -1224,6 +1224,9 @@ export function resolveSearchIntentFromPath(rawPathname: string): RouteIntentRes
       customMetaTitle: 'How Much Weight Can You Lose in a Month? Healthy Pace Guide',
       customMetaDescription:
         'A healthy pace is 4 to 8 pounds per month, or 1 to 2 pounds per week. See what a 500 kcal daily deficit loses in a month and how to project your timeline.',
+      customHeroTitle: 'How Much Weight Can You Lose in a Month? Healthy Pace Guide',
+      customHeroIntro:
+        'A healthy monthly weight loss pace for adults is 4 to 8 pounds per month, matching 1 to 2 pounds per week. A 500 kcal daily deficit loses about 1 pound per week.',
       intentBadge: 'Interactive Calculator + Clinical Reference Guide'
     };
   }
@@ -1260,6 +1263,9 @@ export function resolveSearchIntentFromPath(rawPathname: string): RouteIntentRes
       customMetaTitle: 'How to Calculate Weight Loss Percentage (Formula + Examples)',
       customMetaDescription:
         'Step-by-step weight loss percentage formula ((Start - Current) ÷ Start) × 100, with worked examples in pounds and kilograms.',
+      customHeroTitle: 'How to Calculate Weight Loss Percentage',
+      customHeroIntro:
+        'Weight loss percentage is the share of your starting weight that is gone. The formula divides weight lost by starting weight and multiplies by 100: ((Starting Weight − Current Weight) ÷ Starting Weight) × 100.',
       intentBadge: 'Interactive Calculator + Clinical Reference Guide'
     };
   }
@@ -1408,6 +1414,9 @@ export function resolveSearchIntentFromPath(rawPathname: string): RouteIntentRes
       customMetaTitle: 'Weight Loss Percentage at 300 to 400 lbs: Chart & Examples',
       customMetaDescription:
         'What 5%, 10%, and 20% weight loss looks like from 300 to 400 lbs: pounds lost at each milestone, with the percentage formula worked out.',
+      customHeroTitle: 'Weight Loss Percentage at 300 to 400 lbs',
+      customHeroIntro:
+        'Weight loss percentage at 300 to 400 lbs turns pounds lost into a share of starting weight. Going from 300 lbs to 180 lbs removes 120 lbs, and (120 ÷ 300) × 100 = 40%.',
       intentBadge: 'Interactive Calculator + Clinical Reference Guide'
     };
   }
@@ -1426,6 +1435,9 @@ export function resolveSearchIntentFromPath(rawPathname: string): RouteIntentRes
       customMetaTitle: 'Weight Loss Percentage at 170 to 230 lbs: Chart & Examples',
       customMetaDescription:
         'What 5%, 10%, and 20% weight loss looks like from 170 to 230 lbs: pounds lost at each milestone, with the percentage formula worked out.',
+      customHeroTitle: 'Weight Loss Percentage at 170 to 230 lbs',
+      customHeroIntro:
+        'Weight loss percentage at 170 to 230 lbs turns pounds lost into a share of starting weight. Going from 180 lbs to 140 lbs removes 40 lbs, and (40 ÷ 180) × 100 = 22.2%.',
       intentBadge: 'Interactive Calculator + Clinical Reference Guide'
     };
   }
@@ -1534,6 +1546,9 @@ export function resolveSearchIntentFromPath(rawPathname: string): RouteIntentRes
       customMetaTitle: 'Weight Loss Percentage at 230 to 300 lbs: Chart & Examples',
       customMetaDescription:
         'What 5%, 10%, and 20% weight loss looks like from 230 to 300 lbs: pounds lost at each milestone, with the percentage formula worked out.',
+      customHeroTitle: 'Weight Loss Percentage at 230 to 300 lbs',
+      customHeroIntro:
+        'Weight loss percentage at 230 to 300 lbs turns pounds lost into a share of starting weight. Going from 280 lbs to 200 lbs removes 80 lbs, and (80 ÷ 280) × 100 = 28.6%.',
       intentBadge: 'Interactive Calculator + Clinical Reference Guide'
     };
   }
@@ -1552,6 +1567,9 @@ export function resolveSearchIntentFromPath(rawPathname: string): RouteIntentRes
       customMetaTitle: 'Weight Loss Percentage at 130 to 170 lbs: Chart & Examples',
       customMetaDescription:
         'What 5%, 10%, and 20% weight loss looks like from 130 to 170 lbs: pounds lost at each milestone, with the percentage formula worked out.',
+      customHeroTitle: 'Weight Loss Percentage at 130 to 170 lbs',
+      customHeroIntro:
+        'Weight loss percentage at 130 to 170 lbs turns pounds lost into a share of starting weight. A 4% loss from 71 kg (156.5 lbs) removes 2.84 kg, leaving 68.16 kg.',
       intentBadge: 'Interactive Calculator + Clinical Reference Guide'
     };
   }
@@ -1588,6 +1606,29 @@ export function resolveSearchIntentFromPath(rawPathname: string): RouteIntentRes
       customMetaTitle: 'Weight Loss Percentage by Starting Weight: Chart & Calculator',
       customMetaDescription:
         'What 5% and 10% weight loss means at your starting weight: pounds lost at each milestone, from 130 to 400 lbs, with the percentage formula.',
+      intentBadge: 'Interactive Calculator + Clinical Reference Guide'
+    };
+  }
+
+  // 9E. Weight-loss % chart page — own hero title/intro (meta kept as the
+  // generic blog fallback already served for this route).
+  if (cleanPath.includes('/blog/weight-loss-percentage-chart')) {
+    return {
+      locale,
+      shouldRedirectToHome: false,
+      redirectTarget: normalizedCanonical,
+      canonicalPath: normalizedCanonical,
+      toolMode: 'adult',
+      clinicalFocus: 'standard',
+      restaurantBrand: 'subway',
+      defaultWeightUnit,
+      defaultBabyUnit,
+      customMetaTitle: 'Weight Loss Percentage Chart, Formula & Monthly Guide',
+      customMetaDescription:
+        'Step-by-step weight loss percentage formula ((Start - Current) ÷ Start) × 100, printable 5% to 20% milestone chart, and safe monthly fat loss pace.',
+      customHeroTitle: 'Weight Loss Percentage Chart',
+      customHeroIntro:
+        'A weight loss percentage chart maps 5% and 10% milestones to pounds lost at each starting weight. At 200 lbs, 5% is 10 lbs and 10% is 20 lbs.',
       intentBadge: 'Interactive Calculator + Clinical Reference Guide'
     };
   }
